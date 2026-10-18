@@ -1,0 +1,16 @@
+.env
+.venv/
+runs/
+runs.db
+.terraform/
+.terraform-plugin-cache/
+__pycache__/
+.pytest_cache/
+*.tfstate
+*.tfstate.*
+
+# Claude Code
+.claude/
+CLAUDE.md
+CLAUDE.local.md
+.mcp.json

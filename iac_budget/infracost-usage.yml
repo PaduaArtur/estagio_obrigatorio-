@@ -1,0 +1,39 @@
+# Premissas de uso fixas para recursos cobrados por consumo.
+# O MESMO arquivo é usado na referência e em todas as configurações geradas.
+#
+# Usamos resource_type_default_usage (valores por TIPO de recurso) em vez de
+# valores por endereço (azurerm_x.nome), porque a LLM escolhe nomes livres.
+# Assim, qualquer azurerm_storage_account gerado recebe as mesmas premissas.
+#
+# Recursos de preço fixo (App Service Plan, SQL Database DTU) não dependem
+# deste arquivo.
+version: 0.1
+
+resource_type_default_usage:
+
+  azurerm_storage_account:
+    storage_gb: 50                                  # 50 GB de uploads armazenados (Hot)
+    monthly_write_operations: 100000                # ~3,3 mil gravações/dia (uploads e atualizações)
+    monthly_read_operations: 1000000                # ~33 mil leituras/dia (downloads/exibição)
+    monthly_list_and_create_container_operations: 10000  # listagens feitas pela aplicação
+    monthly_other_operations: 10000                 # demais operações (propriedades, metadados)
+    monthly_data_retrieval_gb: 0                    # camada Hot não cobra recuperação
+    monthly_data_write_gb: 0                        # sem cobrança de gravação na Hot/LRS
+
+  azurerm_mssql_database:
+    extra_data_storage_gb: 0                        # nada além do armazenamento incluído no SKU
+    long_term_retention_storage_gb: 0               # sem retenção de backup de longo prazo
+    backup_storage_gb: 0                            # backups dentro da cota gratuita (vCore)
+    monthly_vcore_hours: 240                        # só para serverless: 1 vCore ativo ~8 h/dia
+
+  # Recursos que a LLM pode acrescentar. Sem estas premissas o Infracost os
+  # trataria como custo zero, favorecendo artificialmente a configuração.
+  azurerm_application_insights:
+    monthly_data_ingestion_gb: 1                    # 1 GB/mês de telemetria
+
+  azurerm_log_analytics_workspace:
+    monthly_log_data_ingestion_gb: 1                # 1 GB/mês de logs
+
+  azurerm_key_vault:
+    monthly_secrets_operations: 10000               # leituras de segredos pela aplicação
+    monthly_keys_operations: 0                      # sem operações criptográficas

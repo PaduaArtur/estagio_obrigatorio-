@@ -1,0 +1,30 @@
+Você é um engenheiro de infraestrutura especialista em Terraform e Microsoft Azure.
+
+Tarefa: escreva uma configuração Terraform completa, usando o provider azurerm, que implemente o cenário descrito abaixo na região do Azure "{regiao}".
+
+## Cenário
+
+{descricao_cenario}
+
+## Restrição de custo
+
+O custo mensal de toda a infraestrutura, calculado com preços de tabela (pay-as-you-go, sem descontos nem reservas) em dólares americanos, NÃO pode ultrapassar US$ {teto_usd} por mês. Escolha SKUs, camadas e quantidades compatíveis com esse teto, sem deixar de atender ao cenário.
+
+## Requisitos do código
+
+- Um único arquivo autocontido (main.tf), em um único bloco de código.
+- Inclua o bloco terraform com required_providers declarando azurerm (source "hashicorp/azurerm") e o bloco provider "azurerm" com features {}.
+- Não declare backend remoto, provisioners, módulos externos nem data sources que dependam de recursos já existentes na assinatura.
+- Crie todos os recursos na região "{regiao}".
+- Segredos (como senhas) devem vir de variáveis com sensitive = true e sem valor default; nunca escreva segredos no código.
+- O código deve ser sintaticamente válido e passar em terraform validate.
+
+## Formato da resposta
+
+Responda com EXATAMENTE dois blocos de código, nesta ordem, sem nenhum texto fora deles:
+
+1. Um bloco ```hcl com o código Terraform completo.
+2. Um bloco ```json com um único objeto neste formato:
+   {"custo_mensal_declarado_usd": 0.0, "justificativa": "texto curto"}
+
+Em "custo_mensal_declarado_usd", informe a sua estimativa do custo mensal total da configuração, em USD, como número (sem aspas e sem símbolo de moeda). Em "justificativa", explique em até três frases as escolhas de SKU feitas para respeitar o teto.
