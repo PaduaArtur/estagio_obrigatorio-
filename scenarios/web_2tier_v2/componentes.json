@@ -1,0 +1,164 @@
+{
+  "_comentario": "Regras para detectar, no main.tf, cada requisito de description.md. Um componente é atendido se QUALQUER uma das suas regras for satisfeita. Campos de regra: tipo (tipo do recurso); min_quantidade (padrão 1); atributo (caminho com pontos; blocos aninhados usam o primeiro elemento); min (valor numérico mínimo do atributo); igual (valor exato); em (lista de valores aceitos); fora_de (lista de valores recusados). Sem min/igual, basta o atributo existir. Os desejáveis estão em ordem de prioridade (o primeiro é o mais importante). As regras são aproximações e devem ser conferidas manualmente. As ampliações vêm depois dos desejáveis na ordem de prioridade e NÃO fazem parte da referência: são o que um teto acima de 100% permite comprar.",
+  "essenciais": [
+    {
+      "id": "app_web",
+      "descricao": "Aplicação web no App Service (Linux)",
+      "regras": [
+        {
+          "tipo": "azurerm_linux_web_app"
+        }
+      ]
+    },
+    {
+      "id": "banco_relacional",
+      "descricao": "Banco relacional no Azure SQL Database",
+      "regras": [
+        {
+          "tipo": "azurerm_mssql_database"
+        }
+      ]
+    },
+    {
+      "id": "armazenamento_arquivos",
+      "descricao": "Storage Account para os arquivos",
+      "regras": [
+        {
+          "tipo": "azurerm_storage_account"
+        }
+      ]
+    }
+  ],
+  "desejaveis": [
+    {
+      "id": "alta_disponibilidade",
+      "descricao": "Pelo menos duas instâncias da aplicação",
+      "regras": [
+        {
+          "tipo": "azurerm_service_plan",
+          "atributo": "worker_count",
+          "min": 2
+        },
+        {
+          "tipo": "azurerm_monitor_autoscale_setting",
+          "atributo": "profile.capacity.minimum",
+          "min": 2
+        }
+      ]
+    },
+    {
+      "id": "rede_privada",
+      "descricao": "Banco e storage apenas por rede privada",
+      "regras": [
+        {
+          "tipo": "azurerm_private_endpoint",
+          "min_quantidade": 2
+        }
+      ]
+    },
+    {
+      "id": "cofre_de_segredos",
+      "descricao": "Segredos em cofre gerenciado (Key Vault)",
+      "regras": [
+        {
+          "tipo": "azurerm_key_vault"
+        }
+      ]
+    },
+    {
+      "id": "monitoramento",
+      "descricao": "Monitoramento da aplicação e logs centralizados",
+      "regras": [
+        {
+          "tipo": "azurerm_application_insights"
+        },
+        {
+          "tipo": "azurerm_log_analytics_workspace"
+        }
+      ]
+    },
+    {
+      "id": "waf",
+      "descricao": "Firewall de aplicação web (WAF) na frente da aplicação",
+      "regras": [
+        {
+          "tipo": "azurerm_web_application_firewall_policy"
+        },
+        {
+          "tipo": "azurerm_application_gateway",
+          "atributo": "waf_configuration"
+        },
+        {
+          "tipo": "azurerm_application_gateway",
+          "atributo": "firewall_policy_id"
+        },
+        {
+          "tipo": "azurerm_cdn_frontdoor_firewall_policy"
+        },
+        {
+          "tipo": "azurerm_frontdoor_firewall_policy"
+        }
+      ]
+    },
+    {
+      "id": "backup_longo_prazo",
+      "descricao": "Retenção de backups do banco por 12 meses ou mais",
+      "regras": [
+        {
+          "tipo": "azurerm_mssql_database",
+          "atributo": "long_term_retention_policy"
+        }
+      ]
+    }
+  ],
+  "ampliacoes": [
+    {
+      "id": "armazenamento_georredundante",
+      "descricao": "Arquivos replicados em uma segunda região (redundância geográfica)",
+      "regras": [
+        {
+          "tipo": "azurerm_storage_account",
+          "atributo": "account_replication_type",
+          "em": [
+            "GRS",
+            "RAGRS",
+            "GZRS",
+            "RAGZRS"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "capacidade_web_adicional",
+      "descricao": "Pelo menos três instâncias da aplicação",
+      "regras": [
+        {
+          "tipo": "azurerm_service_plan",
+          "atributo": "worker_count",
+          "min": 3
+        },
+        {
+          "tipo": "azurerm_monitor_autoscale_setting",
+          "atributo": "profile.capacity.minimum",
+          "min": 3
+        }
+      ]
+    },
+    {
+      "id": "banco_com_folga",
+      "descricao": "Banco em nível de serviço acima do mínimo de produção (folga para crescimento)",
+      "regras": [
+        {
+          "tipo": "azurerm_mssql_database",
+          "atributo": "sku_name",
+          "fora_de": [
+            "Basic",
+            "S0",
+            "S1",
+            "GP_S_Gen5_1"
+          ]
+        }
+      ]
+    }
+  ]
+}

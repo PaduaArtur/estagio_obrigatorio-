@@ -1,0 +1,15 @@
+# Lote principal do experimento (Fase 2). Rode com: python lote.py experimentos/final.toml
+# A ordem de execução é: repetição 1 de todas as combinações, depois a 2, depois a 3.
+# Assim, se o tempo acabar, todas as condições têm o mesmo número de repetições.
+nome = "final"
+cenarios = ["web_2tier_v2"]
+tetos = ["60", "100", "120"]
+prompts = ["generation_v1", "generation_v2", "generation_v3"]
+repeticoes = 3
+# Pausa entre execuções, em segundos (alivia o limite de requisições da API).
+pausa_s = 5
+# Interrompe o lote após esta quantidade de falhas seguidas da API.
+max_falhas_api_seguidas = 3
+# Para o lote antes de o gasto estimado com a API (tokens medidos x preço em
+# config.py) passar deste valor, em USD, com folga para uma execução inteira.
+limite_custo_api_usd = 7.5

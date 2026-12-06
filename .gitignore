@@ -2,6 +2,8 @@
 .venv/
 runs/
 runs.db
+# Execuções do Relatório Preliminar (evidência, fora do Git como runs/)
+arquivo_preliminar/
 .terraform/
 .terraform-plugin-cache/
 __pycache__/

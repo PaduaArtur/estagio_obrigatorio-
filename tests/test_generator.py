@@ -66,6 +66,6 @@ def test_todos_os_prompts_registrados_existem_e_preenchem():
 
 def test_chave_ausente_vira_status(monkeypatch):
     monkeypatch.delenv("GEMINI_API_KEY", raising=False)
-    r = generator.call_llm("oi")
+    r = generator.call_llm("oi", provedor="gemini")
     assert r["status"] == generator.API_CHAVE_AUSENTE
     assert r["texto"] is None

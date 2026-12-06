@@ -1,0 +1,35 @@
+{
+  "format_version": "1.0",
+  "valid": true,
+  "error_count": 0,
+  "warning_count": 1,
+  "diagnostics": [
+    {
+      "severity": "warning",
+      "summary": "Argument is deprecated",
+      "detail": "Deprecated, Azure Disk Encryption is now configured directly by `disk_encryption_key` and `key_encryption_key`. To disable Azure Disk Encryption, please remove `encryption_settings` block. To enabled, specify a `encryption_settings` block`",
+      "address": "azurerm_managed_disk.dados",
+      "range": {
+        "filename": "main.tf",
+        "start": {
+          "line": 30,
+          "column": 15,
+          "byte": 748
+        },
+        "end": {
+          "line": 30,
+          "column": 20,
+          "byte": 753
+        }
+      },
+      "snippet": {
+        "context": "resource \"azurerm_managed_disk\" \"dados\"",
+        "code": "    enabled = false",
+        "start_line": 30,
+        "highlight_start_offset": 14,
+        "highlight_end_offset": 19,
+        "values": []
+      }
+    }
+  ]
+}

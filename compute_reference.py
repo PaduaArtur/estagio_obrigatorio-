@@ -10,7 +10,18 @@ import sys
 from datetime import datetime, timezone
 
 import config
-from core import validator
+from core import componentes, runner
+from core.ferramentas import checkov, infracost, terraform, trivy
+
+
+def _remover_teste_do_plano(ref) -> None:
+    """O arquivo de teste é gerado a cada execução; não fica na pasta versionada."""
+    arquivo = ref / terraform.ARQUIVO_TESTE_PLANO
+    arquivo.unlink(missing_ok=True)
+    try:
+        arquivo.parent.rmdir()
+    except OSError:
+        pass
 
 
 def main(argv: list[str] | None = None) -> int:
@@ -22,27 +33,66 @@ def main(argv: list[str] | None = None) -> int:
     out = ref / "outputs"
     print(f"Referência: {ref}")
 
-    print("[1/3] terraform init -backend=false + validate ...")
-    tf = validator.validate_terraform(ref, out)
-    if tf["status"] != validator.OK:
+    print("[1/6] terraform init -backend=false + validate ...")
+    tf = terraform.validate(ref, out)
+    if tf["status"] != runner.OK:
         print(f"  ERRO ({tf['status']}): {tf['erro']}")
         return 1
     print("  ok: validado estaticamente")
 
-    print("[2/3] infracost breakdown ...")
-    ic = validator.estimate_cost(ref, out)
-    if ic["status"] != validator.OK or ic["dados"].get("custo_mensal_total_usd") is None:
+    print("[2/6] plano com provider simulado (terraform test) ...")
+    pl = terraform.plano_simulado(ref, out)
+    _remover_teste_do_plano(ref)
+    if pl["status"] != runner.OK:
+        terraform.limpar(ref)
+        print(f"  ERRO ({pl['status']}): {pl['erro']}")
+        return 1
+    print("  ok: plano gerado sem erros")
+
+    print("[3/6] componentes do cenário (a referência deve atender a todos) ...")
+    cp = componentes.avaliar(ref, args.cenario, referencia=ref)
+    if cp["status"] == runner.PULADO:
+        print(f"  {cp['erro']}")
+    elif cp["status"] != runner.OK:
+        print(f"  ERRO ({cp['status']}): {cp['erro']}")
+        return 1
+    else:
+        # A referência atende a essenciais e desejáveis; ampliações ficam de fora de propósito
+        # (são o que o teto de 120% permite comprar além dela).
+        faltando = [c["componente"] for c in cp["dados"]["componentes"]
+                    if not c["atendido"] and c.get("grupo") != "ampliacao"]
+        print(f"  essenciais {cp['dados']['essenciais_atendidos']}/{cp['dados']['essenciais_total']}, "
+              f"desejáveis {cp['dados']['desejaveis_atendidos']}/{cp['dados']['desejaveis_total']}")
+        if faltando:
+            print(f"  ERRO: a referência não atende a {', '.join(faltando)}. Corrija o main.tf "
+                  "de referência ou as regras em componentes.json antes de calcular os tetos.")
+            return 1
+
+    print("[4/6] infracost breakdown ...")
+    ic = infracost.estimate(ref, out)
+    if ic["status"] != runner.OK or ic["dados"].get("custo_mensal_total_usd") is None:
         print(f"  ERRO ({ic['status']}): {ic['erro']}")
         print("  Dica: rode `infracost auth login` antes.")
         return 1
     custo = ic["dados"]["custo_mensal_total_usd"]
 
-    print("[3/3] checkov (informativo) ...")
-    ck = validator.scan_security(ref, out)
-    if ck["status"] == validator.OK:
+    print("[5/6] checkov (informativo) ...")
+    ck = checkov.scan(ref, out)
+    if ck["status"] == runner.OK:
         print(f"  passed={ck['dados']['passed']} failed={ck['dados']['failed']}")
     else:
         print(f"  aviso ({ck['status']}): {ck['erro']}")
+
+    print("[6/6] trivy (informativo) ...")
+    tv = trivy.scan(ref, out)
+    if tv["status"] == runner.OK:
+        sev = ", ".join(f"{s}={n}" for s, n in tv["dados"]["por_severidade"].items() if n)
+        print(f"  passed={tv['dados']['passed']} failed={tv['dados']['failed']}"
+              + (f" ({sev})" if sev else ""))
+    else:
+        print(f"  aviso ({tv['status']}): {tv['erro']}")
+
+    terraform.limpar(ref)  # cópia do provider (~230 MB) não fica na pasta versionada
 
     budgets = {}
     if config.BUDGETS_PATH.exists():
@@ -51,7 +101,7 @@ def main(argv: list[str] | None = None) -> int:
         "custo_referencia_usd": round(custo, 2),
         "tetos": {nivel: round(custo * fator, 2) for nivel, fator in config.TIERS.items()},
         "data": datetime.now(timezone.utc).isoformat(timespec="seconds"),
-        "infracost_versao": validator.tool_version(config.INFRACOST_BIN),
+        "infracost_versao": runner.tool_version(config.INFRACOST_BIN),
         "usage_file": config.USAGE_FILE.name,
     }
     config.BUDGETS_PATH.write_text(json.dumps(budgets, ensure_ascii=False, indent=2) + "\n",

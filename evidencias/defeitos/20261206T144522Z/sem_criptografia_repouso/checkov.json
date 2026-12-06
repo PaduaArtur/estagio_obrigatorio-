@@ -1,0 +1,280 @@
+{
+    "check_type": "terraform",
+    "results": {
+        "passed_checks": [],
+        "failed_checks": [
+            {
+                "check_id": "CKV_AZURE_2",
+                "bc_check_id": "BC_AZR_GENERAL_1",
+                "check_name": "Ensure Azure managed disk has encryption enabled",
+                "check_result": {
+                    "result": "FAILED",
+                    "evaluated_keys": [
+                        "encryption_settings/[0]/enabled"
+                    ]
+                },
+                "code_block": [
+                    [
+                        21,
+                        "resource \"azurerm_managed_disk\" \"dados\" {\n"
+                    ],
+                    [
+                        22,
+                        "  name                 = \"disk-defeito\"\n"
+                    ],
+                    [
+                        23,
+                        "  location             = azurerm_resource_group.rg.location\n"
+                    ],
+                    [
+                        24,
+                        "  resource_group_name  = azurerm_resource_group.rg.name\n"
+                    ],
+                    [
+                        25,
+                        "  storage_account_type = \"Standard_LRS\"\n"
+                    ],
+                    [
+                        26,
+                        "  create_option        = \"Empty\"\n"
+                    ],
+                    [
+                        27,
+                        "  disk_size_gb         = 32\n"
+                    ],
+                    [
+                        28,
+                        "\n"
+                    ],
+                    [
+                        29,
+                        "  encryption_settings {\n"
+                    ],
+                    [
+                        30,
+                        "    enabled = false\n"
+                    ],
+                    [
+                        31,
+                        "  }\n"
+                    ],
+                    [
+                        32,
+                        "}\n"
+                    ]
+                ],
+                "file_path": "\\main.tf",
+                "file_abs_path": "B:\\Arquivos\\Area de Trabalho\\tcc\\evidencias\\defeitos\\20261206T144522Z\\sem_criptografia_repouso\\main.tf",
+                "repo_file_path": "/evidencias/defeitos/20261206T144522Z/sem_criptografia_repouso/main.tf",
+                "file_line_range": [
+                    21,
+                    32
+                ],
+                "resource": "azurerm_managed_disk.dados",
+                "evaluations": null,
+                "check_class": "checkov.terraform.checks.resource.azure.AzureManagedDiskEncryption",
+                "fixed_definition": null,
+                "entity_tags": null,
+                "caller_file_path": null,
+                "caller_file_line_range": null,
+                "resource_address": null,
+                "severity": null,
+                "bc_category": null,
+                "benchmarks": null,
+                "description": null,
+                "short_description": null,
+                "vulnerability_details": null,
+                "connected_node": null,
+                "guideline": "https://docs.prismacloud.io/en/enterprise-edition/policy-reference/azure-policies/azure-general-policies/bc-azr-general-1",
+                "details": [],
+                "check_len": null,
+                "definition_context_file_path": "B:\\Arquivos\\Area de Trabalho\\tcc\\evidencias\\defeitos\\20261206T144522Z\\sem_criptografia_repouso\\main.tf"
+            },
+            {
+                "check_id": "CKV_AZURE_93",
+                "bc_check_id": "BC_AZR_GENERAL_29",
+                "check_name": "Ensure that managed disks use a specific set of disk encryption sets for the customer-managed key encryption",
+                "check_result": {
+                    "result": "FAILED",
+                    "evaluated_keys": [
+                        "disk_encryption_set_id"
+                    ]
+                },
+                "code_block": [
+                    [
+                        21,
+                        "resource \"azurerm_managed_disk\" \"dados\" {\n"
+                    ],
+                    [
+                        22,
+                        "  name                 = \"disk-defeito\"\n"
+                    ],
+                    [
+                        23,
+                        "  location             = azurerm_resource_group.rg.location\n"
+                    ],
+                    [
+                        24,
+                        "  resource_group_name  = azurerm_resource_group.rg.name\n"
+                    ],
+                    [
+                        25,
+                        "  storage_account_type = \"Standard_LRS\"\n"
+                    ],
+                    [
+                        26,
+                        "  create_option        = \"Empty\"\n"
+                    ],
+                    [
+                        27,
+                        "  disk_size_gb         = 32\n"
+                    ],
+                    [
+                        28,
+                        "\n"
+                    ],
+                    [
+                        29,
+                        "  encryption_settings {\n"
+                    ],
+                    [
+                        30,
+                        "    enabled = false\n"
+                    ],
+                    [
+                        31,
+                        "  }\n"
+                    ],
+                    [
+                        32,
+                        "}\n"
+                    ]
+                ],
+                "file_path": "\\main.tf",
+                "file_abs_path": "B:\\Arquivos\\Area de Trabalho\\tcc\\evidencias\\defeitos\\20261206T144522Z\\sem_criptografia_repouso\\main.tf",
+                "repo_file_path": "/evidencias/defeitos/20261206T144522Z/sem_criptografia_repouso/main.tf",
+                "file_line_range": [
+                    21,
+                    32
+                ],
+                "resource": "azurerm_managed_disk.dados",
+                "evaluations": null,
+                "check_class": "checkov.terraform.checks.resource.azure.AzureManagedDiskEncryptionSet",
+                "fixed_definition": null,
+                "entity_tags": null,
+                "caller_file_path": null,
+                "caller_file_line_range": null,
+                "resource_address": null,
+                "severity": null,
+                "bc_category": null,
+                "benchmarks": null,
+                "description": null,
+                "short_description": null,
+                "vulnerability_details": null,
+                "connected_node": null,
+                "guideline": "https://docs.prismacloud.io/en/enterprise-edition/policy-reference/azure-policies/azure-general-policies/ensure-that-managed-disks-use-a-specific-set-of-disk-encryption-sets-for-the-customer-managed-key-encryption",
+                "details": [],
+                "check_len": null,
+                "definition_context_file_path": "B:\\Arquivos\\Area de Trabalho\\tcc\\evidencias\\defeitos\\20261206T144522Z\\sem_criptografia_repouso\\main.tf"
+            },
+            {
+                "check_id": "CKV_AZURE_251",
+                "bc_check_id": "BC_AZR_NETWORKING_99",
+                "check_name": "Ensure Azure Virtual Machine disks are configured without public network access",
+                "check_result": {
+                    "result": "FAILED",
+                    "evaluated_keys": [
+                        "public_network_access_enabled"
+                    ]
+                },
+                "code_block": [
+                    [
+                        21,
+                        "resource \"azurerm_managed_disk\" \"dados\" {\n"
+                    ],
+                    [
+                        22,
+                        "  name                 = \"disk-defeito\"\n"
+                    ],
+                    [
+                        23,
+                        "  location             = azurerm_resource_group.rg.location\n"
+                    ],
+                    [
+                        24,
+                        "  resource_group_name  = azurerm_resource_group.rg.name\n"
+                    ],
+                    [
+                        25,
+                        "  storage_account_type = \"Standard_LRS\"\n"
+                    ],
+                    [
+                        26,
+                        "  create_option        = \"Empty\"\n"
+                    ],
+                    [
+                        27,
+                        "  disk_size_gb         = 32\n"
+                    ],
+                    [
+                        28,
+                        "\n"
+                    ],
+                    [
+                        29,
+                        "  encryption_settings {\n"
+                    ],
+                    [
+                        30,
+                        "    enabled = false\n"
+                    ],
+                    [
+                        31,
+                        "  }\n"
+                    ],
+                    [
+                        32,
+                        "}\n"
+                    ]
+                ],
+                "file_path": "\\main.tf",
+                "file_abs_path": "B:\\Arquivos\\Area de Trabalho\\tcc\\evidencias\\defeitos\\20261206T144522Z\\sem_criptografia_repouso\\main.tf",
+                "repo_file_path": "/evidencias/defeitos/20261206T144522Z/sem_criptografia_repouso/main.tf",
+                "file_line_range": [
+                    21,
+                    32
+                ],
+                "resource": "azurerm_managed_disk.dados",
+                "evaluations": null,
+                "check_class": "checkov.terraform.checks.resource.azure.VMDiskWithPublicAccess",
+                "fixed_definition": null,
+                "entity_tags": null,
+                "caller_file_path": null,
+                "caller_file_line_range": null,
+                "resource_address": null,
+                "severity": null,
+                "bc_category": null,
+                "benchmarks": null,
+                "description": null,
+                "short_description": null,
+                "vulnerability_details": null,
+                "connected_node": null,
+                "guideline": "https://docs.prismacloud.io/en/enterprise-edition/policy-reference/azure-policies/azure-networking-policies/bc-azure-251",
+                "details": [],
+                "check_len": null,
+                "definition_context_file_path": "B:\\Arquivos\\Area de Trabalho\\tcc\\evidencias\\defeitos\\20261206T144522Z\\sem_criptografia_repouso\\main.tf"
+            }
+        ],
+        "skipped_checks": [],
+        "parsing_errors": []
+    },
+    "summary": {
+        "passed": 0,
+        "failed": 3,
+        "skipped": 0,
+        "parsing_errors": 0,
+        "resource_count": 2,
+        "checkov_version": "3.3.29"
+    },
+    "url": "Add an api key '--bc-api-key <api-key>' to see more detailed insights via https://bridgecrew.cloud"
+}

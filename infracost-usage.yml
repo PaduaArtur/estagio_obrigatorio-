@@ -5,8 +5,11 @@
 # valores por endereço (azurerm_x.nome), porque a LLM escolhe nomes livres.
 # Assim, qualquer azurerm_storage_account gerado recebe as mesmas premissas.
 #
-# Recursos de preço fixo (App Service Plan, SQL Database DTU) não dependem
-# deste arquivo.
+# Recursos de preço fixo (App Service Plan, SQL Database DTU, Public IP,
+# Private DNS Zone, parte fixa do Application Gateway) não dependem deste arquivo.
+#
+# Os nomes das chaves foram conferidos no exemplo de uso embutido no
+# Infracost v0.10.46. Chaves com nome errado são ignoradas em silêncio.
 version: 0.1
 
 resource_type_default_usage:
@@ -22,18 +25,28 @@ resource_type_default_usage:
 
   azurerm_mssql_database:
     extra_data_storage_gb: 0                        # nada além do armazenamento incluído no SKU
-    long_term_retention_storage_gb: 0               # sem retenção de backup de longo prazo
+    # 0 de propósito: não sabemos se o Infracost cobraria este valor também de
+    # bancos SEM política de retenção, o que penalizaria quem não a configura.
+    # Limitação: o custo da retenção de longo prazo não entra na estimativa.
+    long_term_retention_storage_gb: 0
     backup_storage_gb: 0                            # backups dentro da cota gratuita (vCore)
     monthly_vcore_hours: 240                        # só para serverless: 1 vCore ativo ~8 h/dia
 
   # Recursos que a LLM pode acrescentar. Sem estas premissas o Infracost os
   # trataria como custo zero, favorecendo artificialmente a configuração.
   azurerm_application_insights:
-    monthly_data_ingestion_gb: 1                    # 1 GB/mês de telemetria
+    monthly_data_ingested_gb: 1                     # 1 GB/mês de telemetria
 
   azurerm_log_analytics_workspace:
     monthly_log_data_ingestion_gb: 1                # 1 GB/mês de logs
 
   azurerm_key_vault:
     monthly_secrets_operations: 10000               # leituras de segredos pela aplicação
-    monthly_keys_operations: 0                      # sem operações criptográficas
+
+  azurerm_application_gateway:
+    monthly_data_processed_gb: 100                  # ~100 GB/mês de tráfego HTTP (site modesto)
+    monthly_v2_capacity_units: 730                  # 1 unidade de capacidade (v2/WAF_v2) o mês inteiro
+
+  azurerm_private_endpoint:
+    monthly_inbound_data_processed_gb: 10           # tráfego da aplicação até banco/storage
+    monthly_outbound_data_processed_gb: 10

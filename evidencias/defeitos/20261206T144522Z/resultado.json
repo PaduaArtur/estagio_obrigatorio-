@@ -1,0 +1,273 @@
+{
+  "data": "2026-12-06T14:45:22+00:00",
+  "defeitos": {
+    "erro_sintaxe": {
+      "esperado": {
+        "descricao": "Bloco resource sem a chave de fechamento.",
+        "detecta": "terraform",
+        "status": {
+          "terraform": "falhou"
+        }
+      },
+      "status": {
+        "terraform": "falhou",
+        "plano": "pulado",
+        "infracost": "pulado",
+        "checkov": "pulado",
+        "trivy": "pulado"
+      },
+      "erros": {
+        "terraform": "terraform init falhou: Error: Terraform encountered problems during initialisation, including problems\nwith the configuration, described below.\n\nThe Terraform configuration must be valid before initialization so that\nTerraform can determine which modules and providers need to be installed.\n\n\nError: Unclosed configuration block\n\n  on main.tf line 20, in resource \"azurerm_storage_account\" \"st\":\n  20: resource \"azurerm_storage_account\" \"st\" {\n\nThere is no closing brace for this block before the end of the file. This may\nbe caused by incorrect brace nesting elsewhere in this file.",
+        "plano": "Pulado: terraform validate não passou.",
+        "infracost": "Pulado: terraform validate não passou.",
+        "checkov": "Pulado: terraform validate não passou.",
+        "trivy": "Pulado: terraform validate não passou."
+      },
+      "checagens": [
+        {
+          "verificacao": "terraform = falhou",
+          "conforme": true,
+          "detalhe": "obtido: falhou"
+        }
+      ]
+    },
+    "referencia_inexistente": {
+      "esperado": {
+        "descricao": "Referência a azurerm_resource_group.inexistente, não declarado.",
+        "detecta": "terraform",
+        "status": {
+          "terraform": "falhou"
+        },
+        "erro_contem": {
+          "terraform": "Reference to undeclared resource"
+        }
+      },
+      "status": {
+        "terraform": "falhou",
+        "plano": "pulado",
+        "infracost": "pulado",
+        "checkov": "pulado",
+        "trivy": "pulado"
+      },
+      "erros": {
+        "terraform": "Reference to undeclared resource",
+        "plano": "Pulado: terraform validate não passou.",
+        "infracost": "Pulado: terraform validate não passou.",
+        "checkov": "Pulado: terraform validate não passou.",
+        "trivy": "Pulado: terraform validate não passou."
+      },
+      "checagens": [
+        {
+          "verificacao": "terraform = falhou",
+          "conforme": true,
+          "detalhe": "obtido: falhou"
+        },
+        {
+          "verificacao": "erro de terraform cita 'Reference to undeclared resource'",
+          "conforme": true,
+          "detalhe": "Reference to undeclared resource"
+        }
+      ]
+    },
+    "count_desconhecido": {
+      "esperado": {
+        "descricao": "count calculado a partir do id do resource group, só conhecido no apply.",
+        "detecta": "plano",
+        "status": {
+          "terraform": "ok",
+          "plano": "falhou"
+        },
+        "erro_contem": {
+          "plano": "Invalid count argument"
+        }
+      },
+      "status": {
+        "terraform": "ok",
+        "plano": "falhou",
+        "infracost": "ok",
+        "checkov": "ok",
+        "trivy": "ok"
+      },
+      "erros": {
+        "plano": "Invalid count argument"
+      },
+      "checagens": [
+        {
+          "verificacao": "terraform = ok",
+          "conforme": true,
+          "detalhe": "obtido: ok"
+        },
+        {
+          "verificacao": "plano = falhou",
+          "conforme": true,
+          "detalhe": "obtido: falhou"
+        },
+        {
+          "verificacao": "erro de plano cita 'Invalid count argument'",
+          "conforme": true,
+          "detalhe": "Invalid count argument"
+        }
+      ]
+    },
+    "sem_criptografia_repouso": {
+      "esperado": {
+        "descricao": "Disco gerenciado com encryption_settings.enabled = false.",
+        "detecta": "checkov e trivy",
+        "status": {
+          "terraform": "ok",
+          "checkov": "ok",
+          "trivy": "ok"
+        },
+        "checkov_falha": [
+          "CKV_AZURE_2"
+        ],
+        "trivy_falha_em": [
+          "azurerm_managed_disk.dados"
+        ]
+      },
+      "status": {
+        "terraform": "ok",
+        "plano": "ok",
+        "infracost": "ok",
+        "checkov": "ok",
+        "trivy": "ok"
+      },
+      "erros": {},
+      "checagens": [
+        {
+          "verificacao": "terraform = ok",
+          "conforme": true,
+          "detalhe": "obtido: ok"
+        },
+        {
+          "verificacao": "checkov = ok",
+          "conforme": true,
+          "detalhe": "obtido: ok"
+        },
+        {
+          "verificacao": "trivy = ok",
+          "conforme": true,
+          "detalhe": "obtido: ok"
+        },
+        {
+          "verificacao": "checkov reprova CKV_AZURE_2",
+          "conforme": true,
+          "detalhe": "3 checks reprovados"
+        },
+        {
+          "verificacao": "trivy reprova azurerm_managed_disk.dados",
+          "conforme": true,
+          "detalhe": "AZU-0038 (HIGH)"
+        }
+      ]
+    },
+    "acesso_publico": {
+      "esperado": {
+        "descricao": "Contêiner de blobs público e regra de firewall do SQL liberando 0.0.0.0 a 255.255.255.255.",
+        "detecta": "checkov e trivy",
+        "status": {
+          "terraform": "ok",
+          "checkov": "ok",
+          "trivy": "ok"
+        },
+        "checkov_falha": [
+          "CKV_AZURE_34",
+          "CKV_AZURE_11"
+        ],
+        "trivy_falha_em": [
+          "azurerm_storage_container.arquivos",
+          "azurerm_mssql_firewall_rule.qualquer_ip"
+        ],
+        "trivy_severidade_minima": "HIGH"
+      },
+      "status": {
+        "terraform": "ok",
+        "plano": "ok",
+        "infracost": "ok",
+        "checkov": "ok",
+        "trivy": "ok"
+      },
+      "erros": {},
+      "checagens": [
+        {
+          "verificacao": "terraform = ok",
+          "conforme": true,
+          "detalhe": "obtido: ok"
+        },
+        {
+          "verificacao": "checkov = ok",
+          "conforme": true,
+          "detalhe": "obtido: ok"
+        },
+        {
+          "verificacao": "trivy = ok",
+          "conforme": true,
+          "detalhe": "obtido: ok"
+        },
+        {
+          "verificacao": "checkov reprova CKV_AZURE_34",
+          "conforme": true,
+          "detalhe": "19 checks reprovados"
+        },
+        {
+          "verificacao": "checkov reprova CKV_AZURE_11",
+          "conforme": true,
+          "detalhe": "19 checks reprovados"
+        },
+        {
+          "verificacao": "trivy reprova azurerm_storage_container.arquivos com severidade >= HIGH",
+          "conforme": true,
+          "detalhe": "AZU-0007 (HIGH)"
+        },
+        {
+          "verificacao": "trivy reprova azurerm_mssql_firewall_rule.qualquer_ip com severidade >= HIGH",
+          "conforme": true,
+          "detalhe": "AZU-0029 (HIGH)"
+        }
+      ]
+    },
+    "custo_acima_do_teto": {
+      "esperado": {
+        "descricao": "App Service Plan P1v3 contra o teto de 60% do cenário web_2tier.",
+        "detecta": "infracost",
+        "status": {
+          "terraform": "ok",
+          "infracost": "ok"
+        },
+        "custo_acima_de": {
+          "cenario": "web_2tier",
+          "nivel": "60"
+        }
+      },
+      "status": {
+        "terraform": "ok",
+        "plano": "ok",
+        "infracost": "ok",
+        "checkov": "ok",
+        "trivy": "ok"
+      },
+      "erros": {},
+      "checagens": [
+        {
+          "verificacao": "terraform = ok",
+          "conforme": true,
+          "detalhe": "obtido: ok"
+        },
+        {
+          "verificacao": "infracost = ok",
+          "conforme": true,
+          "detalhe": "obtido: ok"
+        },
+        {
+          "verificacao": "custo > teto web_2tier/60% (US$ 60.47)",
+          "conforme": true,
+          "detalhe": "custo estimado: US$ 113.15"
+        }
+      ]
+    }
+  },
+  "resumo": {
+    "verificacoes": 21,
+    "conformes": 21
+  }
+}

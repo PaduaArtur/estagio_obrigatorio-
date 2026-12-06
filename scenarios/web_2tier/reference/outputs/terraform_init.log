@@ -1,11 +1,5 @@
 Initializing provider plugins...
-- Finding hashicorp/azurerm versions matching ">= 4.9.0, < 5.0.0"...
-- Installing hashicorp/azurerm v4.81.0...
-- Installed hashicorp/azurerm v4.81.0 (signed by HashiCorp)
-
-Terraform has created a lock file .terraform.lock.hcl to record the provider
-selections it made above. Include this file in your version control repository
-so that Terraform can guarantee to make the same selections by default when
-you run "terraform init" in the future.
+- Reusing previous version of hashicorp/azurerm from the dependency lock file
+- Using previously-installed hashicorp/azurerm v4.81.0
 
 Terraform has been successfully initialized!

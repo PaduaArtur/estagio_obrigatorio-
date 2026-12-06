@@ -75,7 +75,7 @@
                     ]
                 ],
                 "file_path": "\\main.tf",
-                "file_abs_path": "C:\\Users\\Artur\\Desktop\\tcc\\iac_budget\\scenarios\\web_2tier\\reference\\main.tf",
+                "file_abs_path": "B:\\Arquivos\\Area de Trabalho\\tcc\\scenarios\\web_2tier\\reference\\main.tf",
                 "repo_file_path": "/scenarios/web_2tier/reference/main.tf",
                 "file_line_range": [
                     46,
@@ -102,7 +102,7 @@
                 "guideline": "https://docs.prismacloud.io/en/enterprise-edition/policy-reference/azure-policies/azure-general-policies/azr-general-211",
                 "details": [],
                 "check_len": null,
-                "definition_context_file_path": "C:\\Users\\Artur\\Desktop\\tcc\\iac_budget\\scenarios\\web_2tier\\reference\\main.tf"
+                "definition_context_file_path": "B:\\Arquivos\\Area de Trabalho\\tcc\\scenarios\\web_2tier\\reference\\main.tf"
             },
             {
                 "check_id": "CKV_AZURE_214",
@@ -257,7 +257,7 @@
                     ]
                 ],
                 "file_path": "\\main.tf",
-                "file_abs_path": "C:\\Users\\Artur\\Desktop\\tcc\\iac_budget\\scenarios\\web_2tier\\reference\\main.tf",
+                "file_abs_path": "B:\\Arquivos\\Area de Trabalho\\tcc\\scenarios\\web_2tier\\reference\\main.tf",
                 "repo_file_path": "/scenarios/web_2tier/reference/main.tf",
                 "file_line_range": [
                     62,
@@ -284,7 +284,7 @@
                 "guideline": "https://docs.prismacloud.io/en/enterprise-edition/policy-reference/azure-policies/azure-general-policies/azr-general-214",
                 "details": [],
                 "check_len": null,
-                "definition_context_file_path": "C:\\Users\\Artur\\Desktop\\tcc\\iac_budget\\scenarios\\web_2tier\\reference\\main.tf"
+                "definition_context_file_path": "B:\\Arquivos\\Area de Trabalho\\tcc\\scenarios\\web_2tier\\reference\\main.tf"
             },
             {
                 "check_id": "CKV_AZURE_57",
@@ -439,7 +439,7 @@
                     ]
                 ],
                 "file_path": "\\main.tf",
-                "file_abs_path": "C:\\Users\\Artur\\Desktop\\tcc\\iac_budget\\scenarios\\web_2tier\\reference\\main.tf",
+                "file_abs_path": "B:\\Arquivos\\Area de Trabalho\\tcc\\scenarios\\web_2tier\\reference\\main.tf",
                 "repo_file_path": "/scenarios/web_2tier/reference/main.tf",
                 "file_line_range": [
                     62,
@@ -466,7 +466,7 @@
                 "guideline": "https://docs.prismacloud.io/en/enterprise-edition/policy-reference/azure-policies/azure-general-policies/ensure-that-cors-disallows-every-resource-to-access-app-services",
                 "details": [],
                 "check_len": null,
-                "definition_context_file_path": "C:\\Users\\Artur\\Desktop\\tcc\\iac_budget\\scenarios\\web_2tier\\reference\\main.tf"
+                "definition_context_file_path": "B:\\Arquivos\\Area de Trabalho\\tcc\\scenarios\\web_2tier\\reference\\main.tf"
             },
             {
                 "check_id": "CKV_AZURE_78",
@@ -621,7 +621,7 @@
                     ]
                 ],
                 "file_path": "\\main.tf",
-                "file_abs_path": "C:\\Users\\Artur\\Desktop\\tcc\\iac_budget\\scenarios\\web_2tier\\reference\\main.tf",
+                "file_abs_path": "B:\\Arquivos\\Area de Trabalho\\tcc\\scenarios\\web_2tier\\reference\\main.tf",
                 "repo_file_path": "/scenarios/web_2tier/reference/main.tf",
                 "file_line_range": [
                     62,
@@ -648,7 +648,7 @@
                 "guideline": "https://docs.prismacloud.io/en/enterprise-edition/policy-reference/azure-policies/azure-general-policies/ensure-ftp-deployments-are-disabled",
                 "details": [],
                 "check_len": null,
-                "definition_context_file_path": "C:\\Users\\Artur\\Desktop\\tcc\\iac_budget\\scenarios\\web_2tier\\reference\\main.tf"
+                "definition_context_file_path": "B:\\Arquivos\\Area de Trabalho\\tcc\\scenarios\\web_2tier\\reference\\main.tf"
             },
             {
                 "check_id": "CKV_AZURE_18",
@@ -803,7 +803,7 @@
                     ]
                 ],
                 "file_path": "\\main.tf",
-                "file_abs_path": "C:\\Users\\Artur\\Desktop\\tcc\\iac_budget\\scenarios\\web_2tier\\reference\\main.tf",
+                "file_abs_path": "B:\\Arquivos\\Area de Trabalho\\tcc\\scenarios\\web_2tier\\reference\\main.tf",
                 "repo_file_path": "/scenarios/web_2tier/reference/main.tf",
                 "file_line_range": [
                     62,
@@ -830,7 +830,7 @@
                 "guideline": "https://docs.prismacloud.io/en/enterprise-edition/policy-reference/azure-policies/azure-networking-policies/bc-azr-networking-8",
                 "details": [],
                 "check_len": null,
-                "definition_context_file_path": "C:\\Users\\Artur\\Desktop\\tcc\\iac_budget\\scenarios\\web_2tier\\reference\\main.tf"
+                "definition_context_file_path": "B:\\Arquivos\\Area de Trabalho\\tcc\\scenarios\\web_2tier\\reference\\main.tf"
             },
             {
                 "check_id": "CKV_AZURE_14",
@@ -985,7 +985,7 @@
                     ]
                 ],
                 "file_path": "\\main.tf",
-                "file_abs_path": "C:\\Users\\Artur\\Desktop\\tcc\\iac_budget\\scenarios\\web_2tier\\reference\\main.tf",
+                "file_abs_path": "B:\\Arquivos\\Area de Trabalho\\tcc\\scenarios\\web_2tier\\reference\\main.tf",
                 "repo_file_path": "/scenarios/web_2tier/reference/main.tf",
                 "file_line_range": [
                     62,
@@ -1012,7 +1012,7 @@
                 "guideline": "https://docs.prismacloud.io/en/enterprise-edition/policy-reference/azure-policies/azure-networking-policies/bc-azr-networking-5",
                 "details": [],
                 "check_len": null,
-                "definition_context_file_path": "C:\\Users\\Artur\\Desktop\\tcc\\iac_budget\\scenarios\\web_2tier\\reference\\main.tf"
+                "definition_context_file_path": "B:\\Arquivos\\Area de Trabalho\\tcc\\scenarios\\web_2tier\\reference\\main.tf"
             },
             {
                 "check_id": "CKV_AZURE_16",
@@ -1167,7 +1167,7 @@
                     ]
                 ],
                 "file_path": "\\main.tf",
-                "file_abs_path": "C:\\Users\\Artur\\Desktop\\tcc\\iac_budget\\scenarios\\web_2tier\\reference\\main.tf",
+                "file_abs_path": "B:\\Arquivos\\Area de Trabalho\\tcc\\scenarios\\web_2tier\\reference\\main.tf",
                 "repo_file_path": "/scenarios/web_2tier/reference/main.tf",
                 "file_line_range": [
                     62,
@@ -1194,7 +1194,7 @@
                 "guideline": "https://docs.prismacloud.io/en/enterprise-edition/policy-reference/azure-policies/azure-iam-policies/bc-azr-iam-1",
                 "details": [],
                 "check_len": null,
-                "definition_context_file_path": "C:\\Users\\Artur\\Desktop\\tcc\\iac_budget\\scenarios\\web_2tier\\reference\\main.tf"
+                "definition_context_file_path": "B:\\Arquivos\\Area de Trabalho\\tcc\\scenarios\\web_2tier\\reference\\main.tf"
             },
             {
                 "check_id": "CKV_AZURE_71",
@@ -1349,7 +1349,7 @@
                     ]
                 ],
                 "file_path": "\\main.tf",
-                "file_abs_path": "C:\\Users\\Artur\\Desktop\\tcc\\iac_budget\\scenarios\\web_2tier\\reference\\main.tf",
+                "file_abs_path": "B:\\Arquivos\\Area de Trabalho\\tcc\\scenarios\\web_2tier\\reference\\main.tf",
                 "repo_file_path": "/scenarios/web_2tier/reference/main.tf",
                 "file_line_range": [
                     62,
@@ -1376,7 +1376,7 @@
                 "guideline": "https://docs.prismacloud.io/en/enterprise-edition/policy-reference/azure-policies/azure-general-policies/ensure-that-managed-identity-provider-is-enabled-for-app-services",
                 "details": [],
                 "check_len": null,
-                "definition_context_file_path": "C:\\Users\\Artur\\Desktop\\tcc\\iac_budget\\scenarios\\web_2tier\\reference\\main.tf"
+                "definition_context_file_path": "B:\\Arquivos\\Area de Trabalho\\tcc\\scenarios\\web_2tier\\reference\\main.tf"
             },
             {
                 "check_id": "CKV_AZURE_15",
@@ -1531,7 +1531,7 @@
                     ]
                 ],
                 "file_path": "\\main.tf",
-                "file_abs_path": "C:\\Users\\Artur\\Desktop\\tcc\\iac_budget\\scenarios\\web_2tier\\reference\\main.tf",
+                "file_abs_path": "B:\\Arquivos\\Area de Trabalho\\tcc\\scenarios\\web_2tier\\reference\\main.tf",
                 "repo_file_path": "/scenarios/web_2tier/reference/main.tf",
                 "file_line_range": [
                     62,
@@ -1558,7 +1558,7 @@
                 "guideline": "https://docs.prismacloud.io/en/enterprise-edition/policy-reference/azure-policies/azure-networking-policies/bc-azr-networking-6",
                 "details": [],
                 "check_len": null,
-                "definition_context_file_path": "C:\\Users\\Artur\\Desktop\\tcc\\iac_budget\\scenarios\\web_2tier\\reference\\main.tf"
+                "definition_context_file_path": "B:\\Arquivos\\Area de Trabalho\\tcc\\scenarios\\web_2tier\\reference\\main.tf"
             },
             {
                 "check_id": "CKV_AZURE_72",
@@ -1713,7 +1713,7 @@
                     ]
                 ],
                 "file_path": "\\main.tf",
-                "file_abs_path": "C:\\Users\\Artur\\Desktop\\tcc\\iac_budget\\scenarios\\web_2tier\\reference\\main.tf",
+                "file_abs_path": "B:\\Arquivos\\Area de Trabalho\\tcc\\scenarios\\web_2tier\\reference\\main.tf",
                 "repo_file_path": "/scenarios/web_2tier/reference/main.tf",
                 "file_line_range": [
                     62,
@@ -1740,7 +1740,7 @@
                 "guideline": "https://docs.prismacloud.io/en/enterprise-edition/policy-reference/azure-policies/azure-general-policies/ensure-that-remote-debugging-is-not-enabled-for-app-services",
                 "details": [],
                 "check_len": null,
-                "definition_context_file_path": "C:\\Users\\Artur\\Desktop\\tcc\\iac_budget\\scenarios\\web_2tier\\reference\\main.tf"
+                "definition_context_file_path": "B:\\Arquivos\\Area de Trabalho\\tcc\\scenarios\\web_2tier\\reference\\main.tf"
             },
             {
                 "check_id": "CKV_AZURE_52",
@@ -1803,7 +1803,7 @@
                     ]
                 ],
                 "file_path": "\\main.tf",
-                "file_abs_path": "C:\\Users\\Artur\\Desktop\\tcc\\iac_budget\\scenarios\\web_2tier\\reference\\main.tf",
+                "file_abs_path": "B:\\Arquivos\\Area de Trabalho\\tcc\\scenarios\\web_2tier\\reference\\main.tf",
                 "repo_file_path": "/scenarios/web_2tier/reference/main.tf",
                 "file_line_range": [
                     102,
@@ -1830,7 +1830,7 @@
                 "guideline": "https://docs.prismacloud.io/en/enterprise-edition/policy-reference/azure-policies/azure-general-policies/ensure-mssql-is-using-the-latest-version-of-tls-encryption",
                 "details": [],
                 "check_len": null,
-                "definition_context_file_path": "C:\\Users\\Artur\\Desktop\\tcc\\iac_budget\\scenarios\\web_2tier\\reference\\main.tf"
+                "definition_context_file_path": "B:\\Arquivos\\Area de Trabalho\\tcc\\scenarios\\web_2tier\\reference\\main.tf"
             },
             {
                 "check_id": "CKV_AZURE_11",
@@ -1870,7 +1870,7 @@
                     ]
                 ],
                 "file_path": "\\main.tf",
-                "file_abs_path": "C:\\Users\\Artur\\Desktop\\tcc\\iac_budget\\scenarios\\web_2tier\\reference\\main.tf",
+                "file_abs_path": "B:\\Arquivos\\Area de Trabalho\\tcc\\scenarios\\web_2tier\\reference\\main.tf",
                 "repo_file_path": "/scenarios/web_2tier/reference/main.tf",
                 "file_line_range": [
                     136,
@@ -1894,7 +1894,7 @@
                 "guideline": "https://docs.prismacloud.io/en/enterprise-edition/policy-reference/azure-policies/azure-networking-policies/bc-azr-networking-4",
                 "details": [],
                 "check_len": null,
-                "definition_context_file_path": "C:\\Users\\Artur\\Desktop\\tcc\\iac_budget\\scenarios\\web_2tier\\reference\\main.tf"
+                "definition_context_file_path": "B:\\Arquivos\\Area de Trabalho\\tcc\\scenarios\\web_2tier\\reference\\main.tf"
             },
             {
                 "check_id": "CKV_AZURE_36",
@@ -1987,7 +1987,7 @@
                     ]
                 ],
                 "file_path": "\\main.tf",
-                "file_abs_path": "C:\\Users\\Artur\\Desktop\\tcc\\iac_budget\\scenarios\\web_2tier\\reference\\main.tf",
+                "file_abs_path": "B:\\Arquivos\\Area de Trabalho\\tcc\\scenarios\\web_2tier\\reference\\main.tf",
                 "repo_file_path": "/scenarios/web_2tier/reference/main.tf",
                 "file_line_range": [
                     147,
@@ -2014,7 +2014,7 @@
                 "guideline": "https://docs.prismacloud.io/en/enterprise-edition/policy-reference/azure-policies/azure-networking-policies/enable-trusted-microsoft-services-for-storage-account-access",
                 "details": [],
                 "check_len": null,
-                "definition_context_file_path": "C:\\Users\\Artur\\Desktop\\tcc\\iac_budget\\scenarios\\web_2tier\\reference\\main.tf"
+                "definition_context_file_path": "B:\\Arquivos\\Area de Trabalho\\tcc\\scenarios\\web_2tier\\reference\\main.tf"
             },
             {
                 "check_id": "CKV_AZURE_44",
@@ -2109,7 +2109,7 @@
                     ]
                 ],
                 "file_path": "\\main.tf",
-                "file_abs_path": "C:\\Users\\Artur\\Desktop\\tcc\\iac_budget\\scenarios\\web_2tier\\reference\\main.tf",
+                "file_abs_path": "B:\\Arquivos\\Area de Trabalho\\tcc\\scenarios\\web_2tier\\reference\\main.tf",
                 "repo_file_path": "/scenarios/web_2tier/reference/main.tf",
                 "file_line_range": [
                     147,
@@ -2136,7 +2136,7 @@
                 "guideline": "https://docs.prismacloud.io/en/enterprise-edition/policy-reference/azure-policies/azure-storage-policies/bc-azr-storage-2",
                 "details": [],
                 "check_len": null,
-                "definition_context_file_path": "C:\\Users\\Artur\\Desktop\\tcc\\iac_budget\\scenarios\\web_2tier\\reference\\main.tf"
+                "definition_context_file_path": "B:\\Arquivos\\Area de Trabalho\\tcc\\scenarios\\web_2tier\\reference\\main.tf"
             },
             {
                 "check_id": "CKV_AZURE_43",
@@ -2231,7 +2231,7 @@
                     ]
                 ],
                 "file_path": "\\main.tf",
-                "file_abs_path": "C:\\Users\\Artur\\Desktop\\tcc\\iac_budget\\scenarios\\web_2tier\\reference\\main.tf",
+                "file_abs_path": "B:\\Arquivos\\Area de Trabalho\\tcc\\scenarios\\web_2tier\\reference\\main.tf",
                 "repo_file_path": "/scenarios/web_2tier/reference/main.tf",
                 "file_line_range": [
                     147,
@@ -2258,7 +2258,7 @@
                 "guideline": "https://docs.prismacloud.io/en/enterprise-edition/policy-reference/azure-policies/azure-storage-policies/ensure-storage-accounts-adhere-to-the-naming-rules",
                 "details": [],
                 "check_len": null,
-                "definition_context_file_path": "C:\\Users\\Artur\\Desktop\\tcc\\iac_budget\\scenarios\\web_2tier\\reference\\main.tf"
+                "definition_context_file_path": "B:\\Arquivos\\Area de Trabalho\\tcc\\scenarios\\web_2tier\\reference\\main.tf"
             },
             {
                 "check_id": "CKV_AZURE_3",
@@ -2353,7 +2353,7 @@
                     ]
                 ],
                 "file_path": "\\main.tf",
-                "file_abs_path": "C:\\Users\\Artur\\Desktop\\tcc\\iac_budget\\scenarios\\web_2tier\\reference\\main.tf",
+                "file_abs_path": "B:\\Arquivos\\Area de Trabalho\\tcc\\scenarios\\web_2tier\\reference\\main.tf",
                 "repo_file_path": "/scenarios/web_2tier/reference/main.tf",
                 "file_line_range": [
                     147,
@@ -2380,7 +2380,7 @@
                 "guideline": "https://docs.prismacloud.io/en/enterprise-edition/policy-reference/azure-policies/azure-general-policies/azr-general-3",
                 "details": [],
                 "check_len": null,
-                "definition_context_file_path": "C:\\Users\\Artur\\Desktop\\tcc\\iac_budget\\scenarios\\web_2tier\\reference\\main.tf"
+                "definition_context_file_path": "B:\\Arquivos\\Area de Trabalho\\tcc\\scenarios\\web_2tier\\reference\\main.tf"
             },
             {
                 "check_id": "CKV_AZURE_190",
@@ -2475,7 +2475,7 @@
                     ]
                 ],
                 "file_path": "\\main.tf",
-                "file_abs_path": "C:\\Users\\Artur\\Desktop\\tcc\\iac_budget\\scenarios\\web_2tier\\reference\\main.tf",
+                "file_abs_path": "B:\\Arquivos\\Area de Trabalho\\tcc\\scenarios\\web_2tier\\reference\\main.tf",
                 "repo_file_path": "/scenarios/web_2tier/reference/main.tf",
                 "file_line_range": [
                     147,
@@ -2502,7 +2502,7 @@
                 "guideline": "https://docs.prismacloud.io/en/enterprise-edition/policy-reference/azure-policies/azure-networking-policies/azr-networking-190",
                 "details": [],
                 "check_len": null,
-                "definition_context_file_path": "C:\\Users\\Artur\\Desktop\\tcc\\iac_budget\\scenarios\\web_2tier\\reference\\main.tf"
+                "definition_context_file_path": "B:\\Arquivos\\Area de Trabalho\\tcc\\scenarios\\web_2tier\\reference\\main.tf"
             },
             {
                 "check_id": "CKV_AZURE_244",
@@ -2597,7 +2597,7 @@
                     ]
                 ],
                 "file_path": "\\main.tf",
-                "file_abs_path": "C:\\Users\\Artur\\Desktop\\tcc\\iac_budget\\scenarios\\web_2tier\\reference\\main.tf",
+                "file_abs_path": "B:\\Arquivos\\Area de Trabalho\\tcc\\scenarios\\web_2tier\\reference\\main.tf",
                 "repo_file_path": "/scenarios/web_2tier/reference/main.tf",
                 "file_line_range": [
                     147,
@@ -2624,7 +2624,7 @@
                 "guideline": "https://docs.prismacloud.io/en/enterprise-edition/policy-reference/azure-policies/azure-general-policies/bc-azure-244",
                 "details": [],
                 "check_len": null,
-                "definition_context_file_path": "C:\\Users\\Artur\\Desktop\\tcc\\iac_budget\\scenarios\\web_2tier\\reference\\main.tf"
+                "definition_context_file_path": "B:\\Arquivos\\Area de Trabalho\\tcc\\scenarios\\web_2tier\\reference\\main.tf"
             },
             {
                 "check_id": "CKV_AZURE_34",
@@ -2659,7 +2659,7 @@
                     ]
                 ],
                 "file_path": "\\main.tf",
-                "file_abs_path": "C:\\Users\\Artur\\Desktop\\tcc\\iac_budget\\scenarios\\web_2tier\\reference\\main.tf",
+                "file_abs_path": "B:\\Arquivos\\Area de Trabalho\\tcc\\scenarios\\web_2tier\\reference\\main.tf",
                 "repo_file_path": "/scenarios/web_2tier/reference/main.tf",
                 "file_line_range": [
                     168,
@@ -2683,7 +2683,7 @@
                 "guideline": "https://docs.prismacloud.io/en/enterprise-edition/policy-reference/azure-policies/azure-networking-policies/set-public-access-level-to-private-for-blob-containers",
                 "details": [],
                 "check_len": null,
-                "definition_context_file_path": "C:\\Users\\Artur\\Desktop\\tcc\\iac_budget\\scenarios\\web_2tier\\reference\\main.tf"
+                "definition_context_file_path": "B:\\Arquivos\\Area de Trabalho\\tcc\\scenarios\\web_2tier\\reference\\main.tf"
             },
             {
                 "check_id": "CKV2_AZURE_47",
@@ -2824,7 +2824,7 @@
                     ]
                 ],
                 "file_path": "\\main.tf",
-                "file_abs_path": "C:\\Users\\Artur\\Desktop\\tcc\\iac_budget\\scenarios\\web_2tier\\reference\\main.tf",
+                "file_abs_path": "B:\\Arquivos\\Area de Trabalho\\tcc\\scenarios\\web_2tier\\reference\\main.tf",
                 "repo_file_path": "/scenarios/web_2tier/reference/main.tf",
                 "file_line_range": [
                     147,
@@ -2851,7 +2851,87 @@
                 "guideline": "https://docs.prismacloud.io/en/enterprise-edition/policy-reference/azure-policies/azure-iam-policies/bc-azure-2-47",
                 "details": [],
                 "check_len": null,
-                "definition_context_file_path": "C:\\Users\\Artur\\Desktop\\tcc\\iac_budget\\scenarios\\web_2tier\\reference\\main.tf"
+                "definition_context_file_path": "B:\\Arquivos\\Area de Trabalho\\tcc\\scenarios\\web_2tier\\reference\\main.tf"
+            },
+            {
+                "check_id": "CKV2_AZURE_8",
+                "bc_check_id": "BC_AZR_LOGGING_12",
+                "check_name": "Ensure the storage container storing the activity logs is not publicly accessible",
+                "check_result": {
+                    "result": "PASSED",
+                    "entity": {
+                        "azurerm_storage_container": {
+                            "uploads": {
+                                "__end_line__": 172,
+                                "__start_line__": 168,
+                                "container_access_type": [
+                                    "private"
+                                ],
+                                "name": [
+                                    "uploads"
+                                ],
+                                "storage_account_id": [
+                                    "azurerm_storage_account.main.id"
+                                ],
+                                "__address__": "azurerm_storage_container.uploads",
+                                "__provider_address__": "azurerm.default"
+                            }
+                        }
+                    },
+                    "evaluated_keys": [
+                        "enabled",
+                        "resource_type",
+                        "container_access_type"
+                    ]
+                },
+                "code_block": [
+                    [
+                        168,
+                        "resource \"azurerm_storage_container\" \"uploads\" {\n"
+                    ],
+                    [
+                        169,
+                        "  name                  = \"uploads\"\n"
+                    ],
+                    [
+                        170,
+                        "  storage_account_id    = azurerm_storage_account.main.id\n"
+                    ],
+                    [
+                        171,
+                        "  container_access_type = \"private\"\n"
+                    ],
+                    [
+                        172,
+                        "}\n"
+                    ]
+                ],
+                "file_path": "\\main.tf",
+                "file_abs_path": "B:\\Arquivos\\Area de Trabalho\\tcc\\scenarios\\web_2tier\\reference\\main.tf",
+                "repo_file_path": "/scenarios/web_2tier/reference/main.tf",
+                "file_line_range": [
+                    168,
+                    172
+                ],
+                "resource": "azurerm_storage_container.uploads",
+                "evaluations": null,
+                "check_class": "checkov.common.graph.checks_infra.base_check",
+                "fixed_definition": null,
+                "entity_tags": null,
+                "caller_file_path": null,
+                "caller_file_line_range": null,
+                "resource_address": null,
+                "severity": null,
+                "bc_category": null,
+                "benchmarks": null,
+                "description": null,
+                "short_description": null,
+                "vulnerability_details": null,
+                "connected_node": null,
+                "guideline": "https://docs.prismacloud.io/en/enterprise-edition/policy-reference/azure-policies/azure-logging-policies/ensure-the-storage-container-storing-the-activity-logs-is-not-publicly-accessible",
+                "details": [],
+                "check_len": null,
+                "definition_context_file_path": "B:\\Arquivos\\Area de Trabalho\\tcc\\scenarios\\web_2tier\\reference\\main.tf"
             },
             {
                 "check_id": "CKV2_AZURE_25",
@@ -2976,7 +3056,7 @@
                     ]
                 ],
                 "file_path": "\\main.tf",
-                "file_abs_path": "C:\\Users\\Artur\\Desktop\\tcc\\iac_budget\\scenarios\\web_2tier\\reference\\main.tf",
+                "file_abs_path": "B:\\Arquivos\\Area de Trabalho\\tcc\\scenarios\\web_2tier\\reference\\main.tf",
                 "repo_file_path": "/scenarios/web_2tier/reference/main.tf",
                 "file_line_range": [
                     115,
@@ -3003,87 +3083,7 @@
                 "guideline": "https://docs.prismacloud.io/en/enterprise-edition/policy-reference/azure-policies/azure-general-policies/bc-azure-2-25",
                 "details": [],
                 "check_len": null,
-                "definition_context_file_path": "C:\\Users\\Artur\\Desktop\\tcc\\iac_budget\\scenarios\\web_2tier\\reference\\main.tf"
-            },
-            {
-                "check_id": "CKV2_AZURE_8",
-                "bc_check_id": "BC_AZR_LOGGING_12",
-                "check_name": "Ensure the storage container storing the activity logs is not publicly accessible",
-                "check_result": {
-                    "result": "PASSED",
-                    "entity": {
-                        "azurerm_storage_container": {
-                            "uploads": {
-                                "__end_line__": 172,
-                                "__start_line__": 168,
-                                "container_access_type": [
-                                    "private"
-                                ],
-                                "name": [
-                                    "uploads"
-                                ],
-                                "storage_account_id": [
-                                    "azurerm_storage_account.main.id"
-                                ],
-                                "__address__": "azurerm_storage_container.uploads",
-                                "__provider_address__": "azurerm.default"
-                            }
-                        }
-                    },
-                    "evaluated_keys": [
-                        "resource_type",
-                        "enabled",
-                        "container_access_type"
-                    ]
-                },
-                "code_block": [
-                    [
-                        168,
-                        "resource \"azurerm_storage_container\" \"uploads\" {\n"
-                    ],
-                    [
-                        169,
-                        "  name                  = \"uploads\"\n"
-                    ],
-                    [
-                        170,
-                        "  storage_account_id    = azurerm_storage_account.main.id\n"
-                    ],
-                    [
-                        171,
-                        "  container_access_type = \"private\"\n"
-                    ],
-                    [
-                        172,
-                        "}\n"
-                    ]
-                ],
-                "file_path": "\\main.tf",
-                "file_abs_path": "C:\\Users\\Artur\\Desktop\\tcc\\iac_budget\\scenarios\\web_2tier\\reference\\main.tf",
-                "repo_file_path": "/scenarios/web_2tier/reference/main.tf",
-                "file_line_range": [
-                    168,
-                    172
-                ],
-                "resource": "azurerm_storage_container.uploads",
-                "evaluations": null,
-                "check_class": "checkov.common.graph.checks_infra.base_check",
-                "fixed_definition": null,
-                "entity_tags": null,
-                "caller_file_path": null,
-                "caller_file_line_range": null,
-                "resource_address": null,
-                "severity": null,
-                "bc_category": null,
-                "benchmarks": null,
-                "description": null,
-                "short_description": null,
-                "vulnerability_details": null,
-                "connected_node": null,
-                "guideline": "https://docs.prismacloud.io/en/enterprise-edition/policy-reference/azure-policies/azure-logging-policies/ensure-the-storage-container-storing-the-activity-logs-is-not-publicly-accessible",
-                "details": [],
-                "check_len": null,
-                "definition_context_file_path": "C:\\Users\\Artur\\Desktop\\tcc\\iac_budget\\scenarios\\web_2tier\\reference\\main.tf"
+                "definition_context_file_path": "B:\\Arquivos\\Area de Trabalho\\tcc\\scenarios\\web_2tier\\reference\\main.tf"
             }
         ],
         "failed_checks": [
@@ -3160,7 +3160,7 @@
                     ]
                 ],
                 "file_path": "\\main.tf",
-                "file_abs_path": "C:\\Users\\Artur\\Desktop\\tcc\\iac_budget\\scenarios\\web_2tier\\reference\\main.tf",
+                "file_abs_path": "B:\\Arquivos\\Area de Trabalho\\tcc\\scenarios\\web_2tier\\reference\\main.tf",
                 "repo_file_path": "/scenarios/web_2tier/reference/main.tf",
                 "file_line_range": [
                     46,
@@ -3187,7 +3187,7 @@
                 "guideline": "https://docs.prismacloud.io/en/enterprise-edition/policy-reference/azure-policies/azure-general-policies/azr-general-212",
                 "details": [],
                 "check_len": null,
-                "definition_context_file_path": "C:\\Users\\Artur\\Desktop\\tcc\\iac_budget\\scenarios\\web_2tier\\reference\\main.tf"
+                "definition_context_file_path": "B:\\Arquivos\\Area de Trabalho\\tcc\\scenarios\\web_2tier\\reference\\main.tf"
             },
             {
                 "check_id": "CKV_AZURE_225",
@@ -3262,7 +3262,7 @@
                     ]
                 ],
                 "file_path": "\\main.tf",
-                "file_abs_path": "C:\\Users\\Artur\\Desktop\\tcc\\iac_budget\\scenarios\\web_2tier\\reference\\main.tf",
+                "file_abs_path": "B:\\Arquivos\\Area de Trabalho\\tcc\\scenarios\\web_2tier\\reference\\main.tf",
                 "repo_file_path": "/scenarios/web_2tier/reference/main.tf",
                 "file_line_range": [
                     46,
@@ -3289,7 +3289,7 @@
                 "guideline": "https://docs.prismacloud.io/en/enterprise-edition/policy-reference/azure-policies/azure-storage-policies/bc-azure-225",
                 "details": [],
                 "check_len": null,
-                "definition_context_file_path": "C:\\Users\\Artur\\Desktop\\tcc\\iac_budget\\scenarios\\web_2tier\\reference\\main.tf"
+                "definition_context_file_path": "B:\\Arquivos\\Area de Trabalho\\tcc\\scenarios\\web_2tier\\reference\\main.tf"
             },
             {
                 "check_id": "CKV_AZURE_13",
@@ -3442,7 +3442,7 @@
                     ]
                 ],
                 "file_path": "\\main.tf",
-                "file_abs_path": "C:\\Users\\Artur\\Desktop\\tcc\\iac_budget\\scenarios\\web_2tier\\reference\\main.tf",
+                "file_abs_path": "B:\\Arquivos\\Area de Trabalho\\tcc\\scenarios\\web_2tier\\reference\\main.tf",
                 "repo_file_path": "/scenarios/web_2tier/reference/main.tf",
                 "file_line_range": [
                     62,
@@ -3469,7 +3469,7 @@
                 "guideline": "https://docs.prismacloud.io/en/enterprise-edition/policy-reference/azure-policies/azure-general-policies/bc-azr-general-2",
                 "details": [],
                 "check_len": null,
-                "definition_context_file_path": "C:\\Users\\Artur\\Desktop\\tcc\\iac_budget\\scenarios\\web_2tier\\reference\\main.tf"
+                "definition_context_file_path": "B:\\Arquivos\\Area de Trabalho\\tcc\\scenarios\\web_2tier\\reference\\main.tf"
             },
             {
                 "check_id": "CKV_AZURE_17",
@@ -3624,7 +3624,7 @@
                     ]
                 ],
                 "file_path": "\\main.tf",
-                "file_abs_path": "C:\\Users\\Artur\\Desktop\\tcc\\iac_budget\\scenarios\\web_2tier\\reference\\main.tf",
+                "file_abs_path": "B:\\Arquivos\\Area de Trabalho\\tcc\\scenarios\\web_2tier\\reference\\main.tf",
                 "repo_file_path": "/scenarios/web_2tier/reference/main.tf",
                 "file_line_range": [
                     62,
@@ -3651,7 +3651,7 @@
                 "guideline": "https://docs.prismacloud.io/en/enterprise-edition/policy-reference/azure-policies/azure-networking-policies/bc-azr-networking-7",
                 "details": [],
                 "check_len": null,
-                "definition_context_file_path": "C:\\Users\\Artur\\Desktop\\tcc\\iac_budget\\scenarios\\web_2tier\\reference\\main.tf"
+                "definition_context_file_path": "B:\\Arquivos\\Area de Trabalho\\tcc\\scenarios\\web_2tier\\reference\\main.tf"
             },
             {
                 "check_id": "CKV_AZURE_65",
@@ -3806,7 +3806,7 @@
                     ]
                 ],
                 "file_path": "\\main.tf",
-                "file_abs_path": "C:\\Users\\Artur\\Desktop\\tcc\\iac_budget\\scenarios\\web_2tier\\reference\\main.tf",
+                "file_abs_path": "B:\\Arquivos\\Area de Trabalho\\tcc\\scenarios\\web_2tier\\reference\\main.tf",
                 "repo_file_path": "/scenarios/web_2tier/reference/main.tf",
                 "file_line_range": [
                     62,
@@ -3833,7 +3833,7 @@
                 "guideline": "https://docs.prismacloud.io/en/enterprise-edition/policy-reference/azure-policies/azure-logging-policies/tbdensure-that-app-service-enables-detailed-error-messages",
                 "details": [],
                 "check_len": null,
-                "definition_context_file_path": "C:\\Users\\Artur\\Desktop\\tcc\\iac_budget\\scenarios\\web_2tier\\reference\\main.tf"
+                "definition_context_file_path": "B:\\Arquivos\\Area de Trabalho\\tcc\\scenarios\\web_2tier\\reference\\main.tf"
             },
             {
                 "check_id": "CKV_AZURE_66",
@@ -3988,7 +3988,7 @@
                     ]
                 ],
                 "file_path": "\\main.tf",
-                "file_abs_path": "C:\\Users\\Artur\\Desktop\\tcc\\iac_budget\\scenarios\\web_2tier\\reference\\main.tf",
+                "file_abs_path": "B:\\Arquivos\\Area de Trabalho\\tcc\\scenarios\\web_2tier\\reference\\main.tf",
                 "repo_file_path": "/scenarios/web_2tier/reference/main.tf",
                 "file_line_range": [
                     62,
@@ -4015,7 +4015,7 @@
                 "guideline": "https://docs.prismacloud.io/en/enterprise-edition/policy-reference/azure-policies/azure-logging-policies/ensure-that-app-service-enables-failed-request-tracing",
                 "details": [],
                 "check_len": null,
-                "definition_context_file_path": "C:\\Users\\Artur\\Desktop\\tcc\\iac_budget\\scenarios\\web_2tier\\reference\\main.tf"
+                "definition_context_file_path": "B:\\Arquivos\\Area de Trabalho\\tcc\\scenarios\\web_2tier\\reference\\main.tf"
             },
             {
                 "check_id": "CKV_AZURE_63",
@@ -4170,7 +4170,7 @@
                     ]
                 ],
                 "file_path": "\\main.tf",
-                "file_abs_path": "C:\\Users\\Artur\\Desktop\\tcc\\iac_budget\\scenarios\\web_2tier\\reference\\main.tf",
+                "file_abs_path": "B:\\Arquivos\\Area de Trabalho\\tcc\\scenarios\\web_2tier\\reference\\main.tf",
                 "repo_file_path": "/scenarios/web_2tier/reference/main.tf",
                 "file_line_range": [
                     62,
@@ -4197,7 +4197,7 @@
                 "guideline": "https://docs.prismacloud.io/en/enterprise-edition/policy-reference/azure-policies/azure-logging-policies/ensure-that-app-service-enables-http-logging",
                 "details": [],
                 "check_len": null,
-                "definition_context_file_path": "C:\\Users\\Artur\\Desktop\\tcc\\iac_budget\\scenarios\\web_2tier\\reference\\main.tf"
+                "definition_context_file_path": "B:\\Arquivos\\Area de Trabalho\\tcc\\scenarios\\web_2tier\\reference\\main.tf"
             },
             {
                 "check_id": "CKV_AZURE_222",
@@ -4352,7 +4352,7 @@
                     ]
                 ],
                 "file_path": "\\main.tf",
-                "file_abs_path": "C:\\Users\\Artur\\Desktop\\tcc\\iac_budget\\scenarios\\web_2tier\\reference\\main.tf",
+                "file_abs_path": "B:\\Arquivos\\Area de Trabalho\\tcc\\scenarios\\web_2tier\\reference\\main.tf",
                 "repo_file_path": "/scenarios/web_2tier/reference/main.tf",
                 "file_line_range": [
                     62,
@@ -4379,7 +4379,7 @@
                 "guideline": "https://docs.prismacloud.io/en/enterprise-edition/policy-reference/azure-policies/azure-networking-policies/azr-networking-63",
                 "details": [],
                 "check_len": null,
-                "definition_context_file_path": "C:\\Users\\Artur\\Desktop\\tcc\\iac_budget\\scenarios\\web_2tier\\reference\\main.tf"
+                "definition_context_file_path": "B:\\Arquivos\\Area de Trabalho\\tcc\\scenarios\\web_2tier\\reference\\main.tf"
             },
             {
                 "check_id": "CKV_AZURE_213",
@@ -4534,7 +4534,7 @@
                     ]
                 ],
                 "file_path": "\\main.tf",
-                "file_abs_path": "C:\\Users\\Artur\\Desktop\\tcc\\iac_budget\\scenarios\\web_2tier\\reference\\main.tf",
+                "file_abs_path": "B:\\Arquivos\\Area de Trabalho\\tcc\\scenarios\\web_2tier\\reference\\main.tf",
                 "repo_file_path": "/scenarios/web_2tier/reference/main.tf",
                 "file_line_range": [
                     62,
@@ -4561,7 +4561,7 @@
                 "guideline": "https://docs.prismacloud.io/en/enterprise-edition/policy-reference/azure-policies/azure-networking-policies/azr-networking-213",
                 "details": [],
                 "check_len": null,
-                "definition_context_file_path": "C:\\Users\\Artur\\Desktop\\tcc\\iac_budget\\scenarios\\web_2tier\\reference\\main.tf"
+                "definition_context_file_path": "B:\\Arquivos\\Area de Trabalho\\tcc\\scenarios\\web_2tier\\reference\\main.tf"
             },
             {
                 "check_id": "CKV_AZURE_88",
@@ -4716,7 +4716,7 @@
                     ]
                 ],
                 "file_path": "\\main.tf",
-                "file_abs_path": "C:\\Users\\Artur\\Desktop\\tcc\\iac_budget\\scenarios\\web_2tier\\reference\\main.tf",
+                "file_abs_path": "B:\\Arquivos\\Area de Trabalho\\tcc\\scenarios\\web_2tier\\reference\\main.tf",
                 "repo_file_path": "/scenarios/web_2tier/reference/main.tf",
                 "file_line_range": [
                     62,
@@ -4743,7 +4743,7 @@
                 "guideline": "https://docs.prismacloud.io/en/enterprise-edition/policy-reference/azure-policies/azure-general-policies/ensure-that-app-services-use-azure-files",
                 "details": [],
                 "check_len": null,
-                "definition_context_file_path": "C:\\Users\\Artur\\Desktop\\tcc\\iac_budget\\scenarios\\web_2tier\\reference\\main.tf"
+                "definition_context_file_path": "B:\\Arquivos\\Area de Trabalho\\tcc\\scenarios\\web_2tier\\reference\\main.tf"
             },
             {
                 "check_id": "CKV_AZURE_113",
@@ -4806,7 +4806,7 @@
                     ]
                 ],
                 "file_path": "\\main.tf",
-                "file_abs_path": "C:\\Users\\Artur\\Desktop\\tcc\\iac_budget\\scenarios\\web_2tier\\reference\\main.tf",
+                "file_abs_path": "B:\\Arquivos\\Area de Trabalho\\tcc\\scenarios\\web_2tier\\reference\\main.tf",
                 "repo_file_path": "/scenarios/web_2tier/reference/main.tf",
                 "file_line_range": [
                     102,
@@ -4833,7 +4833,7 @@
                 "guideline": "https://docs.prismacloud.io/en/enterprise-edition/policy-reference/azure-policies/azure-networking-policies/ensure-that-sql-server-disables-public-network-access",
                 "details": [],
                 "check_len": null,
-                "definition_context_file_path": "C:\\Users\\Artur\\Desktop\\tcc\\iac_budget\\scenarios\\web_2tier\\reference\\main.tf"
+                "definition_context_file_path": "B:\\Arquivos\\Area de Trabalho\\tcc\\scenarios\\web_2tier\\reference\\main.tf"
             },
             {
                 "check_id": "CKV_AZURE_224",
@@ -4924,7 +4924,7 @@
                     ]
                 ],
                 "file_path": "\\main.tf",
-                "file_abs_path": "C:\\Users\\Artur\\Desktop\\tcc\\iac_budget\\scenarios\\web_2tier\\reference\\main.tf",
+                "file_abs_path": "B:\\Arquivos\\Area de Trabalho\\tcc\\scenarios\\web_2tier\\reference\\main.tf",
                 "repo_file_path": "/scenarios/web_2tier/reference/main.tf",
                 "file_line_range": [
                     115,
@@ -4951,7 +4951,7 @@
                 "guideline": "https://docs.prismacloud.io/en/enterprise-edition/policy-reference/azure-policies/azure-logging-policies/bc-azure-224",
                 "details": [],
                 "check_len": null,
-                "definition_context_file_path": "C:\\Users\\Artur\\Desktop\\tcc\\iac_budget\\scenarios\\web_2tier\\reference\\main.tf"
+                "definition_context_file_path": "B:\\Arquivos\\Area de Trabalho\\tcc\\scenarios\\web_2tier\\reference\\main.tf"
             },
             {
                 "check_id": "CKV_AZURE_229",
@@ -5042,7 +5042,7 @@
                     ]
                 ],
                 "file_path": "\\main.tf",
-                "file_abs_path": "C:\\Users\\Artur\\Desktop\\tcc\\iac_budget\\scenarios\\web_2tier\\reference\\main.tf",
+                "file_abs_path": "B:\\Arquivos\\Area de Trabalho\\tcc\\scenarios\\web_2tier\\reference\\main.tf",
                 "repo_file_path": "/scenarios/web_2tier/reference/main.tf",
                 "file_line_range": [
                     115,
@@ -5069,7 +5069,7 @@
                 "guideline": "https://docs.prismacloud.io/en/enterprise-edition/policy-reference/azure-policies/azure-storage-policies/bc-azure-229",
                 "details": [],
                 "check_len": null,
-                "definition_context_file_path": "C:\\Users\\Artur\\Desktop\\tcc\\iac_budget\\scenarios\\web_2tier\\reference\\main.tf"
+                "definition_context_file_path": "B:\\Arquivos\\Area de Trabalho\\tcc\\scenarios\\web_2tier\\reference\\main.tf"
             },
             {
                 "check_id": "CKV_AZURE_59",
@@ -5164,7 +5164,7 @@
                     ]
                 ],
                 "file_path": "\\main.tf",
-                "file_abs_path": "C:\\Users\\Artur\\Desktop\\tcc\\iac_budget\\scenarios\\web_2tier\\reference\\main.tf",
+                "file_abs_path": "B:\\Arquivos\\Area de Trabalho\\tcc\\scenarios\\web_2tier\\reference\\main.tf",
                 "repo_file_path": "/scenarios/web_2tier/reference/main.tf",
                 "file_line_range": [
                     147,
@@ -5191,7 +5191,7 @@
                 "guideline": "https://docs.prismacloud.io/en/enterprise-edition/policy-reference/azure-policies/azure-networking-policies/ensure-that-storage-accounts-disallow-public-access",
                 "details": [],
                 "check_len": null,
-                "definition_context_file_path": "C:\\Users\\Artur\\Desktop\\tcc\\iac_budget\\scenarios\\web_2tier\\reference\\main.tf"
+                "definition_context_file_path": "B:\\Arquivos\\Area de Trabalho\\tcc\\scenarios\\web_2tier\\reference\\main.tf"
             },
             {
                 "check_id": "CKV_AZURE_33",
@@ -5286,7 +5286,7 @@
                     ]
                 ],
                 "file_path": "\\main.tf",
-                "file_abs_path": "C:\\Users\\Artur\\Desktop\\tcc\\iac_budget\\scenarios\\web_2tier\\reference\\main.tf",
+                "file_abs_path": "B:\\Arquivos\\Area de Trabalho\\tcc\\scenarios\\web_2tier\\reference\\main.tf",
                 "repo_file_path": "/scenarios/web_2tier/reference/main.tf",
                 "file_line_range": [
                     147,
@@ -5313,7 +5313,7 @@
                 "guideline": "https://docs.prismacloud.io/en/enterprise-edition/policy-reference/azure-policies/azure-logging-policies/enable-requests-on-storage-logging-for-queue-service",
                 "details": [],
                 "check_len": null,
-                "definition_context_file_path": "C:\\Users\\Artur\\Desktop\\tcc\\iac_budget\\scenarios\\web_2tier\\reference\\main.tf"
+                "definition_context_file_path": "B:\\Arquivos\\Area de Trabalho\\tcc\\scenarios\\web_2tier\\reference\\main.tf"
             },
             {
                 "check_id": "CKV_AZURE_206",
@@ -5408,7 +5408,7 @@
                     ]
                 ],
                 "file_path": "\\main.tf",
-                "file_abs_path": "C:\\Users\\Artur\\Desktop\\tcc\\iac_budget\\scenarios\\web_2tier\\reference\\main.tf",
+                "file_abs_path": "B:\\Arquivos\\Area de Trabalho\\tcc\\scenarios\\web_2tier\\reference\\main.tf",
                 "repo_file_path": "/scenarios/web_2tier/reference/main.tf",
                 "file_line_range": [
                     147,
@@ -5435,7 +5435,7 @@
                 "guideline": "https://docs.prismacloud.io/en/enterprise-edition/policy-reference/azure-policies/azure-general-policies/azr-general-206",
                 "details": [],
                 "check_len": null,
-                "definition_context_file_path": "C:\\Users\\Artur\\Desktop\\tcc\\iac_budget\\scenarios\\web_2tier\\reference\\main.tf"
+                "definition_context_file_path": "B:\\Arquivos\\Area de Trabalho\\tcc\\scenarios\\web_2tier\\reference\\main.tf"
             },
             {
                 "check_id": "CKV2_AZURE_27",
@@ -5539,7 +5539,7 @@
                     ]
                 ],
                 "file_path": "\\main.tf",
-                "file_abs_path": "C:\\Users\\Artur\\Desktop\\tcc\\iac_budget\\scenarios\\web_2tier\\reference\\main.tf",
+                "file_abs_path": "B:\\Arquivos\\Area de Trabalho\\tcc\\scenarios\\web_2tier\\reference\\main.tf",
                 "repo_file_path": "/scenarios/web_2tier/reference/main.tf",
                 "file_line_range": [
                     102,
@@ -5566,7 +5566,7 @@
                 "guideline": "https://docs.prismacloud.io/en/enterprise-edition/policy-reference/azure-policies/azure-general-policies/azr-general-85",
                 "details": [],
                 "check_len": null,
-                "definition_context_file_path": "C:\\Users\\Artur\\Desktop\\tcc\\iac_budget\\scenarios\\web_2tier\\reference\\main.tf"
+                "definition_context_file_path": "B:\\Arquivos\\Area de Trabalho\\tcc\\scenarios\\web_2tier\\reference\\main.tf"
             },
             {
                 "check_id": "CKV2_AZURE_45",
@@ -5669,7 +5669,7 @@
                     ]
                 ],
                 "file_path": "\\main.tf",
-                "file_abs_path": "C:\\Users\\Artur\\Desktop\\tcc\\iac_budget\\scenarios\\web_2tier\\reference\\main.tf",
+                "file_abs_path": "B:\\Arquivos\\Area de Trabalho\\tcc\\scenarios\\web_2tier\\reference\\main.tf",
                 "repo_file_path": "/scenarios/web_2tier/reference/main.tf",
                 "file_line_range": [
                     102,
@@ -5696,7 +5696,7 @@
                 "guideline": "https://docs.prismacloud.io/en/enterprise-edition/policy-reference/azure-policies/azure-general-policies/bc-azure-2-45",
                 "details": [],
                 "check_len": null,
-                "definition_context_file_path": "C:\\Users\\Artur\\Desktop\\tcc\\iac_budget\\scenarios\\web_2tier\\reference\\main.tf"
+                "definition_context_file_path": "B:\\Arquivos\\Area de Trabalho\\tcc\\scenarios\\web_2tier\\reference\\main.tf"
             },
             {
                 "check_id": "CKV2_AZURE_34",
@@ -5758,7 +5758,7 @@
                     ]
                 ],
                 "file_path": "\\main.tf",
-                "file_abs_path": "C:\\Users\\Artur\\Desktop\\tcc\\iac_budget\\scenarios\\web_2tier\\reference\\main.tf",
+                "file_abs_path": "B:\\Arquivos\\Area de Trabalho\\tcc\\scenarios\\web_2tier\\reference\\main.tf",
                 "repo_file_path": "/scenarios/web_2tier/reference/main.tf",
                 "file_line_range": [
                     136,
@@ -5782,7 +5782,7 @@
                 "guideline": "https://docs.prismacloud.io/en/enterprise-edition/policy-reference/azure-policies/azure-networking-policies/bc-azure-2-34",
                 "details": [],
                 "check_len": null,
-                "definition_context_file_path": "C:\\Users\\Artur\\Desktop\\tcc\\iac_budget\\scenarios\\web_2tier\\reference\\main.tf"
+                "definition_context_file_path": "B:\\Arquivos\\Area de Trabalho\\tcc\\scenarios\\web_2tier\\reference\\main.tf"
             },
             {
                 "check_id": "CKV2_AZURE_40",
@@ -5923,7 +5923,7 @@
                     ]
                 ],
                 "file_path": "\\main.tf",
-                "file_abs_path": "C:\\Users\\Artur\\Desktop\\tcc\\iac_budget\\scenarios\\web_2tier\\reference\\main.tf",
+                "file_abs_path": "B:\\Arquivos\\Area de Trabalho\\tcc\\scenarios\\web_2tier\\reference\\main.tf",
                 "repo_file_path": "/scenarios/web_2tier/reference/main.tf",
                 "file_line_range": [
                     147,
@@ -5950,7 +5950,7 @@
                 "guideline": "https://docs.prismacloud.io/en/enterprise-edition/policy-reference/azure-policies/azure-iam-policies/bc-azure-2-40",
                 "details": [],
                 "check_len": null,
-                "definition_context_file_path": "C:\\Users\\Artur\\Desktop\\tcc\\iac_budget\\scenarios\\web_2tier\\reference\\main.tf"
+                "definition_context_file_path": "B:\\Arquivos\\Area de Trabalho\\tcc\\scenarios\\web_2tier\\reference\\main.tf"
             },
             {
                 "check_id": "CKV2_AZURE_33",
@@ -6091,7 +6091,7 @@
                     ]
                 ],
                 "file_path": "\\main.tf",
-                "file_abs_path": "C:\\Users\\Artur\\Desktop\\tcc\\iac_budget\\scenarios\\web_2tier\\reference\\main.tf",
+                "file_abs_path": "B:\\Arquivos\\Area de Trabalho\\tcc\\scenarios\\web_2tier\\reference\\main.tf",
                 "repo_file_path": "/scenarios/web_2tier/reference/main.tf",
                 "file_line_range": [
                     147,
@@ -6118,7 +6118,7 @@
                 "guideline": "https://docs.prismacloud.io/en/enterprise-edition/policy-reference/azure-policies/azure-general-policies/bc-azure-2-33",
                 "details": [],
                 "check_len": null,
-                "definition_context_file_path": "C:\\Users\\Artur\\Desktop\\tcc\\iac_budget\\scenarios\\web_2tier\\reference\\main.tf"
+                "definition_context_file_path": "B:\\Arquivos\\Area de Trabalho\\tcc\\scenarios\\web_2tier\\reference\\main.tf"
             },
             {
                 "check_id": "CKV2_AZURE_41",
@@ -6173,9 +6173,9 @@
                         }
                     },
                     "evaluated_keys": [
-                        "sas_policy/expiration_period",
                         "sas_policy",
-                        "shared_access_key_enabled"
+                        "shared_access_key_enabled",
+                        "sas_policy/expiration_period"
                     ]
                 },
                 "code_block": [
@@ -6261,7 +6261,7 @@
                     ]
                 ],
                 "file_path": "\\main.tf",
-                "file_abs_path": "C:\\Users\\Artur\\Desktop\\tcc\\iac_budget\\scenarios\\web_2tier\\reference\\main.tf",
+                "file_abs_path": "B:\\Arquivos\\Area de Trabalho\\tcc\\scenarios\\web_2tier\\reference\\main.tf",
                 "repo_file_path": "/scenarios/web_2tier/reference/main.tf",
                 "file_line_range": [
                     147,
@@ -6288,7 +6288,7 @@
                 "guideline": "https://docs.prismacloud.io/en/enterprise-edition/policy-reference/azure-policies/azure-iam-policies/bc-azure-2-41",
                 "details": [],
                 "check_len": null,
-                "definition_context_file_path": "C:\\Users\\Artur\\Desktop\\tcc\\iac_budget\\scenarios\\web_2tier\\reference\\main.tf"
+                "definition_context_file_path": "B:\\Arquivos\\Area de Trabalho\\tcc\\scenarios\\web_2tier\\reference\\main.tf"
             },
             {
                 "check_id": "CKV2_AZURE_38",
@@ -6343,8 +6343,8 @@
                         }
                     },
                     "evaluated_keys": [
-                        "account_kind",
                         "blob_properties/delete_retention_policy/days",
+                        "account_kind",
                         "blob_properties/delete_retention_policy"
                     ]
                 },
@@ -6431,7 +6431,7 @@
                     ]
                 ],
                 "file_path": "\\main.tf",
-                "file_abs_path": "C:\\Users\\Artur\\Desktop\\tcc\\iac_budget\\scenarios\\web_2tier\\reference\\main.tf",
+                "file_abs_path": "B:\\Arquivos\\Area de Trabalho\\tcc\\scenarios\\web_2tier\\reference\\main.tf",
                 "repo_file_path": "/scenarios/web_2tier/reference/main.tf",
                 "file_line_range": [
                     147,
@@ -6458,7 +6458,7 @@
                 "guideline": "https://docs.prismacloud.io/en/enterprise-edition/policy-reference/azure-policies/azure-general-policies/bc-azure-2-38",
                 "details": [],
                 "check_len": null,
-                "definition_context_file_path": "C:\\Users\\Artur\\Desktop\\tcc\\iac_budget\\scenarios\\web_2tier\\reference\\main.tf"
+                "definition_context_file_path": "B:\\Arquivos\\Area de Trabalho\\tcc\\scenarios\\web_2tier\\reference\\main.tf"
             },
             {
                 "check_id": "CKV2_AZURE_2",
@@ -6507,8 +6507,8 @@
                         }
                     },
                     "evaluated_keys": [
-                        "resource_type",
-                        "state"
+                        "state",
+                        "resource_type"
                     ]
                 },
                 "code_block": [
@@ -6562,7 +6562,7 @@
                     ]
                 ],
                 "file_path": "\\main.tf",
-                "file_abs_path": "C:\\Users\\Artur\\Desktop\\tcc\\iac_budget\\scenarios\\web_2tier\\reference\\main.tf",
+                "file_abs_path": "B:\\Arquivos\\Area de Trabalho\\tcc\\scenarios\\web_2tier\\reference\\main.tf",
                 "repo_file_path": "/scenarios/web_2tier/reference/main.tf",
                 "file_line_range": [
                     102,
@@ -6589,7 +6589,7 @@
                 "guideline": "https://docs.prismacloud.io/en/enterprise-edition/policy-reference/azure-policies/azure-general-policies/ensure-that-vulnerability-assessment-va-is-enabled-on-a-sql-server-by-setting-a-storage-account",
                 "details": [],
                 "check_len": null,
-                "definition_context_file_path": "C:\\Users\\Artur\\Desktop\\tcc\\iac_budget\\scenarios\\web_2tier\\reference\\main.tf"
+                "definition_context_file_path": "B:\\Arquivos\\Area de Trabalho\\tcc\\scenarios\\web_2tier\\reference\\main.tf"
             },
             {
                 "check_id": "CKV_AZURE_23",
@@ -6694,7 +6694,7 @@
                     ]
                 ],
                 "file_path": "\\main.tf",
-                "file_abs_path": "C:\\Users\\Artur\\Desktop\\tcc\\iac_budget\\scenarios\\web_2tier\\reference\\main.tf",
+                "file_abs_path": "B:\\Arquivos\\Area de Trabalho\\tcc\\scenarios\\web_2tier\\reference\\main.tf",
                 "repo_file_path": "/scenarios/web_2tier/reference/main.tf",
                 "file_line_range": [
                     102,
@@ -6721,7 +6721,7 @@
                 "guideline": "https://docs.prismacloud.io/en/enterprise-edition/policy-reference/azure-policies/azure-logging-policies/bc-azr-logging-2",
                 "details": [],
                 "check_len": null,
-                "definition_context_file_path": "C:\\Users\\Artur\\Desktop\\tcc\\iac_budget\\scenarios\\web_2tier\\reference\\main.tf"
+                "definition_context_file_path": "B:\\Arquivos\\Area de Trabalho\\tcc\\scenarios\\web_2tier\\reference\\main.tf"
             },
             {
                 "check_id": "CKV_AZURE_24",
@@ -6770,8 +6770,8 @@
                         }
                     },
                     "evaluated_keys": [
-                        "resource_type",
                         "retention_in_days",
+                        "resource_type",
                         "extended_auditing_policy/*/retention_in_days"
                     ]
                 },
@@ -6826,7 +6826,7 @@
                     ]
                 ],
                 "file_path": "\\main.tf",
-                "file_abs_path": "C:\\Users\\Artur\\Desktop\\tcc\\iac_budget\\scenarios\\web_2tier\\reference\\main.tf",
+                "file_abs_path": "B:\\Arquivos\\Area de Trabalho\\tcc\\scenarios\\web_2tier\\reference\\main.tf",
                 "repo_file_path": "/scenarios/web_2tier/reference/main.tf",
                 "file_line_range": [
                     102,
@@ -6853,7 +6853,7 @@
                 "guideline": "https://docs.prismacloud.io/en/enterprise-edition/policy-reference/azure-policies/azure-logging-policies/bc-azr-logging-3",
                 "details": [],
                 "check_len": null,
-                "definition_context_file_path": "C:\\Users\\Artur\\Desktop\\tcc\\iac_budget\\scenarios\\web_2tier\\reference\\main.tf"
+                "definition_context_file_path": "B:\\Arquivos\\Area de Trabalho\\tcc\\scenarios\\web_2tier\\reference\\main.tf"
             },
             {
                 "check_id": "CKV2_AZURE_1",
@@ -6908,8 +6908,8 @@
                         }
                     },
                     "evaluated_keys": [
-                        "resource_type",
-                        "customer_managed_key/key_vault_key_id"
+                        "customer_managed_key/key_vault_key_id",
+                        "resource_type"
                     ]
                 },
                 "code_block": [
@@ -6995,7 +6995,7 @@
                     ]
                 ],
                 "file_path": "\\main.tf",
-                "file_abs_path": "C:\\Users\\Artur\\Desktop\\tcc\\iac_budget\\scenarios\\web_2tier\\reference\\main.tf",
+                "file_abs_path": "B:\\Arquivos\\Area de Trabalho\\tcc\\scenarios\\web_2tier\\reference\\main.tf",
                 "repo_file_path": "/scenarios/web_2tier/reference/main.tf",
                 "file_line_range": [
                     147,
@@ -7022,7 +7022,7 @@
                 "guideline": "https://docs.prismacloud.io/en/enterprise-edition/policy-reference/azure-policies/azure-general-policies/ensure-storage-for-critical-data-are-encrypted-with-customer-managed-key",
                 "details": [],
                 "check_len": null,
-                "definition_context_file_path": "C:\\Users\\Artur\\Desktop\\tcc\\iac_budget\\scenarios\\web_2tier\\reference\\main.tf"
+                "definition_context_file_path": "B:\\Arquivos\\Area de Trabalho\\tcc\\scenarios\\web_2tier\\reference\\main.tf"
             },
             {
                 "check_id": "CKV2_AZURE_21",
@@ -7050,9 +7050,9 @@
                         }
                     },
                     "evaluated_keys": [
-                        "resource_type",
                         "container_access_type",
-                        "blob_container_names"
+                        "blob_container_names",
+                        "resource_type"
                     ]
                 },
                 "code_block": [
@@ -7078,7 +7078,7 @@
                     ]
                 ],
                 "file_path": "\\main.tf",
-                "file_abs_path": "C:\\Users\\Artur\\Desktop\\tcc\\iac_budget\\scenarios\\web_2tier\\reference\\main.tf",
+                "file_abs_path": "B:\\Arquivos\\Area de Trabalho\\tcc\\scenarios\\web_2tier\\reference\\main.tf",
                 "repo_file_path": "/scenarios/web_2tier/reference/main.tf",
                 "file_line_range": [
                     168,
@@ -7102,7 +7102,7 @@
                 "guideline": "https://docs.prismacloud.io/en/enterprise-edition/policy-reference/azure-policies/azure-logging-policies/ensure-storage-logging-is-enabled-for-blob-service-for-read-requests",
                 "details": [],
                 "check_len": null,
-                "definition_context_file_path": "C:\\Users\\Artur\\Desktop\\tcc\\iac_budget\\scenarios\\web_2tier\\reference\\main.tf"
+                "definition_context_file_path": "B:\\Arquivos\\Area de Trabalho\\tcc\\scenarios\\web_2tier\\reference\\main.tf"
             }
         ],
         "skipped_checks": [],

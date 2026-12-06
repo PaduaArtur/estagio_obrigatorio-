@@ -1,0 +1,35 @@
+{
+  "format_version": "1.0",
+  "valid": true,
+  "error_count": 0,
+  "warning_count": 1,
+  "diagnostics": [
+    {
+      "severity": "warning",
+      "summary": "Argument is deprecated",
+      "detail": "This property has been renamed to `rbac_authorization_enabled` and will be removed in v5.0 of the provider",
+      "address": "azurerm_key_vault.main",
+      "range": {
+        "filename": "main.tf",
+        "start": {
+          "line": 39,
+          "column": 31,
+          "byte": 1010
+        },
+        "end": {
+          "line": 39,
+          "column": 35,
+          "byte": 1014
+        }
+      },
+      "snippet": {
+        "context": "resource \"azurerm_key_vault\" \"main\"",
+        "code": "  enable_rbac_authorization = true",
+        "start_line": 39,
+        "highlight_start_offset": 30,
+        "highlight_end_offset": 34,
+        "values": []
+      }
+    }
+  ]
+}

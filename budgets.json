@@ -6,7 +6,18 @@
       "100": 100.78,
       "120": 120.93
     },
-    "data": "2026-10-18T14:51:10+00:00",
+    "data": "2026-12-06T14:52:57+00:00",
+    "infracost_versao": "Infracost v0.10.46",
+    "usage_file": "infracost-usage.yml"
+  },
+  "web_2tier_v2": {
+    "custo_referencia_usd": 467.69,
+    "tetos": {
+      "60": 280.61,
+      "100": 467.69,
+      "120": 561.23
+    },
+    "data": "2026-12-06T14:52:21+00:00",
     "infracost_versao": "Infracost v0.10.46",
     "usage_file": "infracost-usage.yml"
   }

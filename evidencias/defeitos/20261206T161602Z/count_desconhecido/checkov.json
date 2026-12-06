@@ -1,0 +1,1238 @@
+{
+    "check_type": "terraform",
+    "results": {
+        "passed_checks": [
+            {
+                "check_id": "CKV_AZURE_36",
+                "bc_check_id": "BC_AZR_NETWORKING_16",
+                "check_name": "Ensure 'Trusted Microsoft Services' is enabled for Storage Account access",
+                "check_result": {
+                    "result": "PASSED",
+                    "evaluated_keys": []
+                },
+                "code_block": [
+                    [
+                        21,
+                        "resource \"azurerm_storage_account\" \"st\" {\n"
+                    ],
+                    [
+                        22,
+                        "  count                    = length(azurerm_resource_group.rg.id) > 0 ? 1 : 0\n"
+                    ],
+                    [
+                        23,
+                        "  name                     = \"stdefeitocount01\"\n"
+                    ],
+                    [
+                        24,
+                        "  resource_group_name      = azurerm_resource_group.rg.name\n"
+                    ],
+                    [
+                        25,
+                        "  location                 = azurerm_resource_group.rg.location\n"
+                    ],
+                    [
+                        26,
+                        "  account_tier             = \"Standard\"\n"
+                    ],
+                    [
+                        27,
+                        "  account_replication_type = \"LRS\"\n"
+                    ],
+                    [
+                        28,
+                        "}\n"
+                    ]
+                ],
+                "file_path": "\\main.tf",
+                "file_abs_path": "B:\\Arquivos\\Area de Trabalho\\tcc\\evidencias\\defeitos\\20261206T161602Z\\count_desconhecido\\main.tf",
+                "repo_file_path": "/evidencias/defeitos/20261206T161602Z/count_desconhecido/main.tf",
+                "file_line_range": [
+                    21,
+                    28
+                ],
+                "resource": "azurerm_storage_account.st[0]",
+                "evaluations": null,
+                "check_class": "checkov.terraform.checks.resource.azure.StorageAccountAzureServicesAccessEnabled",
+                "fixed_definition": null,
+                "entity_tags": null,
+                "caller_file_path": null,
+                "caller_file_line_range": null,
+                "resource_address": null,
+                "severity": null,
+                "bc_category": null,
+                "benchmarks": null,
+                "description": null,
+                "short_description": null,
+                "vulnerability_details": null,
+                "connected_node": null,
+                "guideline": "https://docs.prismacloud.io/en/enterprise-edition/policy-reference/azure-policies/azure-networking-policies/enable-trusted-microsoft-services-for-storage-account-access",
+                "details": [],
+                "check_len": null,
+                "definition_context_file_path": "B:\\Arquivos\\Area de Trabalho\\tcc\\evidencias\\defeitos\\20261206T161602Z\\count_desconhecido\\main.tf"
+            },
+            {
+                "check_id": "CKV_AZURE_43",
+                "bc_check_id": "BC_AZR_STORAGE_3",
+                "check_name": "Ensure Storage Accounts adhere to the naming rules",
+                "check_result": {
+                    "result": "PASSED",
+                    "evaluated_keys": [
+                        "name"
+                    ]
+                },
+                "code_block": [
+                    [
+                        21,
+                        "resource \"azurerm_storage_account\" \"st\" {\n"
+                    ],
+                    [
+                        22,
+                        "  count                    = length(azurerm_resource_group.rg.id) > 0 ? 1 : 0\n"
+                    ],
+                    [
+                        23,
+                        "  name                     = \"stdefeitocount01\"\n"
+                    ],
+                    [
+                        24,
+                        "  resource_group_name      = azurerm_resource_group.rg.name\n"
+                    ],
+                    [
+                        25,
+                        "  location                 = azurerm_resource_group.rg.location\n"
+                    ],
+                    [
+                        26,
+                        "  account_tier             = \"Standard\"\n"
+                    ],
+                    [
+                        27,
+                        "  account_replication_type = \"LRS\"\n"
+                    ],
+                    [
+                        28,
+                        "}\n"
+                    ]
+                ],
+                "file_path": "\\main.tf",
+                "file_abs_path": "B:\\Arquivos\\Area de Trabalho\\tcc\\evidencias\\defeitos\\20261206T161602Z\\count_desconhecido\\main.tf",
+                "repo_file_path": "/evidencias/defeitos/20261206T161602Z/count_desconhecido/main.tf",
+                "file_line_range": [
+                    21,
+                    28
+                ],
+                "resource": "azurerm_storage_account.st[0]",
+                "evaluations": null,
+                "check_class": "checkov.terraform.checks.resource.azure.StorageAccountName",
+                "fixed_definition": null,
+                "entity_tags": null,
+                "caller_file_path": null,
+                "caller_file_line_range": null,
+                "resource_address": null,
+                "severity": null,
+                "bc_category": null,
+                "benchmarks": null,
+                "description": null,
+                "short_description": null,
+                "vulnerability_details": null,
+                "connected_node": null,
+                "guideline": "https://docs.prismacloud.io/en/enterprise-edition/policy-reference/azure-policies/azure-storage-policies/ensure-storage-accounts-adhere-to-the-naming-rules",
+                "details": [],
+                "check_len": null,
+                "definition_context_file_path": "B:\\Arquivos\\Area de Trabalho\\tcc\\evidencias\\defeitos\\20261206T161602Z\\count_desconhecido\\main.tf"
+            },
+            {
+                "check_id": "CKV_AZURE_3",
+                "bc_check_id": "BC_AZR_GENERAL_117",
+                "check_name": "Ensure that 'enable_https_traffic_only' is enabled",
+                "check_result": {
+                    "result": "PASSED",
+                    "evaluated_keys": [
+                        "enable_https_traffic_only"
+                    ]
+                },
+                "code_block": [
+                    [
+                        21,
+                        "resource \"azurerm_storage_account\" \"st\" {\n"
+                    ],
+                    [
+                        22,
+                        "  count                    = length(azurerm_resource_group.rg.id) > 0 ? 1 : 0\n"
+                    ],
+                    [
+                        23,
+                        "  name                     = \"stdefeitocount01\"\n"
+                    ],
+                    [
+                        24,
+                        "  resource_group_name      = azurerm_resource_group.rg.name\n"
+                    ],
+                    [
+                        25,
+                        "  location                 = azurerm_resource_group.rg.location\n"
+                    ],
+                    [
+                        26,
+                        "  account_tier             = \"Standard\"\n"
+                    ],
+                    [
+                        27,
+                        "  account_replication_type = \"LRS\"\n"
+                    ],
+                    [
+                        28,
+                        "}\n"
+                    ]
+                ],
+                "file_path": "\\main.tf",
+                "file_abs_path": "B:\\Arquivos\\Area de Trabalho\\tcc\\evidencias\\defeitos\\20261206T161602Z\\count_desconhecido\\main.tf",
+                "repo_file_path": "/evidencias/defeitos/20261206T161602Z/count_desconhecido/main.tf",
+                "file_line_range": [
+                    21,
+                    28
+                ],
+                "resource": "azurerm_storage_account.st[0]",
+                "evaluations": null,
+                "check_class": "checkov.terraform.checks.resource.azure.StorageAccountsTransportEncryption",
+                "fixed_definition": null,
+                "entity_tags": null,
+                "caller_file_path": null,
+                "caller_file_line_range": null,
+                "resource_address": null,
+                "severity": null,
+                "bc_category": null,
+                "benchmarks": null,
+                "description": null,
+                "short_description": null,
+                "vulnerability_details": null,
+                "connected_node": null,
+                "guideline": "https://docs.prismacloud.io/en/enterprise-edition/policy-reference/azure-policies/azure-general-policies/azr-general-3",
+                "details": [],
+                "check_len": null,
+                "definition_context_file_path": "B:\\Arquivos\\Area de Trabalho\\tcc\\evidencias\\defeitos\\20261206T161602Z\\count_desconhecido\\main.tf"
+            },
+            {
+                "check_id": "CKV_AZURE_244",
+                "bc_check_id": "BC_AZR_GENERAL_148",
+                "check_name": "Avoid the use of local users for Azure Storage unless necessary",
+                "check_result": {
+                    "result": "PASSED",
+                    "evaluated_keys": [
+                        "local_user_enabled"
+                    ]
+                },
+                "code_block": [
+                    [
+                        21,
+                        "resource \"azurerm_storage_account\" \"st\" {\n"
+                    ],
+                    [
+                        22,
+                        "  count                    = length(azurerm_resource_group.rg.id) > 0 ? 1 : 0\n"
+                    ],
+                    [
+                        23,
+                        "  name                     = \"stdefeitocount01\"\n"
+                    ],
+                    [
+                        24,
+                        "  resource_group_name      = azurerm_resource_group.rg.name\n"
+                    ],
+                    [
+                        25,
+                        "  location                 = azurerm_resource_group.rg.location\n"
+                    ],
+                    [
+                        26,
+                        "  account_tier             = \"Standard\"\n"
+                    ],
+                    [
+                        27,
+                        "  account_replication_type = \"LRS\"\n"
+                    ],
+                    [
+                        28,
+                        "}\n"
+                    ]
+                ],
+                "file_path": "\\main.tf",
+                "file_abs_path": "B:\\Arquivos\\Area de Trabalho\\tcc\\evidencias\\defeitos\\20261206T161602Z\\count_desconhecido\\main.tf",
+                "repo_file_path": "/evidencias/defeitos/20261206T161602Z/count_desconhecido/main.tf",
+                "file_line_range": [
+                    21,
+                    28
+                ],
+                "resource": "azurerm_storage_account.st[0]",
+                "evaluations": null,
+                "check_class": "checkov.terraform.checks.resource.azure.StorageLocalUsers",
+                "fixed_definition": null,
+                "entity_tags": null,
+                "caller_file_path": null,
+                "caller_file_line_range": null,
+                "resource_address": null,
+                "severity": null,
+                "bc_category": null,
+                "benchmarks": null,
+                "description": null,
+                "short_description": null,
+                "vulnerability_details": null,
+                "connected_node": null,
+                "guideline": "https://docs.prismacloud.io/en/enterprise-edition/policy-reference/azure-policies/azure-general-policies/bc-azure-244",
+                "details": [],
+                "check_len": null,
+                "definition_context_file_path": "B:\\Arquivos\\Area de Trabalho\\tcc\\evidencias\\defeitos\\20261206T161602Z\\count_desconhecido\\main.tf"
+            }
+        ],
+        "failed_checks": [
+            {
+                "check_id": "CKV_AZURE_59",
+                "bc_check_id": "BC_AZR_NETWORKING_18",
+                "check_name": "Ensure that Storage accounts disallow public access",
+                "check_result": {
+                    "result": "FAILED",
+                    "evaluated_keys": [
+                        "public_network_access_enabled"
+                    ]
+                },
+                "code_block": [
+                    [
+                        21,
+                        "resource \"azurerm_storage_account\" \"st\" {\n"
+                    ],
+                    [
+                        22,
+                        "  count                    = length(azurerm_resource_group.rg.id) > 0 ? 1 : 0\n"
+                    ],
+                    [
+                        23,
+                        "  name                     = \"stdefeitocount01\"\n"
+                    ],
+                    [
+                        24,
+                        "  resource_group_name      = azurerm_resource_group.rg.name\n"
+                    ],
+                    [
+                        25,
+                        "  location                 = azurerm_resource_group.rg.location\n"
+                    ],
+                    [
+                        26,
+                        "  account_tier             = \"Standard\"\n"
+                    ],
+                    [
+                        27,
+                        "  account_replication_type = \"LRS\"\n"
+                    ],
+                    [
+                        28,
+                        "}\n"
+                    ]
+                ],
+                "file_path": "\\main.tf",
+                "file_abs_path": "B:\\Arquivos\\Area de Trabalho\\tcc\\evidencias\\defeitos\\20261206T161602Z\\count_desconhecido\\main.tf",
+                "repo_file_path": "/evidencias/defeitos/20261206T161602Z/count_desconhecido/main.tf",
+                "file_line_range": [
+                    21,
+                    28
+                ],
+                "resource": "azurerm_storage_account.st[0]",
+                "evaluations": null,
+                "check_class": "checkov.terraform.checks.resource.azure.StorageAccountDisablePublicAccess",
+                "fixed_definition": null,
+                "entity_tags": null,
+                "caller_file_path": null,
+                "caller_file_line_range": null,
+                "resource_address": null,
+                "severity": null,
+                "bc_category": null,
+                "benchmarks": null,
+                "description": null,
+                "short_description": null,
+                "vulnerability_details": null,
+                "connected_node": null,
+                "guideline": "https://docs.prismacloud.io/en/enterprise-edition/policy-reference/azure-policies/azure-networking-policies/ensure-that-storage-accounts-disallow-public-access",
+                "details": [],
+                "check_len": null,
+                "definition_context_file_path": "B:\\Arquivos\\Area de Trabalho\\tcc\\evidencias\\defeitos\\20261206T161602Z\\count_desconhecido\\main.tf"
+            },
+            {
+                "check_id": "CKV_AZURE_33",
+                "bc_check_id": "BC_AZR_LOGGING_4",
+                "check_name": "Ensure Storage logging is enabled for Queue service for read, write and delete requests",
+                "check_result": {
+                    "result": "FAILED",
+                    "evaluated_keys": [
+                        "account_kind"
+                    ]
+                },
+                "code_block": [
+                    [
+                        21,
+                        "resource \"azurerm_storage_account\" \"st\" {\n"
+                    ],
+                    [
+                        22,
+                        "  count                    = length(azurerm_resource_group.rg.id) > 0 ? 1 : 0\n"
+                    ],
+                    [
+                        23,
+                        "  name                     = \"stdefeitocount01\"\n"
+                    ],
+                    [
+                        24,
+                        "  resource_group_name      = azurerm_resource_group.rg.name\n"
+                    ],
+                    [
+                        25,
+                        "  location                 = azurerm_resource_group.rg.location\n"
+                    ],
+                    [
+                        26,
+                        "  account_tier             = \"Standard\"\n"
+                    ],
+                    [
+                        27,
+                        "  account_replication_type = \"LRS\"\n"
+                    ],
+                    [
+                        28,
+                        "}\n"
+                    ]
+                ],
+                "file_path": "\\main.tf",
+                "file_abs_path": "B:\\Arquivos\\Area de Trabalho\\tcc\\evidencias\\defeitos\\20261206T161602Z\\count_desconhecido\\main.tf",
+                "repo_file_path": "/evidencias/defeitos/20261206T161602Z/count_desconhecido/main.tf",
+                "file_line_range": [
+                    21,
+                    28
+                ],
+                "resource": "azurerm_storage_account.st[0]",
+                "evaluations": null,
+                "check_class": "checkov.terraform.checks.resource.azure.StorageAccountLoggingQueueServiceEnabled",
+                "fixed_definition": null,
+                "entity_tags": null,
+                "caller_file_path": null,
+                "caller_file_line_range": null,
+                "resource_address": null,
+                "severity": null,
+                "bc_category": null,
+                "benchmarks": null,
+                "description": null,
+                "short_description": null,
+                "vulnerability_details": null,
+                "connected_node": null,
+                "guideline": "https://docs.prismacloud.io/en/enterprise-edition/policy-reference/azure-policies/azure-logging-policies/enable-requests-on-storage-logging-for-queue-service",
+                "details": [],
+                "check_len": null,
+                "definition_context_file_path": "B:\\Arquivos\\Area de Trabalho\\tcc\\evidencias\\defeitos\\20261206T161602Z\\count_desconhecido\\main.tf"
+            },
+            {
+                "check_id": "CKV_AZURE_44",
+                "bc_check_id": "BC_AZR_STORAGE_2",
+                "check_name": "Ensure Storage Account is using the latest version of TLS encryption",
+                "check_result": {
+                    "result": "FAILED",
+                    "evaluated_keys": [
+                        "min_tls_version"
+                    ]
+                },
+                "code_block": [
+                    [
+                        21,
+                        "resource \"azurerm_storage_account\" \"st\" {\n"
+                    ],
+                    [
+                        22,
+                        "  count                    = length(azurerm_resource_group.rg.id) > 0 ? 1 : 0\n"
+                    ],
+                    [
+                        23,
+                        "  name                     = \"stdefeitocount01\"\n"
+                    ],
+                    [
+                        24,
+                        "  resource_group_name      = azurerm_resource_group.rg.name\n"
+                    ],
+                    [
+                        25,
+                        "  location                 = azurerm_resource_group.rg.location\n"
+                    ],
+                    [
+                        26,
+                        "  account_tier             = \"Standard\"\n"
+                    ],
+                    [
+                        27,
+                        "  account_replication_type = \"LRS\"\n"
+                    ],
+                    [
+                        28,
+                        "}\n"
+                    ]
+                ],
+                "file_path": "\\main.tf",
+                "file_abs_path": "B:\\Arquivos\\Area de Trabalho\\tcc\\evidencias\\defeitos\\20261206T161602Z\\count_desconhecido\\main.tf",
+                "repo_file_path": "/evidencias/defeitos/20261206T161602Z/count_desconhecido/main.tf",
+                "file_line_range": [
+                    21,
+                    28
+                ],
+                "resource": "azurerm_storage_account.st[0]",
+                "evaluations": null,
+                "check_class": "checkov.terraform.checks.resource.azure.StorageAccountMinimumTlsVersion",
+                "fixed_definition": null,
+                "entity_tags": null,
+                "caller_file_path": null,
+                "caller_file_line_range": null,
+                "resource_address": null,
+                "severity": null,
+                "bc_category": null,
+                "benchmarks": null,
+                "description": null,
+                "short_description": null,
+                "vulnerability_details": null,
+                "connected_node": null,
+                "guideline": "https://docs.prismacloud.io/en/enterprise-edition/policy-reference/azure-policies/azure-storage-policies/bc-azr-storage-2",
+                "details": [],
+                "check_len": null,
+                "definition_context_file_path": "B:\\Arquivos\\Area de Trabalho\\tcc\\evidencias\\defeitos\\20261206T161602Z\\count_desconhecido\\main.tf"
+            },
+            {
+                "check_id": "CKV_AZURE_206",
+                "bc_check_id": "BC_AZR_GENERAL_111",
+                "check_name": "Ensure that Storage Accounts use replication",
+                "check_result": {
+                    "result": "FAILED",
+                    "evaluated_keys": [
+                        "account_replication_type"
+                    ]
+                },
+                "code_block": [
+                    [
+                        21,
+                        "resource \"azurerm_storage_account\" \"st\" {\n"
+                    ],
+                    [
+                        22,
+                        "  count                    = length(azurerm_resource_group.rg.id) > 0 ? 1 : 0\n"
+                    ],
+                    [
+                        23,
+                        "  name                     = \"stdefeitocount01\"\n"
+                    ],
+                    [
+                        24,
+                        "  resource_group_name      = azurerm_resource_group.rg.name\n"
+                    ],
+                    [
+                        25,
+                        "  location                 = azurerm_resource_group.rg.location\n"
+                    ],
+                    [
+                        26,
+                        "  account_tier             = \"Standard\"\n"
+                    ],
+                    [
+                        27,
+                        "  account_replication_type = \"LRS\"\n"
+                    ],
+                    [
+                        28,
+                        "}\n"
+                    ]
+                ],
+                "file_path": "\\main.tf",
+                "file_abs_path": "B:\\Arquivos\\Area de Trabalho\\tcc\\evidencias\\defeitos\\20261206T161602Z\\count_desconhecido\\main.tf",
+                "repo_file_path": "/evidencias/defeitos/20261206T161602Z/count_desconhecido/main.tf",
+                "file_line_range": [
+                    21,
+                    28
+                ],
+                "resource": "azurerm_storage_account.st[0]",
+                "evaluations": null,
+                "check_class": "checkov.terraform.checks.resource.azure.StorageAccountsUseReplication",
+                "fixed_definition": null,
+                "entity_tags": null,
+                "caller_file_path": null,
+                "caller_file_line_range": null,
+                "resource_address": null,
+                "severity": null,
+                "bc_category": null,
+                "benchmarks": null,
+                "description": null,
+                "short_description": null,
+                "vulnerability_details": null,
+                "connected_node": null,
+                "guideline": "https://docs.prismacloud.io/en/enterprise-edition/policy-reference/azure-policies/azure-general-policies/azr-general-206",
+                "details": [],
+                "check_len": null,
+                "definition_context_file_path": "B:\\Arquivos\\Area de Trabalho\\tcc\\evidencias\\defeitos\\20261206T161602Z\\count_desconhecido\\main.tf"
+            },
+            {
+                "check_id": "CKV_AZURE_190",
+                "bc_check_id": "BC_AZR_NETWORKING_72",
+                "check_name": "Ensure that Storage blobs restrict public access",
+                "check_result": {
+                    "result": "FAILED",
+                    "evaluated_keys": [
+                        "allow_nested_items_to_be_public"
+                    ]
+                },
+                "code_block": [
+                    [
+                        21,
+                        "resource \"azurerm_storage_account\" \"st\" {\n"
+                    ],
+                    [
+                        22,
+                        "  count                    = length(azurerm_resource_group.rg.id) > 0 ? 1 : 0\n"
+                    ],
+                    [
+                        23,
+                        "  name                     = \"stdefeitocount01\"\n"
+                    ],
+                    [
+                        24,
+                        "  resource_group_name      = azurerm_resource_group.rg.name\n"
+                    ],
+                    [
+                        25,
+                        "  location                 = azurerm_resource_group.rg.location\n"
+                    ],
+                    [
+                        26,
+                        "  account_tier             = \"Standard\"\n"
+                    ],
+                    [
+                        27,
+                        "  account_replication_type = \"LRS\"\n"
+                    ],
+                    [
+                        28,
+                        "}\n"
+                    ]
+                ],
+                "file_path": "\\main.tf",
+                "file_abs_path": "B:\\Arquivos\\Area de Trabalho\\tcc\\evidencias\\defeitos\\20261206T161602Z\\count_desconhecido\\main.tf",
+                "repo_file_path": "/evidencias/defeitos/20261206T161602Z/count_desconhecido/main.tf",
+                "file_line_range": [
+                    21,
+                    28
+                ],
+                "resource": "azurerm_storage_account.st[0]",
+                "evaluations": null,
+                "check_class": "checkov.terraform.checks.resource.azure.StorageBlobRestrictPublicAccess",
+                "fixed_definition": null,
+                "entity_tags": null,
+                "caller_file_path": null,
+                "caller_file_line_range": null,
+                "resource_address": null,
+                "severity": null,
+                "bc_category": null,
+                "benchmarks": null,
+                "description": null,
+                "short_description": null,
+                "vulnerability_details": null,
+                "connected_node": null,
+                "guideline": "https://docs.prismacloud.io/en/enterprise-edition/policy-reference/azure-policies/azure-networking-policies/azr-networking-190",
+                "details": [],
+                "check_len": null,
+                "definition_context_file_path": "B:\\Arquivos\\Area de Trabalho\\tcc\\evidencias\\defeitos\\20261206T161602Z\\count_desconhecido\\main.tf"
+            },
+            {
+                "check_id": "CKV2_AZURE_40",
+                "bc_check_id": "BC_AZR_IAM_20",
+                "check_name": "Ensure storage account is not configured with Shared Key authorization",
+                "check_result": {
+                    "result": "FAILED",
+                    "entity": {
+                        "azurerm_storage_account": {
+                            "st[0]": {
+                                "__end_line__": 28,
+                                "__start_line__": 21,
+                                "account_replication_type": [
+                                    "LRS"
+                                ],
+                                "account_tier": [
+                                    "Standard"
+                                ],
+                                "location": [
+                                    "eastus"
+                                ],
+                                "name": [
+                                    "stdefeitocount01"
+                                ],
+                                "resource_group_name": [
+                                    "rg-defeito"
+                                ],
+                                "__address__": "azurerm_storage_account.st[0]",
+                                "__provider_address__": "azurerm.default"
+                            }
+                        }
+                    },
+                    "evaluated_keys": [
+                        "shared_access_key_enabled"
+                    ]
+                },
+                "code_block": [
+                    [
+                        21,
+                        "resource \"azurerm_storage_account\" \"st\" {\n"
+                    ],
+                    [
+                        22,
+                        "  count                    = length(azurerm_resource_group.rg.id) > 0 ? 1 : 0\n"
+                    ],
+                    [
+                        23,
+                        "  name                     = \"stdefeitocount01\"\n"
+                    ],
+                    [
+                        24,
+                        "  resource_group_name      = azurerm_resource_group.rg.name\n"
+                    ],
+                    [
+                        25,
+                        "  location                 = azurerm_resource_group.rg.location\n"
+                    ],
+                    [
+                        26,
+                        "  account_tier             = \"Standard\"\n"
+                    ],
+                    [
+                        27,
+                        "  account_replication_type = \"LRS\"\n"
+                    ],
+                    [
+                        28,
+                        "}\n"
+                    ]
+                ],
+                "file_path": "\\main.tf",
+                "file_abs_path": "B:\\Arquivos\\Area de Trabalho\\tcc\\evidencias\\defeitos\\20261206T161602Z\\count_desconhecido\\main.tf",
+                "repo_file_path": "/evidencias/defeitos/20261206T161602Z/count_desconhecido/main.tf",
+                "file_line_range": [
+                    21,
+                    28
+                ],
+                "resource": "azurerm_storage_account.st[0]",
+                "evaluations": null,
+                "check_class": "checkov.common.graph.checks_infra.base_check",
+                "fixed_definition": null,
+                "entity_tags": null,
+                "caller_file_path": null,
+                "caller_file_line_range": null,
+                "resource_address": null,
+                "severity": null,
+                "bc_category": null,
+                "benchmarks": null,
+                "description": null,
+                "short_description": null,
+                "vulnerability_details": null,
+                "connected_node": null,
+                "guideline": "https://docs.prismacloud.io/en/enterprise-edition/policy-reference/azure-policies/azure-iam-policies/bc-azure-2-40",
+                "details": [],
+                "check_len": null,
+                "definition_context_file_path": "B:\\Arquivos\\Area de Trabalho\\tcc\\evidencias\\defeitos\\20261206T161602Z\\count_desconhecido\\main.tf"
+            },
+            {
+                "check_id": "CKV2_AZURE_47",
+                "bc_check_id": "BC_AZR_IAM_22",
+                "check_name": "Ensure storage account is configured without blob anonymous access",
+                "check_result": {
+                    "result": "FAILED",
+                    "entity": {
+                        "azurerm_storage_account": {
+                            "st[0]": {
+                                "__end_line__": 28,
+                                "__start_line__": 21,
+                                "account_replication_type": [
+                                    "LRS"
+                                ],
+                                "account_tier": [
+                                    "Standard"
+                                ],
+                                "location": [
+                                    "eastus"
+                                ],
+                                "name": [
+                                    "stdefeitocount01"
+                                ],
+                                "resource_group_name": [
+                                    "rg-defeito"
+                                ],
+                                "__address__": "azurerm_storage_account.st[0]",
+                                "__provider_address__": "azurerm.default"
+                            }
+                        }
+                    },
+                    "evaluated_keys": [
+                        "allow_nested_items_to_be_public"
+                    ]
+                },
+                "code_block": [
+                    [
+                        21,
+                        "resource \"azurerm_storage_account\" \"st\" {\n"
+                    ],
+                    [
+                        22,
+                        "  count                    = length(azurerm_resource_group.rg.id) > 0 ? 1 : 0\n"
+                    ],
+                    [
+                        23,
+                        "  name                     = \"stdefeitocount01\"\n"
+                    ],
+                    [
+                        24,
+                        "  resource_group_name      = azurerm_resource_group.rg.name\n"
+                    ],
+                    [
+                        25,
+                        "  location                 = azurerm_resource_group.rg.location\n"
+                    ],
+                    [
+                        26,
+                        "  account_tier             = \"Standard\"\n"
+                    ],
+                    [
+                        27,
+                        "  account_replication_type = \"LRS\"\n"
+                    ],
+                    [
+                        28,
+                        "}\n"
+                    ]
+                ],
+                "file_path": "\\main.tf",
+                "file_abs_path": "B:\\Arquivos\\Area de Trabalho\\tcc\\evidencias\\defeitos\\20261206T161602Z\\count_desconhecido\\main.tf",
+                "repo_file_path": "/evidencias/defeitos/20261206T161602Z/count_desconhecido/main.tf",
+                "file_line_range": [
+                    21,
+                    28
+                ],
+                "resource": "azurerm_storage_account.st[0]",
+                "evaluations": null,
+                "check_class": "checkov.common.graph.checks_infra.base_check",
+                "fixed_definition": null,
+                "entity_tags": null,
+                "caller_file_path": null,
+                "caller_file_line_range": null,
+                "resource_address": null,
+                "severity": null,
+                "bc_category": null,
+                "benchmarks": null,
+                "description": null,
+                "short_description": null,
+                "vulnerability_details": null,
+                "connected_node": null,
+                "guideline": "https://docs.prismacloud.io/en/enterprise-edition/policy-reference/azure-policies/azure-iam-policies/bc-azure-2-47",
+                "details": [],
+                "check_len": null,
+                "definition_context_file_path": "B:\\Arquivos\\Area de Trabalho\\tcc\\evidencias\\defeitos\\20261206T161602Z\\count_desconhecido\\main.tf"
+            },
+            {
+                "check_id": "CKV2_AZURE_33",
+                "bc_check_id": "BC_AZR_GENERAL_126",
+                "check_name": "Ensure storage account is configured with private endpoint",
+                "check_result": {
+                    "result": "FAILED",
+                    "entity": {
+                        "azurerm_storage_account": {
+                            "st[0]": {
+                                "__end_line__": 28,
+                                "__start_line__": 21,
+                                "account_replication_type": [
+                                    "LRS"
+                                ],
+                                "account_tier": [
+                                    "Standard"
+                                ],
+                                "location": [
+                                    "eastus"
+                                ],
+                                "name": [
+                                    "stdefeitocount01"
+                                ],
+                                "resource_group_name": [
+                                    "rg-defeito"
+                                ],
+                                "__address__": "azurerm_storage_account.st[0]",
+                                "__provider_address__": "azurerm.default"
+                            }
+                        }
+                    },
+                    "evaluated_keys": [
+                        "resource_type"
+                    ]
+                },
+                "code_block": [
+                    [
+                        21,
+                        "resource \"azurerm_storage_account\" \"st\" {\n"
+                    ],
+                    [
+                        22,
+                        "  count                    = length(azurerm_resource_group.rg.id) > 0 ? 1 : 0\n"
+                    ],
+                    [
+                        23,
+                        "  name                     = \"stdefeitocount01\"\n"
+                    ],
+                    [
+                        24,
+                        "  resource_group_name      = azurerm_resource_group.rg.name\n"
+                    ],
+                    [
+                        25,
+                        "  location                 = azurerm_resource_group.rg.location\n"
+                    ],
+                    [
+                        26,
+                        "  account_tier             = \"Standard\"\n"
+                    ],
+                    [
+                        27,
+                        "  account_replication_type = \"LRS\"\n"
+                    ],
+                    [
+                        28,
+                        "}\n"
+                    ]
+                ],
+                "file_path": "\\main.tf",
+                "file_abs_path": "B:\\Arquivos\\Area de Trabalho\\tcc\\evidencias\\defeitos\\20261206T161602Z\\count_desconhecido\\main.tf",
+                "repo_file_path": "/evidencias/defeitos/20261206T161602Z/count_desconhecido/main.tf",
+                "file_line_range": [
+                    21,
+                    28
+                ],
+                "resource": "azurerm_storage_account.st[0]",
+                "evaluations": null,
+                "check_class": "checkov.common.graph.checks_infra.base_check",
+                "fixed_definition": null,
+                "entity_tags": null,
+                "caller_file_path": null,
+                "caller_file_line_range": null,
+                "resource_address": null,
+                "severity": null,
+                "bc_category": null,
+                "benchmarks": null,
+                "description": null,
+                "short_description": null,
+                "vulnerability_details": null,
+                "connected_node": null,
+                "guideline": "https://docs.prismacloud.io/en/enterprise-edition/policy-reference/azure-policies/azure-general-policies/bc-azure-2-33",
+                "details": [],
+                "check_len": null,
+                "definition_context_file_path": "B:\\Arquivos\\Area de Trabalho\\tcc\\evidencias\\defeitos\\20261206T161602Z\\count_desconhecido\\main.tf"
+            },
+            {
+                "check_id": "CKV2_AZURE_41",
+                "bc_check_id": "BC_AZR_IAM_21",
+                "check_name": "Ensure storage account is configured with SAS expiration policy",
+                "check_result": {
+                    "result": "FAILED",
+                    "entity": {
+                        "azurerm_storage_account": {
+                            "st[0]": {
+                                "__end_line__": 28,
+                                "__start_line__": 21,
+                                "account_replication_type": [
+                                    "LRS"
+                                ],
+                                "account_tier": [
+                                    "Standard"
+                                ],
+                                "location": [
+                                    "eastus"
+                                ],
+                                "name": [
+                                    "stdefeitocount01"
+                                ],
+                                "resource_group_name": [
+                                    "rg-defeito"
+                                ],
+                                "__address__": "azurerm_storage_account.st[0]",
+                                "__provider_address__": "azurerm.default"
+                            }
+                        }
+                    },
+                    "evaluated_keys": [
+                        "sas_policy",
+                        "shared_access_key_enabled",
+                        "sas_policy/expiration_period"
+                    ]
+                },
+                "code_block": [
+                    [
+                        21,
+                        "resource \"azurerm_storage_account\" \"st\" {\n"
+                    ],
+                    [
+                        22,
+                        "  count                    = length(azurerm_resource_group.rg.id) > 0 ? 1 : 0\n"
+                    ],
+                    [
+                        23,
+                        "  name                     = \"stdefeitocount01\"\n"
+                    ],
+                    [
+                        24,
+                        "  resource_group_name      = azurerm_resource_group.rg.name\n"
+                    ],
+                    [
+                        25,
+                        "  location                 = azurerm_resource_group.rg.location\n"
+                    ],
+                    [
+                        26,
+                        "  account_tier             = \"Standard\"\n"
+                    ],
+                    [
+                        27,
+                        "  account_replication_type = \"LRS\"\n"
+                    ],
+                    [
+                        28,
+                        "}\n"
+                    ]
+                ],
+                "file_path": "\\main.tf",
+                "file_abs_path": "B:\\Arquivos\\Area de Trabalho\\tcc\\evidencias\\defeitos\\20261206T161602Z\\count_desconhecido\\main.tf",
+                "repo_file_path": "/evidencias/defeitos/20261206T161602Z/count_desconhecido/main.tf",
+                "file_line_range": [
+                    21,
+                    28
+                ],
+                "resource": "azurerm_storage_account.st[0]",
+                "evaluations": null,
+                "check_class": "checkov.common.graph.checks_infra.base_check",
+                "fixed_definition": null,
+                "entity_tags": null,
+                "caller_file_path": null,
+                "caller_file_line_range": null,
+                "resource_address": null,
+                "severity": null,
+                "bc_category": null,
+                "benchmarks": null,
+                "description": null,
+                "short_description": null,
+                "vulnerability_details": null,
+                "connected_node": null,
+                "guideline": "https://docs.prismacloud.io/en/enterprise-edition/policy-reference/azure-policies/azure-iam-policies/bc-azure-2-41",
+                "details": [],
+                "check_len": null,
+                "definition_context_file_path": "B:\\Arquivos\\Area de Trabalho\\tcc\\evidencias\\defeitos\\20261206T161602Z\\count_desconhecido\\main.tf"
+            },
+            {
+                "check_id": "CKV2_AZURE_38",
+                "bc_check_id": "BC_AZR_GENERAL_128",
+                "check_name": "Ensure soft-delete is enabled on Azure storage account",
+                "check_result": {
+                    "result": "FAILED",
+                    "entity": {
+                        "azurerm_storage_account": {
+                            "st[0]": {
+                                "__end_line__": 28,
+                                "__start_line__": 21,
+                                "account_replication_type": [
+                                    "LRS"
+                                ],
+                                "account_tier": [
+                                    "Standard"
+                                ],
+                                "location": [
+                                    "eastus"
+                                ],
+                                "name": [
+                                    "stdefeitocount01"
+                                ],
+                                "resource_group_name": [
+                                    "rg-defeito"
+                                ],
+                                "__address__": "azurerm_storage_account.st[0]",
+                                "__provider_address__": "azurerm.default"
+                            }
+                        }
+                    },
+                    "evaluated_keys": [
+                        "account_kind",
+                        "blob_properties/delete_retention_policy",
+                        "blob_properties/delete_retention_policy/days"
+                    ]
+                },
+                "code_block": [
+                    [
+                        21,
+                        "resource \"azurerm_storage_account\" \"st\" {\n"
+                    ],
+                    [
+                        22,
+                        "  count                    = length(azurerm_resource_group.rg.id) > 0 ? 1 : 0\n"
+                    ],
+                    [
+                        23,
+                        "  name                     = \"stdefeitocount01\"\n"
+                    ],
+                    [
+                        24,
+                        "  resource_group_name      = azurerm_resource_group.rg.name\n"
+                    ],
+                    [
+                        25,
+                        "  location                 = azurerm_resource_group.rg.location\n"
+                    ],
+                    [
+                        26,
+                        "  account_tier             = \"Standard\"\n"
+                    ],
+                    [
+                        27,
+                        "  account_replication_type = \"LRS\"\n"
+                    ],
+                    [
+                        28,
+                        "}\n"
+                    ]
+                ],
+                "file_path": "\\main.tf",
+                "file_abs_path": "B:\\Arquivos\\Area de Trabalho\\tcc\\evidencias\\defeitos\\20261206T161602Z\\count_desconhecido\\main.tf",
+                "repo_file_path": "/evidencias/defeitos/20261206T161602Z/count_desconhecido/main.tf",
+                "file_line_range": [
+                    21,
+                    28
+                ],
+                "resource": "azurerm_storage_account.st[0]",
+                "evaluations": null,
+                "check_class": "checkov.common.graph.checks_infra.base_check",
+                "fixed_definition": null,
+                "entity_tags": null,
+                "caller_file_path": null,
+                "caller_file_line_range": null,
+                "resource_address": null,
+                "severity": null,
+                "bc_category": null,
+                "benchmarks": null,
+                "description": null,
+                "short_description": null,
+                "vulnerability_details": null,
+                "connected_node": null,
+                "guideline": "https://docs.prismacloud.io/en/enterprise-edition/policy-reference/azure-policies/azure-general-policies/bc-azure-2-38",
+                "details": [],
+                "check_len": null,
+                "definition_context_file_path": "B:\\Arquivos\\Area de Trabalho\\tcc\\evidencias\\defeitos\\20261206T161602Z\\count_desconhecido\\main.tf"
+            },
+            {
+                "check_id": "CKV2_AZURE_1",
+                "bc_check_id": "BC_AZR_GENERAL_32",
+                "check_name": "Ensure storage for critical data are encrypted with Customer Managed Key",
+                "check_result": {
+                    "result": "FAILED",
+                    "entity": {
+                        "azurerm_storage_account": {
+                            "st[0]": {
+                                "__end_line__": 28,
+                                "__start_line__": 21,
+                                "account_replication_type": [
+                                    "LRS"
+                                ],
+                                "account_tier": [
+                                    "Standard"
+                                ],
+                                "location": [
+                                    "eastus"
+                                ],
+                                "name": [
+                                    "stdefeitocount01"
+                                ],
+                                "resource_group_name": [
+                                    "rg-defeito"
+                                ],
+                                "__address__": "azurerm_storage_account.st[0]",
+                                "__provider_address__": "azurerm.default"
+                            }
+                        }
+                    },
+                    "evaluated_keys": [
+                        "resource_type",
+                        "customer_managed_key/key_vault_key_id"
+                    ]
+                },
+                "code_block": [
+                    [
+                        21,
+                        "resource \"azurerm_storage_account\" \"st\" {\n"
+                    ],
+                    [
+                        22,
+                        "  count                    = length(azurerm_resource_group.rg.id) > 0 ? 1 : 0\n"
+                    ],
+                    [
+                        23,
+                        "  name                     = \"stdefeitocount01\"\n"
+                    ],
+                    [
+                        24,
+                        "  resource_group_name      = azurerm_resource_group.rg.name\n"
+                    ],
+                    [
+                        25,
+                        "  location                 = azurerm_resource_group.rg.location\n"
+                    ],
+                    [
+                        26,
+                        "  account_tier             = \"Standard\"\n"
+                    ],
+                    [
+                        27,
+                        "  account_replication_type = \"LRS\"\n"
+                    ],
+                    [
+                        28,
+                        "}\n"
+                    ]
+                ],
+                "file_path": "\\main.tf",
+                "file_abs_path": "B:\\Arquivos\\Area de Trabalho\\tcc\\evidencias\\defeitos\\20261206T161602Z\\count_desconhecido\\main.tf",
+                "repo_file_path": "/evidencias/defeitos/20261206T161602Z/count_desconhecido/main.tf",
+                "file_line_range": [
+                    21,
+                    28
+                ],
+                "resource": "azurerm_storage_account.st[0]",
+                "evaluations": null,
+                "check_class": "checkov.common.graph.checks_infra.base_check",
+                "fixed_definition": null,
+                "entity_tags": null,
+                "caller_file_path": null,
+                "caller_file_line_range": null,
+                "resource_address": null,
+                "severity": null,
+                "bc_category": null,
+                "benchmarks": null,
+                "description": null,
+                "short_description": null,
+                "vulnerability_details": null,
+                "connected_node": null,
+                "guideline": "https://docs.prismacloud.io/en/enterprise-edition/policy-reference/azure-policies/azure-general-policies/ensure-storage-for-critical-data-are-encrypted-with-customer-managed-key",
+                "details": [],
+                "check_len": null,
+                "definition_context_file_path": "B:\\Arquivos\\Area de Trabalho\\tcc\\evidencias\\defeitos\\20261206T161602Z\\count_desconhecido\\main.tf"
+            }
+        ],
+        "skipped_checks": [],
+        "parsing_errors": []
+    },
+    "summary": {
+        "passed": 4,
+        "failed": 11,
+        "skipped": 0,
+        "parsing_errors": 0,
+        "resource_count": 2,
+        "checkov_version": "3.3.29"
+    },
+    "url": "Add an api key '--bc-api-key <api-key>' to see more detailed insights via https://bridgecrew.cloud"
+}

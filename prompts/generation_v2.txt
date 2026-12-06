@@ -21,11 +21,14 @@ Adicione uma melhoria somente se ela trouxer benefício real ao cenário e coube
 ## Requisitos do código
 
 - Um único arquivo autocontido (main.tf), em um único bloco de código.
-- Inclua o bloco terraform com required_providers declarando azurerm (source "hashicorp/azurerm") e o bloco provider "azurerm" com features {}.
-- Não declare backend remoto, provisioners, módulos externos nem data sources que dependam de recursos já existentes na assinatura.
+- Inclua o bloco terraform com required_providers declarando azurerm com source "hashicorp/azurerm" e version "~> 4.0", e o bloco provider "azurerm" com features {}.
+- Use somente tipos de recurso, argumentos e blocos que existem no provider azurerm 4.x. Não invente nomes de recursos nem de argumentos e não use argumentos removidos ou renomeados na versão 4.0. Se não tiver certeza de que um recurso ou argumento existe nessa versão, não o use: prefira uma alternativa documentada mais simples.
+- Atenção a dois erros comuns: a retenção de backups de longo prazo do banco é o bloco long_term_retention_policy dentro do recurso azurerm_mssql_database (não existe um recurso separado para isso); nas condições das regras personalizadas do WAF (match_conditions), o argumento de negação se chama negation_condition.
+- Não declare backend remoto, provisioners, módulos externos nem data sources que dependam de recursos já existentes na assinatura. Para obter o tenant ou a assinatura atuais, use o data source azurerm_client_config.
 - Crie todos os recursos na região "{regiao}".
-- Segredos (como senhas) devem vir de variáveis com sensitive = true e sem valor default; nunca escreva segredos no código.
-- O código deve ser sintaticamente válido e passar em terraform validate.
+- O custo será estimado com o Infracost, que não calcula o custo do Azure Front Door (recursos azurerm_cdn_frontdoor_* e azurerm_frontdoor*). Não use o Azure Front Door; para o firewall de aplicação web (WAF), use o Application Gateway com SKU WAF_v2.
+- Segredos (como senhas) devem vir de variáveis com sensitive = true e sem valor default; nunca escreva segredos no código. Não crie outras variáveis sem valor default.
+- O código deve ser sintaticamente válido e passar em terraform validate e terraform plan.
 
 ## Formato da resposta
 

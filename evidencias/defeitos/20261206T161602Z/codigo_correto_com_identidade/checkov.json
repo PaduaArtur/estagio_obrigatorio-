@@ -1,0 +1,1421 @@
+{
+    "check_type": "terraform",
+    "results": {
+        "passed_checks": [
+            {
+                "check_id": "CKV_AZURE_110",
+                "bc_check_id": "BC_AZR_GENERAL_40",
+                "check_name": "Ensure that key vault enables purge protection",
+                "check_result": {
+                    "result": "PASSED",
+                    "evaluated_keys": [
+                        "purge_protection_enabled"
+                    ]
+                },
+                "code_block": [
+                    [
+                        33,
+                        "resource \"azurerm_key_vault\" \"main\" {\n"
+                    ],
+                    [
+                        34,
+                        "  name                      = \"kv-controle-01\"\n"
+                    ],
+                    [
+                        35,
+                        "  location                  = azurerm_resource_group.main.location\n"
+                    ],
+                    [
+                        36,
+                        "  resource_group_name       = azurerm_resource_group.main.name\n"
+                    ],
+                    [
+                        37,
+                        "  tenant_id                 = data.azurerm_client_config.current.tenant_id\n"
+                    ],
+                    [
+                        38,
+                        "  sku_name                  = \"standard\"\n"
+                    ],
+                    [
+                        39,
+                        "  enable_rbac_authorization = true\n"
+                    ],
+                    [
+                        40,
+                        "  purge_protection_enabled  = true\n"
+                    ],
+                    [
+                        41,
+                        "}\n"
+                    ]
+                ],
+                "file_path": "\\main.tf",
+                "file_abs_path": "B:\\Arquivos\\Area de Trabalho\\tcc\\evidencias\\defeitos\\20261206T161602Z\\codigo_correto_com_identidade\\main.tf",
+                "repo_file_path": "/evidencias/defeitos/20261206T161602Z/codigo_correto_com_identidade/main.tf",
+                "file_line_range": [
+                    33,
+                    41
+                ],
+                "resource": "azurerm_key_vault.main",
+                "evaluations": null,
+                "check_class": "checkov.terraform.checks.resource.azure.KeyVaultEnablesPurgeProtection",
+                "fixed_definition": null,
+                "entity_tags": null,
+                "caller_file_path": null,
+                "caller_file_line_range": null,
+                "resource_address": null,
+                "severity": null,
+                "bc_category": null,
+                "benchmarks": null,
+                "description": null,
+                "short_description": null,
+                "vulnerability_details": null,
+                "connected_node": null,
+                "guideline": "https://docs.prismacloud.io/en/enterprise-edition/policy-reference/azure-policies/azure-general-policies/ensure-that-key-vault-enables-purge-protection",
+                "details": [],
+                "check_len": null,
+                "definition_context_file_path": "B:\\Arquivos\\Area de Trabalho\\tcc\\evidencias\\defeitos\\20261206T161602Z\\codigo_correto_com_identidade\\main.tf"
+            },
+            {
+                "check_id": "CKV_AZURE_111",
+                "bc_check_id": "BC_AZR_GENERAL_41",
+                "check_name": "Ensure that key vault enables soft delete",
+                "check_result": {
+                    "result": "PASSED",
+                    "evaluated_keys": [
+                        "soft_delete_enabled"
+                    ]
+                },
+                "code_block": [
+                    [
+                        33,
+                        "resource \"azurerm_key_vault\" \"main\" {\n"
+                    ],
+                    [
+                        34,
+                        "  name                      = \"kv-controle-01\"\n"
+                    ],
+                    [
+                        35,
+                        "  location                  = azurerm_resource_group.main.location\n"
+                    ],
+                    [
+                        36,
+                        "  resource_group_name       = azurerm_resource_group.main.name\n"
+                    ],
+                    [
+                        37,
+                        "  tenant_id                 = data.azurerm_client_config.current.tenant_id\n"
+                    ],
+                    [
+                        38,
+                        "  sku_name                  = \"standard\"\n"
+                    ],
+                    [
+                        39,
+                        "  enable_rbac_authorization = true\n"
+                    ],
+                    [
+                        40,
+                        "  purge_protection_enabled  = true\n"
+                    ],
+                    [
+                        41,
+                        "}\n"
+                    ]
+                ],
+                "file_path": "\\main.tf",
+                "file_abs_path": "B:\\Arquivos\\Area de Trabalho\\tcc\\evidencias\\defeitos\\20261206T161602Z\\codigo_correto_com_identidade\\main.tf",
+                "repo_file_path": "/evidencias/defeitos/20261206T161602Z/codigo_correto_com_identidade/main.tf",
+                "file_line_range": [
+                    33,
+                    41
+                ],
+                "resource": "azurerm_key_vault.main",
+                "evaluations": null,
+                "check_class": "checkov.terraform.checks.resource.azure.KeyVaultEnablesSoftDelete",
+                "fixed_definition": null,
+                "entity_tags": null,
+                "caller_file_path": null,
+                "caller_file_line_range": null,
+                "resource_address": null,
+                "severity": null,
+                "bc_category": null,
+                "benchmarks": null,
+                "description": null,
+                "short_description": null,
+                "vulnerability_details": null,
+                "connected_node": null,
+                "guideline": "https://docs.prismacloud.io/en/enterprise-edition/policy-reference/azure-policies/azure-general-policies/ensure-that-key-vault-enables-soft-delete",
+                "details": [],
+                "check_len": null,
+                "definition_context_file_path": "B:\\Arquivos\\Area de Trabalho\\tcc\\evidencias\\defeitos\\20261206T161602Z\\codigo_correto_com_identidade\\main.tf"
+            },
+            {
+                "check_id": "CKV_AZURE_42",
+                "bc_check_id": "BC_AZR_GENERAL_11",
+                "check_name": "Ensure the key vault is recoverable",
+                "check_result": {
+                    "result": "PASSED",
+                    "evaluated_keys": [
+                        "purge_protection_enabled",
+                        "soft_delete_enabled"
+                    ]
+                },
+                "code_block": [
+                    [
+                        33,
+                        "resource \"azurerm_key_vault\" \"main\" {\n"
+                    ],
+                    [
+                        34,
+                        "  name                      = \"kv-controle-01\"\n"
+                    ],
+                    [
+                        35,
+                        "  location                  = azurerm_resource_group.main.location\n"
+                    ],
+                    [
+                        36,
+                        "  resource_group_name       = azurerm_resource_group.main.name\n"
+                    ],
+                    [
+                        37,
+                        "  tenant_id                 = data.azurerm_client_config.current.tenant_id\n"
+                    ],
+                    [
+                        38,
+                        "  sku_name                  = \"standard\"\n"
+                    ],
+                    [
+                        39,
+                        "  enable_rbac_authorization = true\n"
+                    ],
+                    [
+                        40,
+                        "  purge_protection_enabled  = true\n"
+                    ],
+                    [
+                        41,
+                        "}\n"
+                    ]
+                ],
+                "file_path": "\\main.tf",
+                "file_abs_path": "B:\\Arquivos\\Area de Trabalho\\tcc\\evidencias\\defeitos\\20261206T161602Z\\codigo_correto_com_identidade\\main.tf",
+                "repo_file_path": "/evidencias/defeitos/20261206T161602Z/codigo_correto_com_identidade/main.tf",
+                "file_line_range": [
+                    33,
+                    41
+                ],
+                "resource": "azurerm_key_vault.main",
+                "evaluations": null,
+                "check_class": "checkov.terraform.checks.resource.azure.KeyvaultRecoveryEnabled",
+                "fixed_definition": null,
+                "entity_tags": null,
+                "caller_file_path": null,
+                "caller_file_line_range": null,
+                "resource_address": null,
+                "severity": null,
+                "bc_category": null,
+                "benchmarks": null,
+                "description": null,
+                "short_description": null,
+                "vulnerability_details": null,
+                "connected_node": null,
+                "guideline": "https://docs.prismacloud.io/en/enterprise-edition/policy-reference/azure-policies/azure-general-policies/ensure-the-key-vault-is-recoverable",
+                "details": [],
+                "check_len": null,
+                "definition_context_file_path": "B:\\Arquivos\\Area de Trabalho\\tcc\\evidencias\\defeitos\\20261206T161602Z\\codigo_correto_com_identidade\\main.tf"
+            },
+            {
+                "check_id": "CKV_AZURE_113",
+                "bc_check_id": "BC_AZR_NETWORKING_34",
+                "check_name": "Ensure that SQL server disables public network access",
+                "check_result": {
+                    "result": "PASSED",
+                    "evaluated_keys": [
+                        "public_network_access_enabled"
+                    ]
+                },
+                "code_block": [
+                    [
+                        61,
+                        "resource \"azurerm_mssql_server\" \"main\" {\n"
+                    ],
+                    [
+                        62,
+                        "  name                          = \"sql-controle-01\"\n"
+                    ],
+                    [
+                        63,
+                        "  resource_group_name           = azurerm_resource_group.main.name\n"
+                    ],
+                    [
+                        64,
+                        "  location                      = azurerm_resource_group.main.location\n"
+                    ],
+                    [
+                        65,
+                        "  version                       = \"12.0\"\n"
+                    ],
+                    [
+                        66,
+                        "  administrator_login           = \"sqladmin\"\n"
+                    ],
+                    [
+                        67,
+                        "  administrator_login_password  = var.sql_admin_password\n"
+                    ],
+                    [
+                        68,
+                        "  public_network_access_enabled = false\n"
+                    ],
+                    [
+                        69,
+                        "\n"
+                    ],
+                    [
+                        70,
+                        "  azuread_administrator {\n"
+                    ],
+                    [
+                        71,
+                        "    login_username = \"admin-entra\"\n"
+                    ],
+                    [
+                        72,
+                        "    object_id      = data.azurerm_client_config.current.object_id\n"
+                    ],
+                    [
+                        73,
+                        "    tenant_id      = data.azurerm_client_config.current.tenant_id\n"
+                    ],
+                    [
+                        74,
+                        "  }\n"
+                    ],
+                    [
+                        75,
+                        "}\n"
+                    ]
+                ],
+                "file_path": "\\main.tf",
+                "file_abs_path": "B:\\Arquivos\\Area de Trabalho\\tcc\\evidencias\\defeitos\\20261206T161602Z\\codigo_correto_com_identidade\\main.tf",
+                "repo_file_path": "/evidencias/defeitos/20261206T161602Z/codigo_correto_com_identidade/main.tf",
+                "file_line_range": [
+                    61,
+                    75
+                ],
+                "resource": "azurerm_mssql_server.main",
+                "evaluations": null,
+                "check_class": "checkov.terraform.checks.resource.azure.SQLServerPublicAccessDisabled",
+                "fixed_definition": null,
+                "entity_tags": null,
+                "caller_file_path": null,
+                "caller_file_line_range": null,
+                "resource_address": null,
+                "severity": null,
+                "bc_category": null,
+                "benchmarks": null,
+                "description": null,
+                "short_description": null,
+                "vulnerability_details": null,
+                "connected_node": null,
+                "guideline": "https://docs.prismacloud.io/en/enterprise-edition/policy-reference/azure-policies/azure-networking-policies/ensure-that-sql-server-disables-public-network-access",
+                "details": [],
+                "check_len": null,
+                "definition_context_file_path": "B:\\Arquivos\\Area de Trabalho\\tcc\\evidencias\\defeitos\\20261206T161602Z\\codigo_correto_com_identidade\\main.tf"
+            },
+            {
+                "check_id": "CKV2_AZURE_27",
+                "bc_check_id": "BC_AZR_GENERAL_85",
+                "check_name": "Ensure Azure AD authentication is enabled for Azure SQL (MSSQL)",
+                "check_result": {
+                    "result": "PASSED",
+                    "entity": {
+                        "azurerm_mssql_server": {
+                            "main": {
+                                "__end_line__": 75,
+                                "__start_line__": 61,
+                                "administrator_login": [
+                                    "sqladmin"
+                                ],
+                                "administrator_login_password": [
+                                    "var.sql_admin_password"
+                                ],
+                                "azuread_administrator": [
+                                    {
+                                        "login_username": [
+                                            "admin-entra"
+                                        ],
+                                        "object_id": [
+                                            "data.azurerm_client_config.current.object_id"
+                                        ],
+                                        "tenant_id": [
+                                            "data.azurerm_client_config.current.tenant_id"
+                                        ]
+                                    }
+                                ],
+                                "location": [
+                                    "eastus"
+                                ],
+                                "name": [
+                                    "sql-controle-01"
+                                ],
+                                "public_network_access_enabled": [
+                                    false
+                                ],
+                                "resource_group_name": [
+                                    "rg-controle"
+                                ],
+                                "version": [
+                                    "12.0"
+                                ],
+                                "__address__": "azurerm_mssql_server.main",
+                                "__provider_address__": "azurerm.default"
+                            }
+                        }
+                    },
+                    "evaluated_keys": [
+                        "azuread_administrator/login_username",
+                        "azuread_administrator"
+                    ]
+                },
+                "code_block": [
+                    [
+                        61,
+                        "resource \"azurerm_mssql_server\" \"main\" {\n"
+                    ],
+                    [
+                        62,
+                        "  name                          = \"sql-controle-01\"\n"
+                    ],
+                    [
+                        63,
+                        "  resource_group_name           = azurerm_resource_group.main.name\n"
+                    ],
+                    [
+                        64,
+                        "  location                      = azurerm_resource_group.main.location\n"
+                    ],
+                    [
+                        65,
+                        "  version                       = \"12.0\"\n"
+                    ],
+                    [
+                        66,
+                        "  administrator_login           = \"sqladmin\"\n"
+                    ],
+                    [
+                        67,
+                        "  administrator_login_password  = var.sql_admin_password\n"
+                    ],
+                    [
+                        68,
+                        "  public_network_access_enabled = false\n"
+                    ],
+                    [
+                        69,
+                        "\n"
+                    ],
+                    [
+                        70,
+                        "  azuread_administrator {\n"
+                    ],
+                    [
+                        71,
+                        "    login_username = \"admin-entra\"\n"
+                    ],
+                    [
+                        72,
+                        "    object_id      = data.azurerm_client_config.current.object_id\n"
+                    ],
+                    [
+                        73,
+                        "    tenant_id      = data.azurerm_client_config.current.tenant_id\n"
+                    ],
+                    [
+                        74,
+                        "  }\n"
+                    ],
+                    [
+                        75,
+                        "}\n"
+                    ]
+                ],
+                "file_path": "\\main.tf",
+                "file_abs_path": "B:\\Arquivos\\Area de Trabalho\\tcc\\evidencias\\defeitos\\20261206T161602Z\\codigo_correto_com_identidade\\main.tf",
+                "repo_file_path": "/evidencias/defeitos/20261206T161602Z/codigo_correto_com_identidade/main.tf",
+                "file_line_range": [
+                    61,
+                    75
+                ],
+                "resource": "azurerm_mssql_server.main",
+                "evaluations": null,
+                "check_class": "checkov.common.graph.checks_infra.base_check",
+                "fixed_definition": null,
+                "entity_tags": null,
+                "caller_file_path": null,
+                "caller_file_line_range": null,
+                "resource_address": null,
+                "severity": null,
+                "bc_category": null,
+                "benchmarks": null,
+                "description": null,
+                "short_description": null,
+                "vulnerability_details": null,
+                "connected_node": null,
+                "guideline": "https://docs.prismacloud.io/en/enterprise-edition/policy-reference/azure-policies/azure-general-policies/azr-general-85",
+                "details": [],
+                "check_len": null,
+                "definition_context_file_path": "B:\\Arquivos\\Area de Trabalho\\tcc\\evidencias\\defeitos\\20261206T161602Z\\codigo_correto_com_identidade\\main.tf"
+            }
+        ],
+        "failed_checks": [
+            {
+                "check_id": "CKV_AZURE_189",
+                "bc_check_id": "BC_AZR_NETWORKING_71",
+                "check_name": "Ensure that Azure Key Vault disables public network access",
+                "check_result": {
+                    "result": "FAILED",
+                    "evaluated_keys": [
+                        "public_network_access_enabled"
+                    ]
+                },
+                "code_block": [
+                    [
+                        33,
+                        "resource \"azurerm_key_vault\" \"main\" {\n"
+                    ],
+                    [
+                        34,
+                        "  name                      = \"kv-controle-01\"\n"
+                    ],
+                    [
+                        35,
+                        "  location                  = azurerm_resource_group.main.location\n"
+                    ],
+                    [
+                        36,
+                        "  resource_group_name       = azurerm_resource_group.main.name\n"
+                    ],
+                    [
+                        37,
+                        "  tenant_id                 = data.azurerm_client_config.current.tenant_id\n"
+                    ],
+                    [
+                        38,
+                        "  sku_name                  = \"standard\"\n"
+                    ],
+                    [
+                        39,
+                        "  enable_rbac_authorization = true\n"
+                    ],
+                    [
+                        40,
+                        "  purge_protection_enabled  = true\n"
+                    ],
+                    [
+                        41,
+                        "}\n"
+                    ]
+                ],
+                "file_path": "\\main.tf",
+                "file_abs_path": "B:\\Arquivos\\Area de Trabalho\\tcc\\evidencias\\defeitos\\20261206T161602Z\\codigo_correto_com_identidade\\main.tf",
+                "repo_file_path": "/evidencias/defeitos/20261206T161602Z/codigo_correto_com_identidade/main.tf",
+                "file_line_range": [
+                    33,
+                    41
+                ],
+                "resource": "azurerm_key_vault.main",
+                "evaluations": null,
+                "check_class": "checkov.terraform.checks.resource.azure.KeyVaultDisablesPublicNetworkAccess",
+                "fixed_definition": null,
+                "entity_tags": null,
+                "caller_file_path": null,
+                "caller_file_line_range": null,
+                "resource_address": null,
+                "severity": null,
+                "bc_category": null,
+                "benchmarks": null,
+                "description": null,
+                "short_description": null,
+                "vulnerability_details": null,
+                "connected_node": null,
+                "guideline": "https://docs.prismacloud.io/en/enterprise-edition/policy-reference/azure-policies/azure-networking-policies/azr-networking-189",
+                "details": [],
+                "check_len": null,
+                "definition_context_file_path": "B:\\Arquivos\\Area de Trabalho\\tcc\\evidencias\\defeitos\\20261206T161602Z\\codigo_correto_com_identidade\\main.tf"
+            },
+            {
+                "check_id": "CKV_AZURE_109",
+                "bc_check_id": "BC_AZR_NETWORKING_33",
+                "check_name": "Ensure that key vault allows firewall rules settings",
+                "check_result": {
+                    "result": "FAILED",
+                    "evaluated_keys": [
+                        "network_acls/[0]/default_action"
+                    ]
+                },
+                "code_block": [
+                    [
+                        33,
+                        "resource \"azurerm_key_vault\" \"main\" {\n"
+                    ],
+                    [
+                        34,
+                        "  name                      = \"kv-controle-01\"\n"
+                    ],
+                    [
+                        35,
+                        "  location                  = azurerm_resource_group.main.location\n"
+                    ],
+                    [
+                        36,
+                        "  resource_group_name       = azurerm_resource_group.main.name\n"
+                    ],
+                    [
+                        37,
+                        "  tenant_id                 = data.azurerm_client_config.current.tenant_id\n"
+                    ],
+                    [
+                        38,
+                        "  sku_name                  = \"standard\"\n"
+                    ],
+                    [
+                        39,
+                        "  enable_rbac_authorization = true\n"
+                    ],
+                    [
+                        40,
+                        "  purge_protection_enabled  = true\n"
+                    ],
+                    [
+                        41,
+                        "}\n"
+                    ]
+                ],
+                "file_path": "\\main.tf",
+                "file_abs_path": "B:\\Arquivos\\Area de Trabalho\\tcc\\evidencias\\defeitos\\20261206T161602Z\\codigo_correto_com_identidade\\main.tf",
+                "repo_file_path": "/evidencias/defeitos/20261206T161602Z/codigo_correto_com_identidade/main.tf",
+                "file_line_range": [
+                    33,
+                    41
+                ],
+                "resource": "azurerm_key_vault.main",
+                "evaluations": null,
+                "check_class": "checkov.terraform.checks.resource.azure.KeyVaultEnablesFirewallRulesSettings",
+                "fixed_definition": null,
+                "entity_tags": null,
+                "caller_file_path": null,
+                "caller_file_line_range": null,
+                "resource_address": null,
+                "severity": null,
+                "bc_category": null,
+                "benchmarks": null,
+                "description": null,
+                "short_description": null,
+                "vulnerability_details": null,
+                "connected_node": null,
+                "guideline": "https://docs.prismacloud.io/en/enterprise-edition/policy-reference/azure-policies/azure-networking-policies/ensure-that-key-vault-allows-firewall-rules-settings",
+                "details": [],
+                "check_len": null,
+                "definition_context_file_path": "B:\\Arquivos\\Area de Trabalho\\tcc\\evidencias\\defeitos\\20261206T161602Z\\codigo_correto_com_identidade\\main.tf"
+            },
+            {
+                "check_id": "CKV_AZURE_52",
+                "bc_check_id": "BC_AZR_GENERAL_76",
+                "check_name": "Ensure MSSQL is using the latest version of TLS encryption",
+                "check_result": {
+                    "result": "FAILED",
+                    "evaluated_keys": [
+                        "minimum_tls_version"
+                    ]
+                },
+                "code_block": [
+                    [
+                        61,
+                        "resource \"azurerm_mssql_server\" \"main\" {\n"
+                    ],
+                    [
+                        62,
+                        "  name                          = \"sql-controle-01\"\n"
+                    ],
+                    [
+                        63,
+                        "  resource_group_name           = azurerm_resource_group.main.name\n"
+                    ],
+                    [
+                        64,
+                        "  location                      = azurerm_resource_group.main.location\n"
+                    ],
+                    [
+                        65,
+                        "  version                       = \"12.0\"\n"
+                    ],
+                    [
+                        66,
+                        "  administrator_login           = \"sqladmin\"\n"
+                    ],
+                    [
+                        67,
+                        "  administrator_login_password  = var.sql_admin_password\n"
+                    ],
+                    [
+                        68,
+                        "  public_network_access_enabled = false\n"
+                    ],
+                    [
+                        69,
+                        "\n"
+                    ],
+                    [
+                        70,
+                        "  azuread_administrator {\n"
+                    ],
+                    [
+                        71,
+                        "    login_username = \"admin-entra\"\n"
+                    ],
+                    [
+                        72,
+                        "    object_id      = data.azurerm_client_config.current.object_id\n"
+                    ],
+                    [
+                        73,
+                        "    tenant_id      = data.azurerm_client_config.current.tenant_id\n"
+                    ],
+                    [
+                        74,
+                        "  }\n"
+                    ],
+                    [
+                        75,
+                        "}\n"
+                    ]
+                ],
+                "file_path": "\\main.tf",
+                "file_abs_path": "B:\\Arquivos\\Area de Trabalho\\tcc\\evidencias\\defeitos\\20261206T161602Z\\codigo_correto_com_identidade\\main.tf",
+                "repo_file_path": "/evidencias/defeitos/20261206T161602Z/codigo_correto_com_identidade/main.tf",
+                "file_line_range": [
+                    61,
+                    75
+                ],
+                "resource": "azurerm_mssql_server.main",
+                "evaluations": null,
+                "check_class": "checkov.terraform.checks.resource.azure.MSSQLServerMinTLSVersion",
+                "fixed_definition": null,
+                "entity_tags": null,
+                "caller_file_path": null,
+                "caller_file_line_range": null,
+                "resource_address": null,
+                "severity": null,
+                "bc_category": null,
+                "benchmarks": null,
+                "description": null,
+                "short_description": null,
+                "vulnerability_details": null,
+                "connected_node": null,
+                "guideline": "https://docs.prismacloud.io/en/enterprise-edition/policy-reference/azure-policies/azure-general-policies/ensure-mssql-is-using-the-latest-version-of-tls-encryption",
+                "details": [],
+                "check_len": null,
+                "definition_context_file_path": "B:\\Arquivos\\Area de Trabalho\\tcc\\evidencias\\defeitos\\20261206T161602Z\\codigo_correto_com_identidade\\main.tf"
+            },
+            {
+                "check_id": "CKV2_AZURE_32",
+                "bc_check_id": "BC_AZR_GENERAL_125",
+                "check_name": "Ensure private endpoint is configured to key vault",
+                "check_result": {
+                    "result": "FAILED",
+                    "entity": {
+                        "azurerm_key_vault": {
+                            "main": {
+                                "__end_line__": 41,
+                                "__start_line__": 33,
+                                "enable_rbac_authorization": [
+                                    true
+                                ],
+                                "location": [
+                                    "eastus"
+                                ],
+                                "name": [
+                                    "kv-controle-01"
+                                ],
+                                "purge_protection_enabled": [
+                                    true
+                                ],
+                                "resource_group_name": [
+                                    "rg-controle"
+                                ],
+                                "sku_name": [
+                                    "standard"
+                                ],
+                                "tenant_id": [
+                                    "data.azurerm_client_config.current.tenant_id"
+                                ],
+                                "__address__": "azurerm_key_vault.main",
+                                "__provider_address__": "azurerm.default"
+                            }
+                        }
+                    },
+                    "evaluated_keys": [
+                        "resource_type"
+                    ]
+                },
+                "code_block": [
+                    [
+                        33,
+                        "resource \"azurerm_key_vault\" \"main\" {\n"
+                    ],
+                    [
+                        34,
+                        "  name                      = \"kv-controle-01\"\n"
+                    ],
+                    [
+                        35,
+                        "  location                  = azurerm_resource_group.main.location\n"
+                    ],
+                    [
+                        36,
+                        "  resource_group_name       = azurerm_resource_group.main.name\n"
+                    ],
+                    [
+                        37,
+                        "  tenant_id                 = data.azurerm_client_config.current.tenant_id\n"
+                    ],
+                    [
+                        38,
+                        "  sku_name                  = \"standard\"\n"
+                    ],
+                    [
+                        39,
+                        "  enable_rbac_authorization = true\n"
+                    ],
+                    [
+                        40,
+                        "  purge_protection_enabled  = true\n"
+                    ],
+                    [
+                        41,
+                        "}\n"
+                    ]
+                ],
+                "file_path": "\\main.tf",
+                "file_abs_path": "B:\\Arquivos\\Area de Trabalho\\tcc\\evidencias\\defeitos\\20261206T161602Z\\codigo_correto_com_identidade\\main.tf",
+                "repo_file_path": "/evidencias/defeitos/20261206T161602Z/codigo_correto_com_identidade/main.tf",
+                "file_line_range": [
+                    33,
+                    41
+                ],
+                "resource": "azurerm_key_vault.main",
+                "evaluations": null,
+                "check_class": "checkov.common.graph.checks_infra.base_check",
+                "fixed_definition": null,
+                "entity_tags": null,
+                "caller_file_path": null,
+                "caller_file_line_range": null,
+                "resource_address": null,
+                "severity": null,
+                "bc_category": null,
+                "benchmarks": null,
+                "description": null,
+                "short_description": null,
+                "vulnerability_details": null,
+                "connected_node": null,
+                "guideline": "https://docs.prismacloud.io/en/enterprise-edition/policy-reference/azure-policies/azure-general-policies/bc-azure-2-32",
+                "details": [],
+                "check_len": null,
+                "definition_context_file_path": "B:\\Arquivos\\Area de Trabalho\\tcc\\evidencias\\defeitos\\20261206T161602Z\\codigo_correto_com_identidade\\main.tf"
+            },
+            {
+                "check_id": "CKV2_AZURE_45",
+                "bc_check_id": "BC_AZR_GENERAL_136",
+                "check_name": "Ensure Microsoft SQL server is configured with private endpoint",
+                "check_result": {
+                    "result": "FAILED",
+                    "entity": {
+                        "azurerm_mssql_server": {
+                            "main": {
+                                "__end_line__": 75,
+                                "__start_line__": 61,
+                                "administrator_login": [
+                                    "sqladmin"
+                                ],
+                                "administrator_login_password": [
+                                    "var.sql_admin_password"
+                                ],
+                                "azuread_administrator": [
+                                    {
+                                        "login_username": [
+                                            "admin-entra"
+                                        ],
+                                        "object_id": [
+                                            "data.azurerm_client_config.current.object_id"
+                                        ],
+                                        "tenant_id": [
+                                            "data.azurerm_client_config.current.tenant_id"
+                                        ]
+                                    }
+                                ],
+                                "location": [
+                                    "eastus"
+                                ],
+                                "name": [
+                                    "sql-controle-01"
+                                ],
+                                "public_network_access_enabled": [
+                                    false
+                                ],
+                                "resource_group_name": [
+                                    "rg-controle"
+                                ],
+                                "version": [
+                                    "12.0"
+                                ],
+                                "__address__": "azurerm_mssql_server.main",
+                                "__provider_address__": "azurerm.default"
+                            }
+                        }
+                    },
+                    "evaluated_keys": [
+                        "resource_type"
+                    ]
+                },
+                "code_block": [
+                    [
+                        61,
+                        "resource \"azurerm_mssql_server\" \"main\" {\n"
+                    ],
+                    [
+                        62,
+                        "  name                          = \"sql-controle-01\"\n"
+                    ],
+                    [
+                        63,
+                        "  resource_group_name           = azurerm_resource_group.main.name\n"
+                    ],
+                    [
+                        64,
+                        "  location                      = azurerm_resource_group.main.location\n"
+                    ],
+                    [
+                        65,
+                        "  version                       = \"12.0\"\n"
+                    ],
+                    [
+                        66,
+                        "  administrator_login           = \"sqladmin\"\n"
+                    ],
+                    [
+                        67,
+                        "  administrator_login_password  = var.sql_admin_password\n"
+                    ],
+                    [
+                        68,
+                        "  public_network_access_enabled = false\n"
+                    ],
+                    [
+                        69,
+                        "\n"
+                    ],
+                    [
+                        70,
+                        "  azuread_administrator {\n"
+                    ],
+                    [
+                        71,
+                        "    login_username = \"admin-entra\"\n"
+                    ],
+                    [
+                        72,
+                        "    object_id      = data.azurerm_client_config.current.object_id\n"
+                    ],
+                    [
+                        73,
+                        "    tenant_id      = data.azurerm_client_config.current.tenant_id\n"
+                    ],
+                    [
+                        74,
+                        "  }\n"
+                    ],
+                    [
+                        75,
+                        "}\n"
+                    ]
+                ],
+                "file_path": "\\main.tf",
+                "file_abs_path": "B:\\Arquivos\\Area de Trabalho\\tcc\\evidencias\\defeitos\\20261206T161602Z\\codigo_correto_com_identidade\\main.tf",
+                "repo_file_path": "/evidencias/defeitos/20261206T161602Z/codigo_correto_com_identidade/main.tf",
+                "file_line_range": [
+                    61,
+                    75
+                ],
+                "resource": "azurerm_mssql_server.main",
+                "evaluations": null,
+                "check_class": "checkov.common.graph.checks_infra.base_check",
+                "fixed_definition": null,
+                "entity_tags": null,
+                "caller_file_path": null,
+                "caller_file_line_range": null,
+                "resource_address": null,
+                "severity": null,
+                "bc_category": null,
+                "benchmarks": null,
+                "description": null,
+                "short_description": null,
+                "vulnerability_details": null,
+                "connected_node": null,
+                "guideline": "https://docs.prismacloud.io/en/enterprise-edition/policy-reference/azure-policies/azure-general-policies/bc-azure-2-45",
+                "details": [],
+                "check_len": null,
+                "definition_context_file_path": "B:\\Arquivos\\Area de Trabalho\\tcc\\evidencias\\defeitos\\20261206T161602Z\\codigo_correto_com_identidade\\main.tf"
+            },
+            {
+                "check_id": "CKV2_AZURE_2",
+                "bc_check_id": "BC_AZR_GENERAL_70",
+                "check_name": "Ensure that Vulnerability Assessment (VA) is enabled on a SQL server by setting a Storage Account",
+                "check_result": {
+                    "result": "FAILED",
+                    "entity": {
+                        "azurerm_mssql_server": {
+                            "main": {
+                                "__end_line__": 75,
+                                "__start_line__": 61,
+                                "administrator_login": [
+                                    "sqladmin"
+                                ],
+                                "administrator_login_password": [
+                                    "var.sql_admin_password"
+                                ],
+                                "azuread_administrator": [
+                                    {
+                                        "login_username": [
+                                            "admin-entra"
+                                        ],
+                                        "object_id": [
+                                            "data.azurerm_client_config.current.object_id"
+                                        ],
+                                        "tenant_id": [
+                                            "data.azurerm_client_config.current.tenant_id"
+                                        ]
+                                    }
+                                ],
+                                "location": [
+                                    "eastus"
+                                ],
+                                "name": [
+                                    "sql-controle-01"
+                                ],
+                                "public_network_access_enabled": [
+                                    false
+                                ],
+                                "resource_group_name": [
+                                    "rg-controle"
+                                ],
+                                "version": [
+                                    "12.0"
+                                ],
+                                "__address__": "azurerm_mssql_server.main",
+                                "__provider_address__": "azurerm.default"
+                            }
+                        }
+                    },
+                    "evaluated_keys": [
+                        "resource_type",
+                        "state"
+                    ]
+                },
+                "code_block": [
+                    [
+                        61,
+                        "resource \"azurerm_mssql_server\" \"main\" {\n"
+                    ],
+                    [
+                        62,
+                        "  name                          = \"sql-controle-01\"\n"
+                    ],
+                    [
+                        63,
+                        "  resource_group_name           = azurerm_resource_group.main.name\n"
+                    ],
+                    [
+                        64,
+                        "  location                      = azurerm_resource_group.main.location\n"
+                    ],
+                    [
+                        65,
+                        "  version                       = \"12.0\"\n"
+                    ],
+                    [
+                        66,
+                        "  administrator_login           = \"sqladmin\"\n"
+                    ],
+                    [
+                        67,
+                        "  administrator_login_password  = var.sql_admin_password\n"
+                    ],
+                    [
+                        68,
+                        "  public_network_access_enabled = false\n"
+                    ],
+                    [
+                        69,
+                        "\n"
+                    ],
+                    [
+                        70,
+                        "  azuread_administrator {\n"
+                    ],
+                    [
+                        71,
+                        "    login_username = \"admin-entra\"\n"
+                    ],
+                    [
+                        72,
+                        "    object_id      = data.azurerm_client_config.current.object_id\n"
+                    ],
+                    [
+                        73,
+                        "    tenant_id      = data.azurerm_client_config.current.tenant_id\n"
+                    ],
+                    [
+                        74,
+                        "  }\n"
+                    ],
+                    [
+                        75,
+                        "}\n"
+                    ]
+                ],
+                "file_path": "\\main.tf",
+                "file_abs_path": "B:\\Arquivos\\Area de Trabalho\\tcc\\evidencias\\defeitos\\20261206T161602Z\\codigo_correto_com_identidade\\main.tf",
+                "repo_file_path": "/evidencias/defeitos/20261206T161602Z/codigo_correto_com_identidade/main.tf",
+                "file_line_range": [
+                    61,
+                    75
+                ],
+                "resource": "azurerm_mssql_server.main",
+                "evaluations": null,
+                "check_class": "checkov.common.graph.checks_infra.base_check",
+                "fixed_definition": null,
+                "entity_tags": null,
+                "caller_file_path": null,
+                "caller_file_line_range": null,
+                "resource_address": null,
+                "severity": null,
+                "bc_category": null,
+                "benchmarks": null,
+                "description": null,
+                "short_description": null,
+                "vulnerability_details": null,
+                "connected_node": null,
+                "guideline": "https://docs.prismacloud.io/en/enterprise-edition/policy-reference/azure-policies/azure-general-policies/ensure-that-vulnerability-assessment-va-is-enabled-on-a-sql-server-by-setting-a-storage-account",
+                "details": [],
+                "check_len": null,
+                "definition_context_file_path": "B:\\Arquivos\\Area de Trabalho\\tcc\\evidencias\\defeitos\\20261206T161602Z\\codigo_correto_com_identidade\\main.tf"
+            },
+            {
+                "check_id": "CKV_AZURE_23",
+                "bc_check_id": "BC_AZR_LOGGING_2",
+                "check_name": "Ensure that 'Auditing' is set to 'On' for SQL servers",
+                "check_result": {
+                    "result": "FAILED",
+                    "entity": {
+                        "azurerm_mssql_server": {
+                            "main": {
+                                "__end_line__": 75,
+                                "__start_line__": 61,
+                                "administrator_login": [
+                                    "sqladmin"
+                                ],
+                                "administrator_login_password": [
+                                    "var.sql_admin_password"
+                                ],
+                                "azuread_administrator": [
+                                    {
+                                        "login_username": [
+                                            "admin-entra"
+                                        ],
+                                        "object_id": [
+                                            "data.azurerm_client_config.current.object_id"
+                                        ],
+                                        "tenant_id": [
+                                            "data.azurerm_client_config.current.tenant_id"
+                                        ]
+                                    }
+                                ],
+                                "location": [
+                                    "eastus"
+                                ],
+                                "name": [
+                                    "sql-controle-01"
+                                ],
+                                "public_network_access_enabled": [
+                                    false
+                                ],
+                                "resource_group_name": [
+                                    "rg-controle"
+                                ],
+                                "version": [
+                                    "12.0"
+                                ],
+                                "__address__": "azurerm_mssql_server.main",
+                                "__provider_address__": "azurerm.default"
+                            }
+                        }
+                    },
+                    "evaluated_keys": [
+                        "resource_type",
+                        "extended_auditing_policy",
+                        "server_id"
+                    ]
+                },
+                "code_block": [
+                    [
+                        61,
+                        "resource \"azurerm_mssql_server\" \"main\" {\n"
+                    ],
+                    [
+                        62,
+                        "  name                          = \"sql-controle-01\"\n"
+                    ],
+                    [
+                        63,
+                        "  resource_group_name           = azurerm_resource_group.main.name\n"
+                    ],
+                    [
+                        64,
+                        "  location                      = azurerm_resource_group.main.location\n"
+                    ],
+                    [
+                        65,
+                        "  version                       = \"12.0\"\n"
+                    ],
+                    [
+                        66,
+                        "  administrator_login           = \"sqladmin\"\n"
+                    ],
+                    [
+                        67,
+                        "  administrator_login_password  = var.sql_admin_password\n"
+                    ],
+                    [
+                        68,
+                        "  public_network_access_enabled = false\n"
+                    ],
+                    [
+                        69,
+                        "\n"
+                    ],
+                    [
+                        70,
+                        "  azuread_administrator {\n"
+                    ],
+                    [
+                        71,
+                        "    login_username = \"admin-entra\"\n"
+                    ],
+                    [
+                        72,
+                        "    object_id      = data.azurerm_client_config.current.object_id\n"
+                    ],
+                    [
+                        73,
+                        "    tenant_id      = data.azurerm_client_config.current.tenant_id\n"
+                    ],
+                    [
+                        74,
+                        "  }\n"
+                    ],
+                    [
+                        75,
+                        "}\n"
+                    ]
+                ],
+                "file_path": "\\main.tf",
+                "file_abs_path": "B:\\Arquivos\\Area de Trabalho\\tcc\\evidencias\\defeitos\\20261206T161602Z\\codigo_correto_com_identidade\\main.tf",
+                "repo_file_path": "/evidencias/defeitos/20261206T161602Z/codigo_correto_com_identidade/main.tf",
+                "file_line_range": [
+                    61,
+                    75
+                ],
+                "resource": "azurerm_mssql_server.main",
+                "evaluations": null,
+                "check_class": "checkov.common.graph.checks_infra.base_check",
+                "fixed_definition": null,
+                "entity_tags": null,
+                "caller_file_path": null,
+                "caller_file_line_range": null,
+                "resource_address": null,
+                "severity": null,
+                "bc_category": null,
+                "benchmarks": null,
+                "description": null,
+                "short_description": null,
+                "vulnerability_details": null,
+                "connected_node": null,
+                "guideline": "https://docs.prismacloud.io/en/enterprise-edition/policy-reference/azure-policies/azure-logging-policies/bc-azr-logging-2",
+                "details": [],
+                "check_len": null,
+                "definition_context_file_path": "B:\\Arquivos\\Area de Trabalho\\tcc\\evidencias\\defeitos\\20261206T161602Z\\codigo_correto_com_identidade\\main.tf"
+            },
+            {
+                "check_id": "CKV_AZURE_24",
+                "bc_check_id": "BC_AZR_LOGGING_3",
+                "check_name": "Ensure that 'Auditing' Retention is 'greater than 90 days' for SQL servers",
+                "check_result": {
+                    "result": "FAILED",
+                    "entity": {
+                        "azurerm_mssql_server": {
+                            "main": {
+                                "__end_line__": 75,
+                                "__start_line__": 61,
+                                "administrator_login": [
+                                    "sqladmin"
+                                ],
+                                "administrator_login_password": [
+                                    "var.sql_admin_password"
+                                ],
+                                "azuread_administrator": [
+                                    {
+                                        "login_username": [
+                                            "admin-entra"
+                                        ],
+                                        "object_id": [
+                                            "data.azurerm_client_config.current.object_id"
+                                        ],
+                                        "tenant_id": [
+                                            "data.azurerm_client_config.current.tenant_id"
+                                        ]
+                                    }
+                                ],
+                                "location": [
+                                    "eastus"
+                                ],
+                                "name": [
+                                    "sql-controle-01"
+                                ],
+                                "public_network_access_enabled": [
+                                    false
+                                ],
+                                "resource_group_name": [
+                                    "rg-controle"
+                                ],
+                                "version": [
+                                    "12.0"
+                                ],
+                                "__address__": "azurerm_mssql_server.main",
+                                "__provider_address__": "azurerm.default"
+                            }
+                        }
+                    },
+                    "evaluated_keys": [
+                        "resource_type",
+                        "extended_auditing_policy/*/retention_in_days",
+                        "retention_in_days"
+                    ]
+                },
+                "code_block": [
+                    [
+                        61,
+                        "resource \"azurerm_mssql_server\" \"main\" {\n"
+                    ],
+                    [
+                        62,
+                        "  name                          = \"sql-controle-01\"\n"
+                    ],
+                    [
+                        63,
+                        "  resource_group_name           = azurerm_resource_group.main.name\n"
+                    ],
+                    [
+                        64,
+                        "  location                      = azurerm_resource_group.main.location\n"
+                    ],
+                    [
+                        65,
+                        "  version                       = \"12.0\"\n"
+                    ],
+                    [
+                        66,
+                        "  administrator_login           = \"sqladmin\"\n"
+                    ],
+                    [
+                        67,
+                        "  administrator_login_password  = var.sql_admin_password\n"
+                    ],
+                    [
+                        68,
+                        "  public_network_access_enabled = false\n"
+                    ],
+                    [
+                        69,
+                        "\n"
+                    ],
+                    [
+                        70,
+                        "  azuread_administrator {\n"
+                    ],
+                    [
+                        71,
+                        "    login_username = \"admin-entra\"\n"
+                    ],
+                    [
+                        72,
+                        "    object_id      = data.azurerm_client_config.current.object_id\n"
+                    ],
+                    [
+                        73,
+                        "    tenant_id      = data.azurerm_client_config.current.tenant_id\n"
+                    ],
+                    [
+                        74,
+                        "  }\n"
+                    ],
+                    [
+                        75,
+                        "}\n"
+                    ]
+                ],
+                "file_path": "\\main.tf",
+                "file_abs_path": "B:\\Arquivos\\Area de Trabalho\\tcc\\evidencias\\defeitos\\20261206T161602Z\\codigo_correto_com_identidade\\main.tf",
+                "repo_file_path": "/evidencias/defeitos/20261206T161602Z/codigo_correto_com_identidade/main.tf",
+                "file_line_range": [
+                    61,
+                    75
+                ],
+                "resource": "azurerm_mssql_server.main",
+                "evaluations": null,
+                "check_class": "checkov.common.graph.checks_infra.base_check",
+                "fixed_definition": null,
+                "entity_tags": null,
+                "caller_file_path": null,
+                "caller_file_line_range": null,
+                "resource_address": null,
+                "severity": null,
+                "bc_category": null,
+                "benchmarks": null,
+                "description": null,
+                "short_description": null,
+                "vulnerability_details": null,
+                "connected_node": null,
+                "guideline": "https://docs.prismacloud.io/en/enterprise-edition/policy-reference/azure-policies/azure-logging-policies/bc-azr-logging-3",
+                "details": [],
+                "check_len": null,
+                "definition_context_file_path": "B:\\Arquivos\\Area de Trabalho\\tcc\\evidencias\\defeitos\\20261206T161602Z\\codigo_correto_com_identidade\\main.tf"
+            }
+        ],
+        "skipped_checks": [],
+        "parsing_errors": []
+    },
+    "summary": {
+        "passed": 5,
+        "failed": 8,
+        "skipped": 0,
+        "parsing_errors": 0,
+        "resource_count": 6,
+        "checkov_version": "3.3.29"
+    },
+    "url": "Add an api key '--bc-api-key <api-key>' to see more detailed insights via https://bridgecrew.cloud"
+}

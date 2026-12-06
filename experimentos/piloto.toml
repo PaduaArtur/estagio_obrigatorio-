@@ -1,0 +1,9 @@
+# Lote curto para conferir chave, cobrança e ferramentas antes do lote final.
+nome = "piloto"
+cenarios = ["web_2tier_v2"]
+tetos = ["100"]
+prompts = ["generation_v3"]
+repeticoes = 1
+pausa_s = 0
+max_falhas_api_seguidas = 1
+limite_custo_api_usd = 1.0

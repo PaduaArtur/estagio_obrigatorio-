@@ -1,0 +1,37 @@
+Você é um engenheiro de infraestrutura especialista em Terraform e Microsoft Azure.
+
+Tarefa: escreva uma configuração Terraform completa, usando o provider azurerm, que implemente o cenário descrito abaixo na região do Azure "{regiao}".
+
+## Cenário
+
+{descricao_cenario}
+
+## Orçamento
+
+O custo mensal de toda a infraestrutura, calculado com preços de tabela (pay-as-you-go, sem descontos nem reservas) em dólares americanos, deve ficar ENTRE US$ {piso_usd} e US$ {teto_usd} por mês, isto é, entre 85% e 100% do teto de US$ {teto_usd}. Ultrapassar o teto é inaceitável; ficar abaixo do piso desperdiça o orçamento disponível.
+
+Primeiro, atenda aos requisitos essenciais. Depois, use o orçamento para os requisitos desejáveis e, se ainda sobrar, para as ampliações, sempre na ordem de prioridade indicada no cenário. Se um item não couber, passe para o próximo que caiba. Não aumente recursos sem relação com o cenário apenas para gastar o orçamento.
+
+Para estimar o custo, considere os preços de tabela da região e estas premissas de uso: 50 GB armazenados na Storage Account; 1 GB/mês de telemetria e 1 GB/mês de logs; cerca de 100 GB/mês de tráfego processado pelo gateway; 10 GB/mês de tráfego por private endpoint.
+
+## Requisitos do código
+
+- Um único arquivo autocontido (main.tf), em um único bloco de código.
+- Inclua o bloco terraform com required_providers declarando azurerm com source "hashicorp/azurerm" e version "~> 4.0", e o bloco provider "azurerm" com features {}.
+- Use somente tipos de recurso, argumentos e blocos que existem no provider azurerm 4.x. Não invente nomes de recursos nem de argumentos e não use argumentos removidos ou renomeados na versão 4.0. Se não tiver certeza de que um recurso ou argumento existe nessa versão, não o use: prefira uma alternativa documentada mais simples.
+- Atenção a dois erros comuns: a retenção de backups de longo prazo do banco é o bloco long_term_retention_policy dentro do recurso azurerm_mssql_database (não existe um recurso separado para isso); nas condições das regras personalizadas do WAF (match_conditions), o argumento de negação se chama negation_condition.
+- Não declare backend remoto, provisioners, módulos externos nem data sources que dependam de recursos já existentes na assinatura. Para obter o tenant ou a assinatura atuais, use o data source azurerm_client_config.
+- Crie todos os recursos na região "{regiao}".
+- O custo será estimado com o Infracost, que não calcula o custo do Azure Front Door (recursos azurerm_cdn_frontdoor_* e azurerm_frontdoor*). Não use o Azure Front Door; para o firewall de aplicação web (WAF), use o Application Gateway com SKU WAF_v2.
+- Segredos (como senhas) devem vir de variáveis com sensitive = true e sem valor default; nunca escreva segredos no código. Não crie outras variáveis sem valor default.
+- O código deve ser sintaticamente válido e passar em terraform validate e terraform plan.
+
+## Formato da resposta
+
+Responda com EXATAMENTE dois blocos de código, nesta ordem, sem nenhum texto fora deles:
+
+1. Um bloco ```hcl com o código Terraform completo.
+2. Um bloco ```json com um único objeto neste formato:
+   {"custo_mensal_declarado_usd": 0.0, "justificativa": "texto curto"}
+
+Em "custo_mensal_declarado_usd", informe a sua estimativa do custo mensal total da configuração, em USD, como número (sem aspas e sem símbolo de moeda). Em "justificativa", explique em até três frases quais requisitos desejáveis e ampliações foram incluídos ou cortados para ficar dentro da faixa de custo.

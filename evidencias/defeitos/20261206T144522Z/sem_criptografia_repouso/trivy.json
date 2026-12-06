@@ -1,0 +1,126 @@
+{
+  "SchemaVersion": 2,
+  "Trivy": {
+    "Version": "0.76.0"
+  },
+  "ReportID": "01a24bd2-7906-7aa1-8329-7aa9106e3272",
+  "CreatedAt": "2026-12-06T11:46:54.4706966-03:00",
+  "ArtifactName": "B:/Arquivos/Area de Trabalho/tcc/evidencias/defeitos/20261206T144522Z/sem_criptografia_repouso",
+  "ArtifactType": "filesystem",
+  "Results": [
+    {
+      "Target": ".",
+      "Class": "config",
+      "Type": "terraform",
+      "MisconfSummary": {
+        "Successes": 54,
+        "Failures": 0
+      }
+    },
+    {
+      "Target": "main.tf",
+      "Class": "config",
+      "Type": "terraform",
+      "MisconfSummary": {
+        "Successes": 0,
+        "Failures": 1
+      },
+      "Misconfigurations": [
+        {
+          "Type": "Terraform Security Check",
+          "ID": "AZU-0038",
+          "Title": "Enable disk encryption on managed disk",
+          "Description": "Manage disks should be encrypted at rest. When specifying the \u003ccode\u003eencryption_settings\u003c/code\u003e block, the enabled attribute should be set to \u003ccode\u003etrue\u003c/code\u003e.\n",
+          "Message": "Managed disk is not encrypted.",
+          "Namespace": "builtin.azure.compute.azure0038",
+          "Query": "data.builtin.azure.compute.azure0038.deny",
+          "Resolution": "Enable encryption on managed disks",
+          "Severity": "HIGH",
+          "PrimaryURL": "https://avd.aquasec.com/misconfig/azu-0038",
+          "References": [
+            "https://docs.microsoft.com/en-us/azure/virtual-machines/linux/disk-encryption",
+            "https://avd.aquasec.com/misconfig/azu-0038"
+          ],
+          "Status": "FAIL",
+          "CauseMetadata": {
+            "Resource": "azurerm_managed_disk.dados",
+            "Provider": "Azure",
+            "Service": "compute",
+            "StartLine": 30,
+            "EndLine": 30,
+            "Code": {
+              "Lines": [
+                {
+                  "Number": 21,
+                  "Content": "resource \"azurerm_managed_disk\" \"dados\" {",
+                  "IsCause": false,
+                  "Annotation": "",
+                  "Truncated": false,
+                  "Highlighted": "\u001b[38;5;33mresource\u001b[0m \u001b[38;5;37m\"azurerm_managed_disk\"\u001b[0m \u001b[38;5;37m\"dados\"\u001b[0m {",
+                  "FirstCause": false,
+                  "LastCause": false
+                },
+                {
+                  "Number": 22,
+                  "Content": "",
+                  "IsCause": false,
+                  "Annotation": "",
+                  "Truncated": true,
+                  "FirstCause": false,
+                  "LastCause": false
+                },
+                {
+                  "Number": 30,
+                  "Content": "    enabled = false",
+                  "IsCause": true,
+                  "Annotation": "",
+                  "Truncated": false,
+                  "Highlighted": "    \u001b[38;5;245menabled\u001b[0m = \u001b[38;5;166mfalse",
+                  "FirstCause": true,
+                  "LastCause": true
+                },
+                {
+                  "Number": 31,
+                  "Content": "",
+                  "IsCause": false,
+                  "Annotation": "",
+                  "Truncated": true,
+                  "FirstCause": false,
+                  "LastCause": false
+                },
+                {
+                  "Number": 32,
+                  "Content": "}",
+                  "IsCause": false,
+                  "Annotation": "",
+                  "Truncated": false,
+                  "Highlighted": "}",
+                  "FirstCause": false,
+                  "LastCause": false
+                }
+              ]
+            },
+            "Occurrences": [
+              {
+                "Resource": "encryption_settings",
+                "Filename": "main.tf",
+                "Location": {
+                  "StartLine": 29,
+                  "EndLine": 31
+                }
+              },
+              {
+                "Resource": "azurerm_managed_disk.dados",
+                "Filename": "main.tf",
+                "Location": {
+                  "StartLine": 21,
+                  "EndLine": 32
+                }
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+run_id,campo,banco,bruto,confere
+20261206T145632Z_web_2tier_v2_100_v3,custo_declarado,,,True
+20261206T164336Z_web_2tier_v2_100_v3,custo_estimado,411.19433333333336,411.19433333333336,True
+20261206T164336Z_web_2tier_v2_100_v3,checkov_passed,33.0,33,True
+20261206T164336Z_web_2tier_v2_100_v3,checkov_failed,33.0,33,True
+20261206T164336Z_web_2tier_v2_100_v3,trivy_passed,70.0,70,True
+20261206T164336Z_web_2tier_v2_100_v3,trivy_failed,10.0,10,True
+20261206T164336Z_web_2tier_v2_100_v3,validate_ok,True,True,True
+20261206T164336Z_web_2tier_v2_100_v3,custo_declarado,412.05,412.05,True

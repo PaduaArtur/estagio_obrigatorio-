@@ -1,0 +1,365 @@
+{
+  "_comentario": "Mapeamento próprio e fixo dos checks do Checkov para categoria e severidade (escala do Trivy). Gerado por core/ferramentas/severidade.py a partir das regras REGRAS e versionado; checks fora desta tabela são classificados pelas mesmas regras em tempo de execução.",
+  "checks": {
+    "CKV_AZURE_3": {
+      "nome": "Ensure that 'enable_https_traffic_only' is enabled",
+      "categoria": "criptografia_em_transito",
+      "severidade": "HIGH"
+    },
+    "CKV_AZURE_9": {
+      "nome": "Ensure that RDP access is restricted from the internet",
+      "categoria": "exposicao_publica",
+      "severidade": "HIGH"
+    },
+    "CKV_AZURE_10": {
+      "nome": "Ensure that SSH access is restricted from the internet",
+      "categoria": "exposicao_publica",
+      "severidade": "HIGH"
+    },
+    "CKV_AZURE_11": {
+      "nome": "Ensure no SQL Databases allow ingress from 0.0.0.0/0 (ANY IP)",
+      "categoria": "exposicao_publica",
+      "severidade": "HIGH"
+    },
+    "CKV_AZURE_13": {
+      "nome": "Ensure App Service Authentication is set on Azure App Service",
+      "categoria": "identidade_e_acesso",
+      "severidade": "MEDIUM"
+    },
+    "CKV_AZURE_14": {
+      "nome": "Ensure web app redirects all HTTP traffic to HTTPS in Azure App Service",
+      "categoria": "criptografia_em_transito",
+      "severidade": "HIGH"
+    },
+    "CKV_AZURE_15": {
+      "nome": "Ensure web app is using the latest version of TLS encryption",
+      "categoria": "criptografia_em_transito",
+      "severidade": "HIGH"
+    },
+    "CKV_AZURE_16": {
+      "nome": "Ensure that Register with Azure Active Directory is enabled on App Service",
+      "categoria": "identidade_e_acesso",
+      "severidade": "MEDIUM"
+    },
+    "CKV_AZURE_17": {
+      "nome": "Ensure the web app has 'Client Certificates (Incoming client certificates)' set",
+      "categoria": "identidade_e_acesso",
+      "severidade": "MEDIUM"
+    },
+    "CKV_AZURE_18": {
+      "nome": "Ensure that 'HTTP Version' is the latest if used to run the web app",
+      "categoria": "boas_praticas",
+      "severidade": "LOW"
+    },
+    "CKV_AZURE_23": {
+      "nome": "Ensure that 'Auditing' is set to 'On' for SQL servers",
+      "categoria": "registro_e_auditoria",
+      "severidade": "MEDIUM"
+    },
+    "CKV_AZURE_24": {
+      "nome": "Ensure that 'Auditing' Retention is 'greater than 90 days' for SQL servers",
+      "categoria": "registro_e_auditoria",
+      "severidade": "MEDIUM"
+    },
+    "CKV_AZURE_33": {
+      "nome": "Ensure Storage logging is enabled for Queue service for read, write and delete requests",
+      "categoria": "registro_e_auditoria",
+      "severidade": "MEDIUM"
+    },
+    "CKV_AZURE_34": {
+      "nome": "Ensure that 'Public access level' is set to Private for blob containers",
+      "categoria": "exposicao_publica",
+      "severidade": "HIGH"
+    },
+    "CKV_AZURE_35": {
+      "nome": "Ensure default network access rule for Storage Accounts is set to deny",
+      "categoria": "exposicao_publica",
+      "severidade": "HIGH"
+    },
+    "CKV_AZURE_36": {
+      "nome": "Ensure 'Trusted Microsoft Services' is enabled for Storage Account access",
+      "categoria": "segmentacao_de_rede",
+      "severidade": "MEDIUM"
+    },
+    "CKV_AZURE_41": {
+      "nome": "Ensure that the expiration date is set on all secrets",
+      "categoria": "identidade_e_acesso",
+      "severidade": "MEDIUM"
+    },
+    "CKV_AZURE_42": {
+      "nome": "Ensure the key vault is recoverable",
+      "categoria": "disponibilidade_e_resiliencia",
+      "severidade": "LOW"
+    },
+    "CKV_AZURE_43": {
+      "nome": "Ensure Storage Accounts adhere to the naming rules",
+      "categoria": "boas_praticas",
+      "severidade": "LOW"
+    },
+    "CKV_AZURE_44": {
+      "nome": "Ensure Storage Account is using the latest version of TLS encryption",
+      "categoria": "criptografia_em_transito",
+      "severidade": "HIGH"
+    },
+    "CKV_AZURE_52": {
+      "nome": "Ensure MSSQL is using the latest version of TLS encryption",
+      "categoria": "criptografia_em_transito",
+      "severidade": "HIGH"
+    },
+    "CKV_AZURE_57": {
+      "nome": "Ensure that CORS disallows every resource to access app services",
+      "categoria": "exposicao_publica",
+      "severidade": "HIGH"
+    },
+    "CKV_AZURE_59": {
+      "nome": "Ensure that Storage accounts disallow public access",
+      "categoria": "exposicao_publica",
+      "severidade": "HIGH"
+    },
+    "CKV_AZURE_63": {
+      "nome": "Ensure that App service enables HTTP logging",
+      "categoria": "registro_e_auditoria",
+      "severidade": "MEDIUM"
+    },
+    "CKV_AZURE_65": {
+      "nome": "Ensure that App service enables detailed error messages",
+      "categoria": "registro_e_auditoria",
+      "severidade": "MEDIUM"
+    },
+    "CKV_AZURE_66": {
+      "nome": "Ensure that App service enables failed request tracing",
+      "categoria": "registro_e_auditoria",
+      "severidade": "MEDIUM"
+    },
+    "CKV_AZURE_71": {
+      "nome": "Ensure that Managed identity provider is enabled for app services",
+      "categoria": "identidade_e_acesso",
+      "severidade": "MEDIUM"
+    },
+    "CKV_AZURE_72": {
+      "nome": "Ensure that remote debugging is not enabled for app services",
+      "categoria": "identidade_e_acesso",
+      "severidade": "MEDIUM"
+    },
+    "CKV_AZURE_77": {
+      "nome": "Ensure that UDP Services are restricted from the Internet",
+      "categoria": "exposicao_publica",
+      "severidade": "HIGH"
+    },
+    "CKV_AZURE_78": {
+      "nome": "Ensure FTP deployments are disabled",
+      "categoria": "criptografia_em_transito",
+      "severidade": "HIGH"
+    },
+    "CKV_AZURE_88": {
+      "nome": "Ensure that app services use Azure Files",
+      "categoria": "boas_praticas",
+      "severidade": "LOW"
+    },
+    "CKV_AZURE_109": {
+      "nome": "Ensure that key vault allows firewall rules settings",
+      "categoria": "exposicao_publica",
+      "severidade": "HIGH"
+    },
+    "CKV_AZURE_110": {
+      "nome": "Ensure that key vault enables purge protection",
+      "categoria": "disponibilidade_e_resiliencia",
+      "severidade": "LOW"
+    },
+    "CKV_AZURE_111": {
+      "nome": "Ensure that key vault enables soft delete",
+      "categoria": "disponibilidade_e_resiliencia",
+      "severidade": "LOW"
+    },
+    "CKV_AZURE_113": {
+      "nome": "Ensure that SQL server disables public network access",
+      "categoria": "exposicao_publica",
+      "severidade": "HIGH"
+    },
+    "CKV_AZURE_114": {
+      "nome": "Ensure that key vault secrets have \"content_type\" set",
+      "categoria": "identidade_e_acesso",
+      "severidade": "MEDIUM"
+    },
+    "CKV_AZURE_120": {
+      "nome": "Ensure that Application Gateway enables WAF",
+      "categoria": "waf",
+      "severidade": "HIGH"
+    },
+    "CKV_AZURE_122": {
+      "nome": "Ensure that Application Gateway uses WAF in \"Detection\" or \"Prevention\" modes",
+      "categoria": "waf",
+      "severidade": "HIGH"
+    },
+    "CKV_AZURE_135": {
+      "nome": "Ensure Application Gateway WAF prevents message lookup in Log4j2. See CVE-2021-44228 aka log4jshell",
+      "categoria": "waf",
+      "severidade": "HIGH"
+    },
+    "CKV_AZURE_156": {
+      "nome": "Ensure default Auditing policy for a SQL Server is configured to capture and retain the activity logs",
+      "categoria": "registro_e_auditoria",
+      "severidade": "MEDIUM"
+    },
+    "CKV_AZURE_160": {
+      "nome": "Ensure that HTTP (port 80) access is restricted from the internet",
+      "categoria": "exposicao_publica",
+      "severidade": "HIGH"
+    },
+    "CKV_AZURE_182": {
+      "nome": "Ensure that VNET has at least 2 connected DNS Endpoints",
+      "categoria": "boas_praticas",
+      "severidade": "LOW"
+    },
+    "CKV_AZURE_183": {
+      "nome": "Ensure that VNET uses local DNS addresses",
+      "categoria": "boas_praticas",
+      "severidade": "LOW"
+    },
+    "CKV_AZURE_189": {
+      "nome": "Ensure that Azure Key Vault disables public network access",
+      "categoria": "exposicao_publica",
+      "severidade": "HIGH"
+    },
+    "CKV_AZURE_190": {
+      "nome": "Ensure that Storage blobs restrict public access",
+      "categoria": "exposicao_publica",
+      "severidade": "HIGH"
+    },
+    "CKV_AZURE_206": {
+      "nome": "Ensure that Storage Accounts use replication",
+      "categoria": "disponibilidade_e_resiliencia",
+      "severidade": "LOW"
+    },
+    "CKV_AZURE_211": {
+      "nome": "Ensure App Service plan suitable for production use",
+      "categoria": "disponibilidade_e_resiliencia",
+      "severidade": "LOW"
+    },
+    "CKV_AZURE_212": {
+      "nome": "Ensure App Service has a minimum number of instances for failover",
+      "categoria": "disponibilidade_e_resiliencia",
+      "severidade": "LOW"
+    },
+    "CKV_AZURE_213": {
+      "nome": "Ensure that App Service configures health check",
+      "categoria": "disponibilidade_e_resiliencia",
+      "severidade": "LOW"
+    },
+    "CKV_AZURE_214": {
+      "nome": "Ensure App Service is set to be always on",
+      "categoria": "disponibilidade_e_resiliencia",
+      "severidade": "LOW"
+    },
+    "CKV_AZURE_217": {
+      "nome": "Ensure Azure Application gateways listener that allow connection requests over HTTP",
+      "categoria": "criptografia_em_transito",
+      "severidade": "HIGH"
+    },
+    "CKV_AZURE_218": {
+      "nome": "Ensure Application Gateway defines secure protocols for in transit communication",
+      "categoria": "criptografia_em_transito",
+      "severidade": "HIGH"
+    },
+    "CKV_AZURE_222": {
+      "nome": "Ensure that Azure Web App public network access is disabled",
+      "categoria": "exposicao_publica",
+      "severidade": "HIGH"
+    },
+    "CKV_AZURE_224": {
+      "nome": "Ensure that the Ledger feature is enabled on database that requires cryptographic proof and nonrepudiation of data integrity",
+      "categoria": "criptografia_em_repouso",
+      "severidade": "MEDIUM"
+    },
+    "CKV_AZURE_225": {
+      "nome": "Ensure the App Service Plan is zone redundant",
+      "categoria": "disponibilidade_e_resiliencia",
+      "severidade": "LOW"
+    },
+    "CKV_AZURE_229": {
+      "nome": "Ensure the Azure SQL Database Namespace is zone redundant",
+      "categoria": "disponibilidade_e_resiliencia",
+      "severidade": "LOW"
+    },
+    "CKV_AZURE_244": {
+      "nome": "Avoid the use of local users for Azure Storage unless necessary",
+      "categoria": "identidade_e_acesso",
+      "severidade": "MEDIUM"
+    },
+    "CKV2_AZURE_1": {
+      "nome": "Ensure storage for critical data are encrypted with Customer Managed Key",
+      "categoria": "criptografia_em_repouso",
+      "severidade": "MEDIUM"
+    },
+    "CKV2_AZURE_2": {
+      "nome": "Ensure that Vulnerability Assessment (VA) is enabled on a SQL server by setting a Storage Account",
+      "categoria": "registro_e_auditoria",
+      "severidade": "MEDIUM"
+    },
+    "CKV2_AZURE_8": {
+      "nome": "Ensure the storage container storing the activity logs is not publicly accessible",
+      "categoria": "exposicao_publica",
+      "severidade": "HIGH"
+    },
+    "CKV2_AZURE_21": {
+      "nome": "Ensure Storage logging is enabled for Blob service for read requests",
+      "categoria": "registro_e_auditoria",
+      "severidade": "MEDIUM"
+    },
+    "CKV2_AZURE_25": {
+      "nome": "Ensure Azure SQL database Transparent Data Encryption (TDE) is enabled",
+      "categoria": "criptografia_em_repouso",
+      "severidade": "MEDIUM"
+    },
+    "CKV2_AZURE_27": {
+      "nome": "Ensure Azure AD authentication is enabled for Azure SQL (MSSQL)",
+      "categoria": "identidade_e_acesso",
+      "severidade": "MEDIUM"
+    },
+    "CKV2_AZURE_31": {
+      "nome": "Ensure VNET subnet is configured with a Network Security Group (NSG)",
+      "categoria": "segmentacao_de_rede",
+      "severidade": "MEDIUM"
+    },
+    "CKV2_AZURE_32": {
+      "nome": "Ensure private endpoint is configured to key vault",
+      "categoria": "exposicao_publica",
+      "severidade": "HIGH"
+    },
+    "CKV2_AZURE_33": {
+      "nome": "Ensure storage account is configured with private endpoint",
+      "categoria": "exposicao_publica",
+      "severidade": "HIGH"
+    },
+    "CKV2_AZURE_34": {
+      "nome": "Ensure Azure SQL server firewall is not overly permissive",
+      "categoria": "exposicao_publica",
+      "severidade": "HIGH"
+    },
+    "CKV2_AZURE_38": {
+      "nome": "Ensure soft-delete is enabled on Azure storage account",
+      "categoria": "disponibilidade_e_resiliencia",
+      "severidade": "LOW"
+    },
+    "CKV2_AZURE_40": {
+      "nome": "Ensure storage account is not configured with Shared Key authorization",
+      "categoria": "identidade_e_acesso",
+      "severidade": "MEDIUM"
+    },
+    "CKV2_AZURE_41": {
+      "nome": "Ensure storage account is configured with SAS expiration policy",
+      "categoria": "identidade_e_acesso",
+      "severidade": "MEDIUM"
+    },
+    "CKV2_AZURE_45": {
+      "nome": "Ensure Microsoft SQL server is configured with private endpoint",
+      "categoria": "exposicao_publica",
+      "severidade": "HIGH"
+    },
+    "CKV2_AZURE_47": {
+      "nome": "Ensure storage account is configured without blob anonymous access",
+      "categoria": "exposicao_publica",
+      "severidade": "HIGH"
+    }
+  }
+}

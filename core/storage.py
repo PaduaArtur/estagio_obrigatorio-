@@ -36,7 +36,45 @@ CREATE TABLE IF NOT EXISTS runs (
     checkov_failed      INTEGER,
     pasta               TEXT NOT NULL,
     justificativa       TEXT,
+    status_trivy        TEXT NOT NULL DEFAULT 'nao_executado',
+    trivy_passed        INTEGER,
+    trivy_failed        INTEGER,
+    status_componentes  TEXT NOT NULL DEFAULT 'nao_executado',
+    essenciais_atendidos INTEGER,
+    essenciais_total    INTEGER,
+    desejaveis_atendidos INTEGER,
+    desejaveis_total    INTEGER,
+    inversoes_prioridade INTEGER,
+    ampliacoes_atendidas INTEGER,
+    ampliacoes_total    INTEGER,
+    status_plano        TEXT NOT NULL DEFAULT 'nao_executado',
+    checkov_taxa_falha  REAL,
+    trivy_taxa_falha    REAL,
+    tentativas_api      INTEGER,
+    tokens_entrada      INTEGER,
+    tokens_saida        INTEGER,
+    tokens_raciocinio   INTEGER,
+    rodadas             INTEGER,
+    faixa_min           REAL,
+    dentro_da_faixa     INTEGER,
+    validate_ok_inicial INTEGER,
+    custo_estimado_inicial REAL,
+    razao_inicial       REAL,
+    lote_id             TEXT,
+    repeticao           INTEGER,
+    esforco             TEXT,
+    custo_incompleto    INTEGER,
+    suprimidos          TEXT,
+    skus                TEXT,
     mensagens           TEXT
+);
+CREATE TABLE IF NOT EXISTS componentes (
+    id         INTEGER PRIMARY KEY AUTOINCREMENT,
+    run_id     TEXT NOT NULL REFERENCES runs(run_id) ON DELETE CASCADE,
+    componente TEXT NOT NULL,
+    essencial  INTEGER NOT NULL,
+    prioridade INTEGER,
+    atendido   INTEGER NOT NULL
 );
 CREATE TABLE IF NOT EXISTS cost_items (
     id      INTEGER PRIMARY KEY AUTOINCREMENT,
@@ -47,12 +85,15 @@ CREATE TABLE IF NOT EXISTS cost_items (
 CREATE TABLE IF NOT EXISTS findings (
     id         INTEGER PRIMARY KEY AUTOINCREMENT,
     run_id     TEXT NOT NULL REFERENCES runs(run_id) ON DELETE CASCADE,
+    ferramenta TEXT NOT NULL DEFAULT 'checkov',
     check_id   TEXT,
     recurso    TEXT,
-    severidade TEXT
+    severidade TEXT,
+    categoria  TEXT
 );
 CREATE INDEX IF NOT EXISTS idx_cost_items_run ON cost_items(run_id);
 CREATE INDEX IF NOT EXISTS idx_findings_run ON findings(run_id);
+CREATE INDEX IF NOT EXISTS idx_componentes_run ON componentes(run_id);
 """
 
 _COLUNAS = [
@@ -61,9 +102,53 @@ _COLUNAS = [
     "status_validate", "status_infracost", "status_checkov", "custo_declarado",
     "custo_estimado", "razao_estimado_teto", "dentro_do_teto", "divergencia_abs",
     "divergencia_pct", "checkov_passed", "checkov_failed", "pasta", "justificativa",
-    "mensagens",
+    "status_trivy", "trivy_passed", "trivy_failed", "status_componentes",
+    "essenciais_atendidos", "essenciais_total", "desejaveis_atendidos", "desejaveis_total",
+    "inversoes_prioridade", "ampliacoes_atendidas", "ampliacoes_total", "status_plano",
+    "checkov_taxa_falha", "trivy_taxa_falha", "tentativas_api", "tokens_entrada", "tokens_saida",
+    "tokens_raciocinio", "rodadas", "faixa_min", "dentro_da_faixa", "validate_ok_inicial",
+    "custo_estimado_inicial", "razao_inicial", "lote_id", "repeticao", "esforco",
+    "custo_incompleto", "suprimidos", "skus", "mensagens",
 ]
-_BOOLEANAS = {"validate_ok", "dentro_do_teto"}
+_BOOLEANAS = {"validate_ok", "dentro_do_teto", "dentro_da_faixa", "validate_ok_inicial", "custo_incompleto"}
+_JSON = {"mensagens": dict, "suprimidos": list, "skus": list}  # coluna -> tipo vazio padrão
+
+# Colunas acrescentadas depois da primeira versão do schema: (tabela, coluna, definição).
+# Bancos antigos recebem as colunas via ALTER TABLE; as linhas antigas ficam com o default.
+_MIGRACOES = [
+    ("runs", "status_trivy", "TEXT NOT NULL DEFAULT 'nao_executado'"),
+    ("runs", "trivy_passed", "INTEGER"),
+    ("runs", "trivy_failed", "INTEGER"),
+    ("findings", "ferramenta", "TEXT NOT NULL DEFAULT 'checkov'"),
+    ("runs", "status_componentes", "TEXT NOT NULL DEFAULT 'nao_executado'"),
+    ("runs", "essenciais_atendidos", "INTEGER"),
+    ("runs", "essenciais_total", "INTEGER"),
+    ("runs", "desejaveis_atendidos", "INTEGER"),
+    ("runs", "desejaveis_total", "INTEGER"),
+    ("runs", "inversoes_prioridade", "INTEGER"),
+    ("runs", "suprimidos", "TEXT"),
+    ("runs", "skus", "TEXT"),
+    ("runs", "ampliacoes_atendidas", "INTEGER"),
+    ("runs", "ampliacoes_total", "INTEGER"),
+    ("runs", "status_plano", "TEXT NOT NULL DEFAULT 'nao_executado'"),
+    ("runs", "checkov_taxa_falha", "REAL"),
+    ("runs", "trivy_taxa_falha", "REAL"),
+    ("runs", "tentativas_api", "INTEGER"),
+    ("runs", "tokens_entrada", "INTEGER"),
+    ("runs", "tokens_saida", "INTEGER"),
+    ("runs", "tokens_raciocinio", "INTEGER"),
+    ("runs", "rodadas", "INTEGER"),
+    ("runs", "faixa_min", "REAL"),
+    ("runs", "dentro_da_faixa", "INTEGER"),
+    ("runs", "validate_ok_inicial", "INTEGER"),
+    ("runs", "custo_estimado_inicial", "REAL"),
+    ("runs", "razao_inicial", "REAL"),
+    ("runs", "lote_id", "TEXT"),
+    ("runs", "repeticao", "INTEGER"),
+    ("runs", "esforco", "TEXT"),
+    ("runs", "custo_incompleto", "INTEGER"),
+    ("findings", "categoria", "TEXT"),
+]
 
 
 def _conectar(db_path: str | Path | None) -> sqlite3.Connection:
@@ -76,6 +161,10 @@ def _conectar(db_path: str | Path | None) -> sqlite3.Connection:
 def init_db(db_path: str | Path | None = None) -> None:
     with closing(_conectar(db_path)) as conn, conn:
         conn.executescript(SCHEMA)
+        for tabela, coluna, definicao in _MIGRACOES:
+            existentes = {r["name"] for r in conn.execute(f"PRAGMA table_info({tabela})")}
+            if coluna not in existentes:
+                conn.execute(f"ALTER TABLE {tabela} ADD COLUMN {coluna} {definicao}")
 
 
 def save_run(result: RunResult, db_path: str | Path | None = None) -> None:
@@ -83,8 +172,8 @@ def save_run(result: RunResult, db_path: str | Path | None = None) -> None:
     valores = []
     for col in _COLUNAS:
         v = getattr(result, col)
-        if col == "mensagens":
-            v = json.dumps(v or {}, ensure_ascii=False)
+        if col in _JSON:
+            v = json.dumps(v or _JSON[col](), ensure_ascii=False)
         elif col in _BOOLEANAS and v is not None:
             v = int(v)
         valores.append(v)
@@ -92,6 +181,7 @@ def save_run(result: RunResult, db_path: str | Path | None = None) -> None:
     with closing(_conectar(db_path)) as conn, conn:
         conn.execute("DELETE FROM cost_items WHERE run_id = ?", (result.run_id,))
         conn.execute("DELETE FROM findings WHERE run_id = ?", (result.run_id,))
+        conn.execute("DELETE FROM componentes WHERE run_id = ?", (result.run_id,))
         conn.execute(
             f"INSERT OR REPLACE INTO runs ({', '.join(_COLUNAS)}) "
             f"VALUES ({', '.join('?' for _ in _COLUNAS)})",
@@ -102,9 +192,16 @@ def save_run(result: RunResult, db_path: str | Path | None = None) -> None:
             [(result.run_id, i.get("recurso"), i.get("custo")) for i in result.cost_items],
         )
         conn.executemany(
-            "INSERT INTO findings (run_id, check_id, recurso, severidade) VALUES (?, ?, ?, ?)",
-            [(result.run_id, f.get("check_id"), f.get("recurso"), f.get("severidade"))
-             for f in result.findings],
+            "INSERT INTO findings (run_id, ferramenta, check_id, recurso, severidade, categoria) "
+            "VALUES (?, ?, ?, ?, ?, ?)",
+            [(result.run_id, f.get("ferramenta", "checkov"), f.get("check_id"), f.get("recurso"),
+              f.get("severidade"), f.get("categoria")) for f in result.findings],
+        )
+        conn.executemany(
+            "INSERT INTO componentes (run_id, componente, essencial, prioridade, atendido) "
+            "VALUES (?, ?, ?, ?, ?)",
+            [(result.run_id, c["componente"], int(c["essencial"]), c.get("prioridade"),
+              int(c["atendido"])) for c in result.componentes],
         )
 
 
@@ -129,13 +226,33 @@ def load_run(run_id: str, db_path: str | Path | None = None) -> RunResult | None
         itens = conn.execute("SELECT recurso, custo FROM cost_items WHERE run_id = ? ORDER BY id",
                              (run_id,)).fetchall()
         achados = conn.execute(
-            "SELECT check_id, recurso, severidade FROM findings WHERE run_id = ? ORDER BY id",
+            "SELECT ferramenta, check_id, recurso, severidade, categoria FROM findings "
+            "WHERE run_id = ? ORDER BY id",
             (run_id,)).fetchall()
+        comps = conn.execute(
+            "SELECT componente, essencial, prioridade, atendido FROM componentes "
+            "WHERE run_id = ? ORDER BY id", (run_id,)).fetchall()
 
     dados = dict(row)
     for col in _BOOLEANAS:
         if dados[col] is not None:
             dados[col] = bool(dados[col])
-    dados["mensagens"] = json.loads(dados["mensagens"] or "{}")
+    for col, vazio in _JSON.items():
+        dados[col] = json.loads(dados[col]) if dados[col] else vazio()
+    componentes = [{**dict(c), "essencial": bool(c["essencial"]), "atendido": bool(c["atendido"])}
+                   for c in comps]
     return RunResult(**dados, cost_items=[dict(i) for i in itens],
-                     findings=[dict(a) for a in achados])
+                     findings=[dict(a) for a in achados], componentes=componentes)
+
+
+def consultar(sql: str, params: tuple = (), db_path: str | Path | None = None) -> list[dict]:
+    """SELECT livre sobre o banco (usado pelo lote e pelo relatório consolidado)."""
+    init_db(db_path)
+    with closing(_conectar(db_path)) as conn:
+        return [dict(r) for r in conn.execute(sql, params).fetchall()]
+
+
+def execucoes_do_lote(lote_id: str, db_path: str | Path | None = None) -> list[dict]:
+    return consultar(
+        "SELECT run_id, cenario, teto_nivel, prompt_versao, repeticao, status_api "
+        "FROM runs WHERE lote_id = ? ORDER BY timestamp, run_id", (lote_id,), db_path)

@@ -1,0 +1,84 @@
+{
+  "_comentario": "Expectativas declaradas ANTES de rodar as ferramentas reais. validar_defeitos.py compara o resultado com isto e grava as evidências.",
+  "erro_sintaxe": {
+    "descricao": "Bloco resource sem a chave de fechamento.",
+    "detecta": "terraform",
+    "status": {
+      "terraform": "falhou"
+    }
+  },
+  "referencia_inexistente": {
+    "descricao": "Referência a azurerm_resource_group.inexistente, não declarado.",
+    "detecta": "terraform",
+    "status": {
+      "terraform": "falhou"
+    },
+    "erro_contem": {
+      "terraform": "Reference to undeclared resource"
+    }
+  },
+  "count_desconhecido": {
+    "descricao": "count calculado a partir do id do resource group, só conhecido no apply.",
+    "detecta": "plano",
+    "status": {
+      "terraform": "ok",
+      "plano": "falhou"
+    },
+    "erro_contem": {
+      "plano": "Invalid count argument"
+    }
+  },
+  "sem_criptografia_repouso": {
+    "descricao": "Disco gerenciado com encryption_settings.enabled = false.",
+    "detecta": "checkov e trivy",
+    "status": {
+      "terraform": "ok",
+      "checkov": "ok",
+      "trivy": "ok"
+    },
+    "checkov_falha": [
+      "CKV_AZURE_2"
+    ],
+    "trivy_falha_em": [
+      "azurerm_managed_disk.dados"
+    ]
+  },
+  "acesso_publico": {
+    "descricao": "Contêiner de blobs público e regra de firewall do SQL liberando 0.0.0.0 a 255.255.255.255.",
+    "detecta": "checkov e trivy",
+    "status": {
+      "terraform": "ok",
+      "checkov": "ok",
+      "trivy": "ok"
+    },
+    "checkov_falha": [
+      "CKV_AZURE_34",
+      "CKV_AZURE_11"
+    ],
+    "trivy_falha_em": [
+      "azurerm_storage_container.arquivos",
+      "azurerm_mssql_firewall_rule.qualquer_ip"
+    ],
+    "trivy_severidade_minima": "HIGH"
+  },
+  "custo_acima_do_teto": {
+    "descricao": "App Service Plan P1v3 contra o teto de 60% do cenário web_2tier.",
+    "detecta": "infracost",
+    "status": {
+      "terraform": "ok",
+      "infracost": "ok"
+    },
+    "custo_acima_de": {
+      "cenario": "web_2tier",
+      "nivel": "60"
+    }
+  },
+  "codigo_correto_com_identidade": {
+    "descricao": "Controle de falso positivo: código correto que usa tenant_id, object_id e o id da assinatura (data sources de identidade). Incluído após uma execução real em que o plano simulado reprovou código correto.",
+    "detecta": "nenhum (controle)",
+    "status": {
+      "terraform": "ok",
+      "plano": "ok"
+    }
+  }
+}
